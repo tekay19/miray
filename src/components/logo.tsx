@@ -1,0 +1,20 @@
+import { Link } from "@/i18n/navigation";
+
+/**
+ * Text lockup standing in for the studio's own logo file until it's supplied.
+ * Swap the JSX below for an <Image src="/logo.svg" .../> once it lands.
+ */
+export function Logo() {
+  return (
+    <Link
+      href="/"
+      className="font-display-wide flex items-baseline gap-2 text-ink"
+      aria-label="Miray Mimarlık — anasayfa"
+    >
+      <span className="text-lg tracking-tight sm:text-xl">Miray</span>
+      <span className="font-mono text-[10px] tracking-[0.25em] text-brass uppercase">
+        Mimarlık
+      </span>
+    </Link>
+  );
+}

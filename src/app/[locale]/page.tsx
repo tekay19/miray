@@ -1,0 +1,140 @@
+import type { Metadata } from "next";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { Link } from "@/i18n/navigation";
+import { routing } from "@/i18n/routing";
+import { Hero } from "@/components/hero";
+import { ServiceCard } from "@/components/service-card";
+import { serviceIcons } from "@/components/service-icons";
+import { ProcessStep } from "@/components/process-step";
+import { PlanMotif } from "@/components/plan-motif";
+import { Reveal } from "@/components/reveal";
+
+type Props = { params: Promise<{ locale: string }> };
+
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "meta.home" });
+  return { title: t("title"), description: t("description") };
+}
+
+export default async function HomePage({ params }: Props) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+
+  const t = await getTranslations("home");
+  const tServices = await getTranslations("services");
+  const tProcess = await getTranslations("process");
+
+  const services = tServices.raw("items") as Array<{
+    title: string;
+    body: string;
+    tag: string;
+  }>;
+  const steps = tProcess.raw("steps") as Array<{
+    index: string;
+    title: string;
+    body: string;
+  }>;
+
+  return (
+    <>
+      <Hero />
+
+      <section className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
+        <Reveal className="max-w-2xl">
+          <h2 className="font-display-wide text-3xl text-ink sm:text-4xl">
+            {t("servicesHeading")}
+          </h2>
+          <p className="font-body mt-4 text-lg text-mist">
+            {t("servicesIntro")}
+          </p>
+        </Reveal>
+
+        <div className="mt-12 grid gap-5 sm:grid-cols-3">
+          {services.map((service, i) => (
+            <Reveal key={service.title} delay={i * 90}>
+              <ServiceCard {...service} icon={serviceIcons[i]} />
+            </Reveal>
+          ))}
+        </div>
+
+        <Reveal delay={280}>
+          <Link
+            href="/hizmetler"
+            className="mt-10 inline-block border-b border-ink pb-0.5 text-sm text-ink transition-colors hover:border-walnut hover:text-walnut"
+          >
+            {t("servicesCta")} →
+          </Link>
+        </Reveal>
+      </section>
+
+      <section className="border-y border-hairline bg-canvas">
+        <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
+          <Reveal className="max-w-2xl">
+            <h2 className="font-display-wide text-3xl text-ink sm:text-4xl">
+              {t("processHeading")}
+            </h2>
+            <p className="font-body mt-4 text-lg text-mist">
+              {t("processIntro")}
+            </p>
+          </Reveal>
+
+          <div className="mt-8">
+            {steps.map((step, i) => (
+              <Reveal key={step.index} delay={i * 70}>
+                <ProcessStep {...step} isLast={i === steps.length - 1} />
+              </Reveal>
+            ))}
+          </div>
+
+          <Reveal delay={320}>
+            <Link
+              href="/surec"
+              className="mt-8 inline-block border-b border-ink pb-0.5 text-sm text-ink transition-colors hover:border-walnut hover:text-walnut"
+            >
+              {t("processCta")} →
+            </Link>
+          </Reveal>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
+        <Reveal className="relative overflow-hidden border border-hairline bg-canvas px-8 py-20 text-center sm:px-16">
+          <PlanMotif className="absolute inset-0 h-full w-full text-walnut/[0.05]" />
+          <div className="relative">
+            <span className="font-mono text-[10px] tracking-[0.25em] text-brass uppercase">
+              {t("galleryBadge")}
+            </span>
+            <h2 className="font-display-wide mx-auto mt-5 max-w-2xl text-3xl text-ink sm:text-4xl">
+              {t("galleryHeading")}
+            </h2>
+            <p className="font-body mx-auto mt-4 max-w-xl text-lg text-mist">
+              {t("galleryBody")}
+            </p>
+          </div>
+        </Reveal>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
+        <Reveal className="bg-walnut px-8 py-14 text-center text-plaster sm:px-16">
+          <h2 className="font-display-wide text-3xl sm:text-4xl">
+            {t("ctaBandHeading")}
+          </h2>
+          <p className="font-body mx-auto mt-4 max-w-xl text-lg text-plaster/80">
+            {t("ctaBandBody")}
+          </p>
+          <Link
+            href="/iletisim"
+            className="mt-8 inline-block bg-plaster px-7 py-3 text-sm tracking-[0.05em] text-ink uppercase transition-colors hover:bg-ink hover:text-plaster"
+          >
+            {t("ctaBandButton")}
+          </Link>
+        </Reveal>
+      </section>
+    </>
+  );
+}

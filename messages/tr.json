@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "siteName": "Miray Mimarlık",
+    "home": {
+      "title": "Miray Mimarlık | Ankara İç Mimar & Anahtar Teslim Villa",
+      "description": "Ankara merkezli iç mimarlık ve villa tadilat ofisi. Ön keşiften anahtar teslime, çizimden uygulamaya tek ekip: Miray Mimarlık."
+    },
+    "about": {
+      "title": "Hakkımızda | Miray Mimarlık",
+      "description": "Miray Mimarlık'ın çalışma felsefesi: malzemeye sadık, sade ve uçtan uca yönetilen mimarlık ve iç mekan tasarımı."
+    },
+    "services": {
+      "title": "Hizmetlerimiz | Villa Tadilat, Anahtar Teslim, İç Mimarlık Danışmanlığı",
+      "description": "Villa tadilatı, anahtar teslim villa projeleri ve iç mimarlık danışmanlığı. Ankara ve çevresinde uçtan uca hizmet."
+    },
+    "process": {
+      "title": "Sürecimiz | Ön Keşiften Teslime",
+      "description": "Miray Mimarlık ile ön keşiften anahtar teslimine dört net aşama: keşif, tasarım & teklif, uygulama, teslim."
+    },
+    "contact": {
+      "title": "İletişim | Miray Mimarlık, Ankara",
+      "description": "Ankara'da villa tadilat ve iç mimarlık projeniz için Miray Mimarlık ile iletişime geçin, ön keşif talebinizi iletin."
+    }
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "about": "Hakkımızda",
+    "services": "Hizmetlerimiz",
+    "process": "Süreç",
+    "contact": "İletişim",
+    "cta": "Ön Keşif Talep Et"
+  },
+  "hero": {
+    "eyebrow": "Miray Mimarlık — Ankara",
+    "headline": "Çizimden anahtara, tek ekip.",
+    "subhead": "Villanızın ön keşfinden teslimine kadar her aşama tek çatı altında: mimari tasarım, uygulama ve şeffaf bir teklif süreci.",
+    "ctaPrimary": "Ön Keşif Talep Et",
+    "ctaSecondary": "Süreci İncele",
+    "plateLabel": "Proje",
+    "plateValue": "Villa Tadilat & İç Mimarlık",
+    "plateLocation": "Ankara, Türkiye"
+  },
+  "home": {
+    "servicesHeading": "Ne Yapıyoruz",
+    "servicesIntro": "Üç ana hizmet başlığında, keşiften teslime kadar tek muhatapla ilerleyen bir süreç.",
+    "servicesCta": "Tüm Hizmetleri Gör",
+    "processHeading": "Nasıl Çalışıyoruz",
+    "processIntro": "Dört aşamalı, net bir süreç. Her adımın kapsamını ve süresini baştan biliyorsunuz.",
+    "processCta": "Sürecin Tamamını Gör",
+    "galleryHeading": "Proje Sunumları",
+    "galleryBody": "ArchDaily kalitesinde proje sunumlarımız — galeri, 360° turlar ve drone görüntüleri — yakında burada.",
+    "galleryBadge": "Yakında",
+    "ctaBandHeading": "Villanız için ilk adımı atalım.",
+    "ctaBandBody": "Ön keşif talebinizi iletin, ekibimiz 1 iş günü içinde sizinle iletişime geçsin.",
+    "ctaBandButton": "Ön Keşif Talep Et"
+  },
+  "services": {
+    "heading": "Hizmetlerimiz",
+    "intro": "Ankara ve çevresinde villa tadilatından anahtar teslim uygulamaya, iç mimarlık danışmanlığından şantiye yönetimine kadar uçtan uca hizmet veriyoruz.",
+    "items": [
+      {
+        "title": "Villa Tadilat & Yenileme",
+        "body": "Mevcut villanızın mekân kurgusunu, malzeme paletini ve teknik altyapısını yeniden ele alıyoruz. Yapısal değişiklikten iç mekan yenilemesine kadar tek proje ekibiyle ilerliyoruz.",
+        "tag": "Tadilat"
+      },
+      {
+        "title": "Anahtar Teslim Villa Projeleri",
+        "body": "Arsa ya da kaba inşaat aşamasından anahtar teslimine kadar mimari tasarım, uygulama projesi ve şantiye yönetimini tek elden yürütüyoruz.",
+        "tag": "Anahtar Teslim"
+      },
+      {
+        "title": "İç Mimarlık Danışmanlığı",
+        "body": "Tek oturumluk konsept danışmanlığından, malzeme ve mobilya seçimine kadar uzanan, ihtiyacınıza göre ölçeklenen danışmanlık hizmeti.",
+        "tag": "Danışmanlık"
+      }
+    ],
+    "closingHeading": "Nasıl İlerliyoruz",
+    "closingBody": "Her proje ön keşifle başlar, detaylı teklif ve tasarımla devam eder, düzenli raporlamayla uygulanır ve tek seferde, eksiksiz teslim edilir. Sürecin tamamını aşağıda inceleyebilirsiniz."
+  },
+  "process": {
+    "heading": "Sürecimiz",
+    "intro": "Ön keşiften anahtar teslimine kadar dört net aşama. Her aşamada ne olacağını, ne kadar süreceğini baştan biliyorsunuz.",
+    "steps": [
+      {
+        "index": "Rev. 01",
+        "title": "Ön Keşif",
+        "body": "Villanızda yerinde keşif yapıyor; ihtiyaç, bütçe ve zaman çizelgenizi birlikte netleştiriyoruz. Online keşif randevusu ile de başlayabilirsiniz."
+      },
+      {
+        "index": "Rev. 02",
+        "title": "Tasarım & Teklif",
+        "body": "Konsept tasarımı, malzeme paletini ve uygulama planını hazırlıyor; kapsam ve maliyeti net kalemler halinde sunuyoruz."
+      },
+      {
+        "index": "Rev. 03",
+        "title": "Uygulama",
+        "body": "Şantiye yönetimini üstleniyor, imalat takibini yapıyor ve süreç boyunca düzenli olarak raporluyoruz."
+      },
+      {
+        "index": "Rev. 04",
+        "title": "Teslim",
+        "body": "Son kontrolleri tamamlıyor, villanızı eksiksiz ve kullanıma hazır şekilde anahtar teslim ediyoruz."
+      }
+    ]
+  },
+  "about": {
+    "heading": "Hakkımızda",
+    "intro": "Miray Mimarlık, Ankara merkezli bir iç mimarlık ve villa tadilat ofisidir.",
+    "philosophyHeading": "Yaklaşımımız",
+    "philosophyBody": "Sade ve malzemeye sadık bir tasarım dili benimsiyoruz: doğal ahşap, taş ve mat metal yüzeyler; gereksiz detaydan arındırılmış mekanlar. Her proje, mekanı kullanacak kişilerin gerçek ihtiyaçlarından yola çıkar.",
+    "structureHeading": "Tek Ekip, Tek Sorumluluk",
+    "structureBody": "Tasarım ve uygulamayı aynı ekip yürütür. Mimar, uygulama ekibi ve proje yöneticisi arasında koordinasyon derdi yaşamazsınız; tek muhatapla, baştan sona aynı ekiple ilerlersiniz.",
+    "languageHeading": "Türkçe ve İngilizce Hizmet",
+    "languageBody": "Ankara'da yaşayan yerli ve yabancı villa sahipleri için sürecin tamamını hem Türkçe hem İngilizce yürütüyoruz."
+  },
+  "contact": {
+    "heading": "İletişim",
+    "intro": "Villa tadilat, anahtar teslim proje ya da iç mimarlık danışmanlığı için bize ulaşın; ön keşif talebinizi aşağıdaki formdan iletebilirsiniz.",
+    "detailsHeading": "İletişim Bilgileri",
+    "phoneLabel": "Telefon",
+    "emailLabel": "E-posta",
+    "locationLabel": "Bölge",
+    "locationValue": "Ankara, Türkiye",
+    "formHeading": "Ön Keşif Talebi",
+    "form": {
+      "name": "Ad Soyad",
+      "email": "E-posta",
+      "phone": "Telefon",
+      "message": "Projeniz hakkında kısaca bilgi verin",
+      "messagePlaceholder": "Örn. Villamızın mutfak ve salon bölümünü yenilemek istiyoruz, yaklaşık 180 m².",
+      "submit": "Talebi Gönder",
+      "submitting": "Gönderiliyor…",
+      "success": "Talebiniz alındı. En kısa sürede size dönüş yapacağız.",
+      "error": "Bir sorun oluştu, lütfen tekrar deneyin ya da bizi doğrudan arayın."
+    }
+  },
+  "footer": {
+    "tagline": "Ankara'da çizimden anahtara, tek ekip.",
+    "navHeading": "Sayfalar",
+    "contactHeading": "İletişim",
+    "languageHeading": "Dil",
+    "rights": "Tüm hakları saklıdır."
+  },
+  "localeSwitcher": {
+    "tr": "Türkçe",
+    "en": "English"
+  }
+}
