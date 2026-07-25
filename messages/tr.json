@@ -2,16 +2,16 @@
   "meta": {
     "siteName": "Miray Mimarlık",
     "home": {
-      "title": "Miray Mimarlık | Ankara İç Mimar & Anahtar Teslim Villa",
-      "description": "Ankara merkezli iç mimarlık ve villa tadilat ofisi. Ön keşiften anahtar teslime, çizimden uygulamaya tek ekip: Miray Mimarlık."
+      "title": "Miray Mimarlık | Ankara İç Mimarlık & Mimarlık Ofisi",
+      "description": "Ankara merkezli iç mimarlık ve mimarlık ofisi. Konuttan villaya, ofisten ticari mekana her ölçekte; ön keşiften anahtar teslime tek ekip: Miray Mimarlık."
     },
     "about": {
       "title": "Hakkımızda | Miray Mimarlık",
       "description": "Miray Mimarlık'ın çalışma felsefesi: malzemeye sadık, sade ve uçtan uca yönetilen mimarlık ve iç mekan tasarımı."
     },
     "services": {
-      "title": "Hizmetlerimiz | Villa Tadilat, Anahtar Teslim, İç Mimarlık Danışmanlığı",
-      "description": "Villa tadilatı, anahtar teslim villa projeleri ve iç mimarlık danışmanlığı. Ankara ve çevresinde uçtan uca hizmet."
+      "title": "Hizmetlerimiz | Tadilat, Anahtar Teslim Proje, İç Mimarlık Danışmanlığı",
+      "description": "Konut ve villa tadilatından anahtar teslim projelere, iç mimarlık danışmanlığına kadar Ankara ve çevresinde uçtan uca hizmet."
     },
     "process": {
       "title": "Sürecimiz | Ön Keşiften Teslime",
@@ -19,23 +19,15 @@
     },
     "contact": {
       "title": "İletişim | Miray Mimarlık, Ankara",
-      "description": "Ankara'da villa tadilat ve iç mimarlık projeniz için Miray Mimarlık ile iletişime geçin, ön keşif talebinizi iletin."
+      "description": "Ankara'da tadilat, anahtar teslim ya da iç mimarlık projeniz için Miray Mimarlık ile iletişime geçin, ön keşif talebinizi iletin."
     },
     "projects": {
-      "title": "Projelerimiz | Miray Mimarlık Villa & İç Mimarlık Projeleri",
-      "description": "Miray Mimarlık'ın villa tadilat ve iç mimarlık projelerinden sunumlar, 360° turlar ve drone görüntüleri."
+      "title": "Projelerimiz | Miray Mimarlık Mimarlık & İç Mimarlık Projeleri",
+      "description": "Miray Mimarlık'ın tadilat, anahtar teslim ve iç mimarlık projelerinden sunumlar, 360° turlar ve drone görüntüleri."
     },
     "preAssessment": {
       "title": "Ön Keşif Formu | Miray Mimarlık",
-      "description": "Villanız hakkında birkaç detay paylaşın, Miray Mimarlık size özel bir ön değerlendirmeyle dönüş yapsın."
-    },
-    "costCalculator": {
-      "title": "Yaklaşık Maliyet Hesaplayıcı | Miray Mimarlık",
-      "description": "Villa tadilat ve anahtar teslim projeleriniz için alan ve kapsama göre yaklaşık maliyet aralığını hemen görün."
-    },
-    "appointment": {
-      "title": "Online Keşif Randevusu | Miray Mimarlık",
-      "description": "Villanız için uygun tarih ve saatte yerinde ya da online keşif randevusu talep edin."
+      "description": "Projeniz hakkında birkaç detay paylaşın ve size uygun bir tarih seçin, Miray Mimarlık ekibi keşif için sizinle iletişime geçsin."
     }
   },
   "nav": {
@@ -50,11 +42,11 @@
   "hero": {
     "eyebrow": "Miray Mimarlık — Ankara",
     "headline": "Çizimden anahtara, tek ekip.",
-    "subhead": "Villanızın ön keşfinden teslimine kadar her aşama tek çatı altında: mimari tasarım, uygulama ve şeffaf bir teklif süreci.",
+    "subhead": "Projenizin ön keşfinden teslimine kadar her aşama tek çatı altında: mimari tasarım, uygulama ve şeffaf bir teklif süreci.",
     "ctaPrimary": "Ön Keşif Talep Et",
     "ctaSecondary": "Süreci İncele",
     "plateLabel": "Proje",
-    "plateValue": "Villa Tadilat & İç Mimarlık",
+    "plateValue": "İç Mimarlık & Mimari Uygulama",
     "plateLocation": "Ankara, Türkiye"
   },
   "home": {
@@ -68,21 +60,21 @@
     "galleryBody": "ArchDaily kalitesinde proje sunumlarımız: galeri, 360° turlar ve drone görüntüleri. Gerçek proje fotoğrafları yakında ekleniyor.",
     "galleryBadge": "Galeri",
     "galleryCta": "Galeriyi Gör",
-    "ctaBandHeading": "Villanız için ilk adımı atalım.",
+    "ctaBandHeading": "Projeniz için ilk adımı atalım.",
     "ctaBandBody": "Ön keşif talebinizi iletin, ekibimiz 1 iş günü içinde sizinle iletişime geçsin.",
     "ctaBandButton": "Ön Keşif Talep Et"
   },
   "services": {
     "heading": "Hizmetlerimiz",
-    "intro": "Ankara ve çevresinde villa tadilatından anahtar teslim uygulamaya, iç mimarlık danışmanlığından şantiye yönetimine kadar uçtan uca hizmet veriyoruz.",
+    "intro": "Ankara ve çevresinde konuttan villaya, ofisten ticari mekana kadar her türlü mimarlık ve iç mimarlık projesinde uçtan uca hizmet veriyoruz.",
     "items": [
       {
-        "title": "Villa Tadilat & Yenileme",
-        "body": "Mevcut villanızın mekân kurgusunu, malzeme paletini ve teknik altyapısını yeniden ele alıyoruz. Yapısal değişiklikten iç mekan yenilemesine kadar tek proje ekibiyle ilerliyoruz.",
+        "title": "Tadilat & Yenileme",
+        "body": "Mevcut yapınızın mekân kurgusunu, malzeme paletini ve teknik altyapısını yeniden ele alıyoruz. Yapısal değişiklikten iç mekan yenilemesine kadar tek proje ekibiyle ilerliyoruz.",
         "tag": "Tadilat"
       },
       {
-        "title": "Anahtar Teslim Villa Projeleri",
+        "title": "Anahtar Teslim Projeler",
         "body": "Arsa ya da kaba inşaat aşamasından anahtar teslimine kadar mimari tasarım, uygulama projesi ve şantiye yönetimini tek elden yürütüyoruz.",
         "tag": "Anahtar Teslim"
       },
@@ -102,7 +94,7 @@
       {
         "index": "Rev. 01",
         "title": "Ön Keşif",
-        "body": "Villanızda yerinde keşif yapıyor; ihtiyaç, bütçe ve zaman çizelgenizi birlikte netleştiriyoruz. Online keşif randevusu ile de başlayabilirsiniz."
+        "body": "Projenizde yerinde keşif yapıyor; ihtiyaç, bütçe ve zaman çizelgenizi birlikte netleştiriyoruz."
       },
       {
         "index": "Rev. 02",
@@ -117,23 +109,23 @@
       {
         "index": "Rev. 04",
         "title": "Teslim",
-        "body": "Son kontrolleri tamamlıyor, villanızı eksiksiz ve kullanıma hazır şekilde anahtar teslim ediyoruz."
+        "body": "Son kontrolleri tamamlıyor, projenizi eksiksiz ve kullanıma hazır şekilde teslim ediyoruz."
       }
     ]
   },
   "about": {
     "heading": "Hakkımızda",
-    "intro": "Miray Mimarlık, Ankara merkezli bir iç mimarlık ve villa tadilat ofisidir.",
+    "intro": "Miray Mimarlık, Ankara merkezli bir iç mimarlık ve mimarlık ofisidir.",
     "philosophyHeading": "Yaklaşımımız",
     "philosophyBody": "Sade ve malzemeye sadık bir tasarım dili benimsiyoruz: doğal ahşap, taş ve mat metal yüzeyler; gereksiz detaydan arındırılmış mekanlar. Her proje, mekanı kullanacak kişilerin gerçek ihtiyaçlarından yola çıkar.",
     "structureHeading": "Tek Ekip, Tek Sorumluluk",
     "structureBody": "Tasarım ve uygulamayı aynı ekip yürütür. Mimar, uygulama ekibi ve proje yöneticisi arasında koordinasyon derdi yaşamazsınız; tek muhatapla, baştan sona aynı ekiple ilerlersiniz.",
     "languageHeading": "Türkçe ve İngilizce Hizmet",
-    "languageBody": "Ankara'da yaşayan yerli ve yabancı villa sahipleri için sürecin tamamını hem Türkçe hem İngilizce yürütüyoruz."
+    "languageBody": "Ankara'da yaşayan yerli ve yabancı müşterilerimiz için sürecin tamamını hem Türkçe hem İngilizce yürütüyoruz."
   },
   "contact": {
     "heading": "İletişim",
-    "intro": "Villa tadilat, anahtar teslim proje ya da iç mimarlık danışmanlığı için bize ulaşın; ön keşif talebinizi aşağıdaki formdan iletebilirsiniz.",
+    "intro": "Tadilat, anahtar teslim proje ya da iç mimarlık danışmanlığı için bize ulaşın; ön keşif talebinizi aşağıdaki formdan iletebilirsiniz.",
     "detailsHeading": "İletişim Bilgileri",
     "phoneLabel": "Telefon",
     "emailLabel": "E-posta",
@@ -145,7 +137,7 @@
       "email": "E-posta",
       "phone": "Telefon",
       "message": "Projeniz hakkında kısaca bilgi verin",
-      "messagePlaceholder": "Örn. Villamızın mutfak ve salon bölümünü yenilemek istiyoruz, yaklaşık 180 m².",
+      "messagePlaceholder": "Örn. Mutfak ve salon bölümümüzü yenilemek istiyoruz, yaklaşık 180 m².",
       "submit": "Talebi Gönder",
       "submitting": "Gönderiliyor…",
       "success": "Talebiniz alındı. En kısa sürede size dönüş yapacağız.",
@@ -154,7 +146,7 @@
   },
   "projects": {
     "heading": "Projelerimiz",
-    "intro": "Villa tadilatından anahtar teslim uygulamaya kadar proje sunumlarımız.",
+    "intro": "Tadilattan anahtar teslim uygulamaya kadar proje sunumlarımız.",
     "sampleNotice": "Bu sayfadaki proje bir örnek şablondur — gerçek proje görselleri ve bilgileri yakında yerini alacak.",
     "viewProject": "Projeyi İncele",
     "backToProjects": "Tüm Projeler",
@@ -176,12 +168,12 @@
     },
     "items": [
       {
-        "slug": "ornek-villa-projesi",
-        "title": "Örnek Villa Projesi",
+        "slug": "ornek-proje",
+        "title": "Örnek Proje",
         "location": "Ankara",
         "year": "2026",
         "area": "320 m²",
-        "category": "Villa Tadilat",
+        "category": "İç Mimarlık",
         "summary": "Galeri ve proje detay sayfasının son sunumunu göstermek için hazırlanmış bir örnek şablon.",
         "body": "Gerçek projelerimiz tamamlandıkça bu sayfa; proje fotoğrafları, malzeme detayları, 360° iç mekan turu ve drone görüntüleriyle güncellenecek. Şu an gördüğünüz düzen, sunumun son halini temsil eder."
       }
@@ -189,27 +181,28 @@
   },
   "preAssessment": {
     "heading": "Ön Keşif Formu",
-    "intro": "Villanız hakkında birkaç detay paylaşın, size özel bir ön değerlendirmeyle dönüş yapalım.",
+    "intro": "Projeniz hakkında birkaç detay paylaşın ve size uygun bir tarih ile saat seçin; ekibimiz keşif için sizinle iletişime geçsin.",
     "form": {
       "name": "Ad Soyad",
       "email": "E-posta",
       "phone": "Telefon",
-      "location": "Villa Konumu",
+      "location": "Proje Konumu",
       "locationPlaceholder": "Örn. Çankaya, Ankara",
       "area": "Yaklaşık Alan (m²)",
       "serviceType": "İlgilendiğiniz Hizmet",
       "serviceTypePlaceholder": "Seçiniz",
       "serviceOptions": {
-        "renovation": "Villa Tadilat & Yenileme",
-        "turnkey": "Anahtar Teslim Villa Projesi",
+        "renovation": "Tadilat & Yenileme",
+        "turnkey": "Anahtar Teslim Proje",
         "consulting": "İç Mimarlık Danışmanlığı"
       },
-      "budgetRange": "Bütçe Aralığı (opsiyonel)",
-      "budgetOptions": {
-        "unspecified": "Belirtmek istemiyorum",
-        "b1": "500.000 – 1.000.000 TL",
-        "b2": "1.000.000 – 2.500.000 TL",
-        "b3": "2.500.000 TL üzeri"
+      "date": "Tercih Ettiğiniz Tarih",
+      "time": "Tercih Ettiğiniz Saat",
+      "timePlaceholder": "Seçiniz",
+      "meetingType": "Görüşme Şekli",
+      "meetingOptions": {
+        "onsite": "Yerinde Keşif",
+        "online": "Online Görüşme"
       },
       "message": "Projeniz hakkında ek bilgi",
       "messagePlaceholder": "Örn. Mutfak ve salon yenilemesi düşünüyoruz, yaklaşık zaman çizelgesi 3 ay.",
@@ -217,59 +210,11 @@
       "submitting": "Gönderiliyor…",
       "success": "Talebiniz alındı. Ekibimiz en kısa sürede sizinle iletişime geçecek.",
       "error": "Bir sorun oluştu, lütfen tekrar deneyin ya da bizi doğrudan arayın."
-    },
-    "appointmentCta": "Bunun yerine online keşif randevusu almak ister misiniz?",
-    "appointmentLink": "Randevu Al"
-  },
-  "costCalculator": {
-    "heading": "Yaklaşık Maliyet Hesaplayıcı",
-    "intro": "Villanızın büyüklüğüne ve kapsamına göre kabaca bir fikir edinin.",
-    "areaLabel": "Yaklaşık Alan (m²)",
-    "scopeLabel": "Çalışma Kapsamı",
-    "scopeOptions": {
-      "wetAreas": "Mutfak & Banyo",
-      "livingAreas": "Salon & Yatak Odaları",
-      "fullVilla": "Tüm Villa Baştan Sona"
-    },
-    "tierLabel": "Segment",
-    "tierOptions": {
-      "mid": "Orta Segment",
-      "high": "Üst Segment",
-      "luxury": "Lüks"
-    },
-    "resultLabel": "Yaklaşık Maliyet Aralığı",
-    "disclaimer": "Bu tutarlar yalnızca fikir vermek amacıyla hesaplanmış kaba tahminlerdir; malzeme seçimi, yapının mevcut durumu ve proje kapsamına göre değişir. Kesin ve bağlayıcı teklif için ön keşif talep edin.",
-    "ctaButton": "Ön Keşif Talep Et",
-    "linkLabel": "Hesaplayıcıyı Aç"
-  },
-  "appointment": {
-    "heading": "Online Keşif Randevusu",
-    "intro": "Villanız için uygun bir tarih ve saat seçin; ister yerinde keşif ister online görüşme talep edin.",
-    "form": {
-      "name": "Ad Soyad",
-      "email": "E-posta",
-      "phone": "Telefon",
-      "date": "Tarih",
-      "time": "Saat",
-      "timePlaceholder": "Seçiniz",
-      "meetingType": "Görüşme Şekli",
-      "meetingOptions": {
-        "onsite": "Yerinde Keşif",
-        "online": "Online Görüşme"
-      },
-      "note": "Not (opsiyonel)",
-      "notePlaceholder": "Eklemek istediğiniz bir detay var mı?",
-      "submit": "Randevu Talebini Gönder",
-      "submitting": "Gönderiliyor…",
-      "success": "Randevu talebiniz alındı. Ekibimiz onay için sizinle iletişime geçecek.",
-      "error": "Bir sorun oluştu, lütfen tekrar deneyin ya da bizi doğrudan arayın."
-    },
-    "confirmationNote": "Randevu talebiniz, ekibimiz tarafından onaylandıktan sonra kesinleşir."
+    }
   },
   "footer": {
     "tagline": "Ankara'da çizimden anahtara, tek ekip.",
     "navHeading": "Sayfalar",
-    "toolsHeading": "Araçlar",
     "contactHeading": "İletişim",
     "languageHeading": "Dil",
     "rights": "Tüm hakları saklıdır."

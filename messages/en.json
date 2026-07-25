@@ -2,16 +2,16 @@
   "meta": {
     "siteName": "Miray Mimarlık",
     "home": {
-      "title": "Miray Mimarlık | Interior Architect & Turnkey Villas in Ankara",
-      "description": "An Ankara-based interior architecture and villa renovation studio. One team, from the first site visit to the handover of your keys."
+      "title": "Miray Mimarlık | Interior Architecture & Design Studio in Ankara",
+      "description": "An Ankara-based interior architecture and design studio. One team for every project, from the first site visit to handover."
     },
     "about": {
       "title": "About Us | Miray Mimarlık",
       "description": "Miray Mimarlık's approach: a quiet, material-honest design language, delivered by one team from concept to completion."
     },
     "services": {
-      "title": "Services | Villa Renovation, Turnkey Builds, Interior Consulting",
-      "description": "Villa renovation, turnkey villa projects and interior architecture consulting. End-to-end service across Ankara and the surrounding region."
+      "title": "Services | Renovation, Turnkey Projects, Interior Consulting",
+      "description": "Renovation, turnkey construction and interior architecture consulting, from homes and villas to offices and commercial spaces — end-to-end service across Ankara and the surrounding region."
     },
     "process": {
       "title": "Our Process | From First Visit to Handover",
@@ -19,23 +19,15 @@
     },
     "contact": {
       "title": "Contact | Miray Mimarlık, Ankara",
-      "description": "Get in touch with Miray Mimarlık about your villa renovation or interior architecture project in Ankara and request a site visit."
+      "description": "Get in touch with Miray Mimarlık about your renovation, turnkey or interior architecture project in Ankara and request a site visit."
     },
     "projects": {
-      "title": "Projects | Miray Mimarlık Villa & Interior Architecture Projects",
-      "description": "Presentations, 360° tours and drone footage from Miray Mimarlık's villa renovation and interior architecture projects."
+      "title": "Projects | Miray Mimarlık Architecture & Interior Design Projects",
+      "description": "Presentations, 360° tours and drone footage from Miray Mimarlık's renovation and interior architecture projects."
     },
     "preAssessment": {
       "title": "Pre-Assessment Form | Miray Mimarlık",
-      "description": "Share a few details about your villa and get a tailored preliminary assessment from Miray Mimarlık."
-    },
-    "costCalculator": {
-      "title": "Cost Calculator | Miray Mimarlık",
-      "description": "Get an instant estimated cost range for your villa renovation or turnkey project based on area and scope."
-    },
-    "appointment": {
-      "title": "Online Site Visit Appointment | Miray Mimarlık",
-      "description": "Request an on-site or online site-visit appointment for your villa, at a time that works for you."
+      "description": "Share a few details about your project and pick a date, and Miray Mimarlık's team will reach out to confirm your site visit."
     }
   },
   "nav": {
@@ -50,11 +42,11 @@
   "hero": {
     "eyebrow": "Miray Mimarlık — Ankara",
     "headline": "From drawing to key, one team.",
-    "subhead": "From the first site visit to handover, every stage of your villa sits under one roof: architectural design, construction, and a transparent proposal process.",
+    "subhead": "From the first site visit to handover, every stage of your project sits under one roof: architectural design, construction, and a transparent proposal process.",
     "ctaPrimary": "Request a Site Visit",
     "ctaSecondary": "See the Process",
     "plateLabel": "Project",
-    "plateValue": "Villa Renovation & Interior Architecture",
+    "plateValue": "Interior Architecture & Design-Build",
     "plateLocation": "Ankara, Türkiye"
   },
   "home": {
@@ -68,21 +60,21 @@
     "galleryBody": "ArchDaily-grade project presentations: gallery, 360° tours and drone footage. Real project photography is coming soon.",
     "galleryBadge": "Gallery",
     "galleryCta": "View the Gallery",
-    "ctaBandHeading": "Let's take the first step for your villa.",
+    "ctaBandHeading": "Let's take the first step for your project.",
     "ctaBandBody": "Send us your request and our team will get back to you within one business day.",
     "ctaBandButton": "Request a Site Visit"
   },
   "services": {
     "heading": "Our Services",
-    "intro": "Across Ankara and the surrounding region, we handle everything from villa renovation to turnkey construction, from interior consulting to site management.",
+    "intro": "Across Ankara and the surrounding region, we handle everything from renovation to turnkey construction, from interior consulting to site management — homes, villas, offices and commercial spaces alike.",
     "items": [
       {
-        "title": "Villa Renovation",
-        "body": "We rework your villa's spatial layout, material palette and technical infrastructure. From structural changes to interior refresh, the same project team stays with you throughout.",
+        "title": "Renovation",
+        "body": "We rework your space's spatial layout, material palette and technical infrastructure. From structural changes to interior refresh, the same project team stays with you throughout.",
         "tag": "Renovation"
       },
       {
-        "title": "Turnkey Villa Projects",
+        "title": "Turnkey Projects",
         "body": "From land or shell-and-core stage all the way to handover, we run architectural design, construction documentation and site management under one roof.",
         "tag": "Turnkey"
       },
@@ -102,7 +94,7 @@
       {
         "index": "Rev. 01",
         "title": "Site Visit",
-        "body": "We visit your villa in person and align on needs, budget and timeline together. You can also start with an online site-visit appointment."
+        "body": "We visit your project in person and align on needs, budget and timeline together."
       },
       {
         "index": "Rev. 02",
@@ -117,23 +109,23 @@
       {
         "index": "Rev. 04",
         "title": "Handover",
-        "body": "We complete final checks and hand your villa over complete and ready to use, keys in hand."
+        "body": "We complete final checks and hand your project over complete and ready to use, keys in hand."
       }
     ]
   },
   "about": {
     "heading": "About Us",
-    "intro": "Miray Mimarlık is an Ankara-based interior architecture and villa renovation studio.",
+    "intro": "Miray Mimarlık is an Ankara-based interior architecture and design studio.",
     "philosophyHeading": "Our Approach",
     "philosophyBody": "We work in a quiet, material-honest design language: natural wood, stone and matte metal surfaces, and spaces stripped of unnecessary detail. Every project starts from the real needs of the people who will use the space.",
     "structureHeading": "One Team, One Point of Responsibility",
     "structureBody": "The same team carries a project from design through construction. There's no coordination gap between architect, contractor and project manager — you work with one team, start to finish.",
     "languageHeading": "Service in Turkish and English",
-    "languageBody": "For both local and international villa owners living in Ankara, we run the entire process in both Turkish and English."
+    "languageBody": "For both local and international clients living in Ankara, we run the entire process in both Turkish and English."
   },
   "contact": {
     "heading": "Contact",
-    "intro": "Reach out for a villa renovation, turnkey project, or interior architecture consultation — you can send your site-visit request through the form below.",
+    "intro": "Reach out for a renovation, turnkey project, or interior architecture consultation — you can send your site-visit request through the form below.",
     "detailsHeading": "Contact Details",
     "phoneLabel": "Phone",
     "emailLabel": "Email",
@@ -145,7 +137,7 @@
       "email": "Email",
       "phone": "Phone",
       "message": "Tell us briefly about your project",
-      "messagePlaceholder": "E.g. We'd like to renovate the kitchen and living room of our villa, around 180 m².",
+      "messagePlaceholder": "E.g. We'd like to renovate our kitchen and living room, around 180 m².",
       "submit": "Send Request",
       "submitting": "Sending…",
       "success": "Your request has been received. We'll get back to you shortly.",
@@ -154,7 +146,7 @@
   },
   "projects": {
     "heading": "Our Projects",
-    "intro": "Project presentations, from villa renovation to turnkey construction.",
+    "intro": "Project presentations, from renovation to turnkey construction.",
     "sampleNotice": "The project on this page is a sample template — real project photography and details will take its place soon.",
     "viewProject": "View Project",
     "backToProjects": "All Projects",
@@ -176,12 +168,12 @@
     },
     "items": [
       {
-        "slug": "ornek-villa-projesi",
-        "title": "Sample Villa Project",
+        "slug": "ornek-proje",
+        "title": "Sample Project",
         "location": "Ankara",
         "year": "2026",
         "area": "320 m²",
-        "category": "Villa Renovation",
+        "category": "Interior Architecture",
         "summary": "A sample template prepared to show the final layout of the gallery and project detail pages.",
         "body": "As our real projects are completed, this page will be updated with project photography, material details, a 360° interior tour and drone footage. The layout you see now represents the final presentation."
       }
@@ -189,27 +181,28 @@
   },
   "preAssessment": {
     "heading": "Pre-Assessment Form",
-    "intro": "Share a few details about your villa and we'll get back to you with a tailored preliminary assessment.",
+    "intro": "Share a few details about your project and pick a date and time that works for you — our team will reach out to confirm your site visit.",
     "form": {
       "name": "Full Name",
       "email": "Email",
       "phone": "Phone",
-      "location": "Villa Location",
+      "location": "Project Location",
       "locationPlaceholder": "E.g. Çankaya, Ankara",
       "area": "Approximate Area (m²)",
       "serviceType": "Service You're Interested In",
       "serviceTypePlaceholder": "Select",
       "serviceOptions": {
-        "renovation": "Villa Renovation",
-        "turnkey": "Turnkey Villa Project",
+        "renovation": "Renovation",
+        "turnkey": "Turnkey Project",
         "consulting": "Interior Architecture Consulting"
       },
-      "budgetRange": "Budget Range (optional)",
-      "budgetOptions": {
-        "unspecified": "Prefer not to say",
-        "b1": "500,000 – 1,000,000 TRY",
-        "b2": "1,000,000 – 2,500,000 TRY",
-        "b3": "Over 2,500,000 TRY"
+      "date": "Preferred Date",
+      "time": "Preferred Time",
+      "timePlaceholder": "Select",
+      "meetingType": "Meeting Type",
+      "meetingOptions": {
+        "onsite": "On-Site Visit",
+        "online": "Online Meeting"
       },
       "message": "Anything else about your project",
       "messagePlaceholder": "E.g. We're considering a kitchen and living room renovation, roughly a 3-month timeline.",
@@ -217,59 +210,11 @@
       "submitting": "Sending…",
       "success": "Your request has been received. Our team will reach out shortly.",
       "error": "Something went wrong — please try again, or call us directly."
-    },
-    "appointmentCta": "Would you rather book an online site-visit appointment?",
-    "appointmentLink": "Book an Appointment"
-  },
-  "costCalculator": {
-    "heading": "Cost Calculator",
-    "intro": "Get a rough idea based on your villa's size and scope.",
-    "areaLabel": "Approximate Area (m²)",
-    "scopeLabel": "Scope of Work",
-    "scopeOptions": {
-      "wetAreas": "Kitchen & Bathrooms",
-      "livingAreas": "Living & Bedrooms",
-      "fullVilla": "Entire Villa"
-    },
-    "tierLabel": "Tier",
-    "tierOptions": {
-      "mid": "Mid Tier",
-      "high": "Premium Tier",
-      "luxury": "Luxury"
-    },
-    "resultLabel": "Estimated Cost Range",
-    "disclaimer": "These figures are rough estimates meant to give a general idea; actual cost depends on material choices, the building's current condition and project scope. Request a pre-assessment for a firm, binding quote.",
-    "ctaButton": "Request a Pre-Assessment",
-    "linkLabel": "Open the Calculator"
-  },
-  "appointment": {
-    "heading": "Online Site Visit Appointment",
-    "intro": "Choose a date and time that works for your villa — either an on-site visit or an online meeting.",
-    "form": {
-      "name": "Full Name",
-      "email": "Email",
-      "phone": "Phone",
-      "date": "Date",
-      "time": "Time",
-      "timePlaceholder": "Select",
-      "meetingType": "Meeting Type",
-      "meetingOptions": {
-        "onsite": "On-Site Visit",
-        "online": "Online Meeting"
-      },
-      "note": "Note (optional)",
-      "notePlaceholder": "Anything you'd like to add?",
-      "submit": "Send Appointment Request",
-      "submitting": "Sending…",
-      "success": "Your appointment request has been received. Our team will reach out to confirm.",
-      "error": "Something went wrong — please try again, or call us directly."
-    },
-    "confirmationNote": "Your appointment is confirmed once our team approves the request."
+    }
   },
   "footer": {
     "tagline": "From drawing to key, one team, in Ankara.",
     "navHeading": "Pages",
-    "toolsHeading": "Tools",
     "contactHeading": "Contact",
     "languageHeading": "Language",
     "rights": "All rights reserved."

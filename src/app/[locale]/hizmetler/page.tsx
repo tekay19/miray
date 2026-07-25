@@ -23,7 +23,6 @@ export default async function ServicesPage({ params }: Props) {
   setRequestLocale(locale);
   const t = await getTranslations("services");
   const tHome = await getTranslations("home");
-  const tCalculator = await getTranslations("costCalculator");
 
   const services = t.raw("items") as Array<{
     title: string;
@@ -52,25 +51,6 @@ export default async function ServicesPage({ params }: Props) {
             </Reveal>
           ))}
         </div>
-      </section>
-
-      <section className="mx-auto max-w-6xl px-5 pb-20 sm:px-8">
-        <Reveal className="flex flex-col items-start justify-between gap-6 border border-hairline bg-canvas p-8 sm:flex-row sm:items-center">
-          <div>
-            <span className="font-mono text-[10px] tracking-[0.2em] text-brass uppercase">
-              {tCalculator("heading")}
-            </span>
-            <p className="font-body mt-2 max-w-md text-mist">
-              {tCalculator("intro")}
-            </p>
-          </div>
-          <Link
-            href="/maliyet-hesaplama"
-            className="shrink-0 border border-ink px-6 py-3 text-sm tracking-[0.05em] text-ink uppercase transition-colors hover:bg-ink hover:text-plaster"
-          >
-            {tCalculator("linkLabel")}
-          </Link>
-        </Reveal>
       </section>
 
       <section className="bg-walnut text-plaster">

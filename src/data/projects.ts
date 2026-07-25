@@ -13,7 +13,7 @@ export type ProjectMeta = {
 
 export const projects: ProjectMeta[] = [
   {
-    slug: "ornek-villa-projesi",
+    slug: "ornek-proje",
     has360: true,
     hasDrone: true,
     isSample: true,

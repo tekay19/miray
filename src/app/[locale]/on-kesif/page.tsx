@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
-import { Link } from "@/i18n/navigation";
 import { PreAssessmentForm } from "@/components/pre-assessment-form";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -31,13 +30,6 @@ export default async function PreAssessmentPage({ params }: Props) {
       <div className="mt-12">
         <PreAssessmentForm />
       </div>
-
-      <p className="font-body mt-8 text-sm text-mist">
-        {t("appointmentCta")}{" "}
-        <Link href="/randevu" className="text-ink underline hover:text-walnut">
-          {t("appointmentLink")}
-        </Link>
-      </p>
     </section>
   );
 }

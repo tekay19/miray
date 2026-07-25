@@ -5,6 +5,14 @@ import { useTranslations } from "next-intl";
 import { useFormSubmit } from "@/hooks/use-form-submit";
 import { fieldClass, FieldLabel, FormStatusMessage } from "@/components/form-fields";
 
+const TIME_SLOTS = ["10:00", "11:00", "13:00", "14:00", "15:00", "16:00"];
+
+function tomorrowIso() {
+  const d = new Date();
+  d.setDate(d.getDate() + 1);
+  return d.toISOString().slice(0, 10);
+}
+
 export function PreAssessmentForm() {
   const t = useTranslations("preAssessment.form");
   const { status, submit } = useFormSubmit("/api/on-kesif");
@@ -66,13 +74,43 @@ export function PreAssessmentForm() {
         </label>
       </div>
 
+      <div className="grid gap-5 sm:grid-cols-2">
+        <label className="flex flex-col gap-2">
+          <FieldLabel>{t("date")}</FieldLabel>
+          <input
+            name="date"
+            type="date"
+            required
+            min={tomorrowIso()}
+            className={fieldClass}
+            disabled={disabled}
+          />
+        </label>
+        <label className="flex flex-col gap-2">
+          <FieldLabel>{t("time")}</FieldLabel>
+          <select name="time" required defaultValue="" className={fieldClass} disabled={disabled}>
+            <option value="" disabled>
+              {t("timePlaceholder")}
+            </option>
+            {TIME_SLOTS.map((slot) => (
+              <option key={slot} value={slot}>
+                {slot}
+              </option>
+            ))}
+          </select>
+        </label>
+      </div>
+
       <label className="flex flex-col gap-2">
-        <FieldLabel>{t("budgetRange")}</FieldLabel>
-        <select name="budgetRange" defaultValue={t("budgetOptions.unspecified")} className={fieldClass} disabled={disabled}>
-          <option value={t("budgetOptions.unspecified")}>{t("budgetOptions.unspecified")}</option>
-          <option value={t("budgetOptions.b1")}>{t("budgetOptions.b1")}</option>
-          <option value={t("budgetOptions.b2")}>{t("budgetOptions.b2")}</option>
-          <option value={t("budgetOptions.b3")}>{t("budgetOptions.b3")}</option>
+        <FieldLabel>{t("meetingType")}</FieldLabel>
+        <select
+          name="meetingType"
+          defaultValue={t("meetingOptions.onsite")}
+          className={fieldClass}
+          disabled={disabled}
+        >
+          <option value={t("meetingOptions.onsite")}>{t("meetingOptions.onsite")}</option>
+          <option value={t("meetingOptions.online")}>{t("meetingOptions.online")}</option>
         </select>
       </label>
 

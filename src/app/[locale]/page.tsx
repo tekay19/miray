@@ -5,7 +5,6 @@ import { routing } from "@/i18n/routing";
 import { Hero } from "@/components/hero";
 import { ServiceCard } from "@/components/service-card";
 import { serviceIcons } from "@/components/service-icons";
-import { ProcessStep } from "@/components/process-step";
 import { PlanMotif } from "@/components/plan-motif";
 import { Reveal } from "@/components/reveal";
 
@@ -83,10 +82,17 @@ export default async function HomePage({ params }: Props) {
             </p>
           </Reveal>
 
-          <div className="mt-8">
+          <div className="mt-10 grid gap-8 sm:grid-cols-4">
             {steps.map((step, i) => (
               <Reveal key={step.index} delay={i * 70}>
-                <ProcessStep {...step} isLast={i === steps.length - 1} />
+                <div className="border-t border-hairline pt-4">
+                  <span className="font-mono text-xs text-brass">
+                    {step.index}
+                  </span>
+                  <h3 className="font-display-normal mt-1 text-lg text-ink">
+                    {step.title}
+                  </h3>
+                </div>
               </Reveal>
             ))}
           </div>

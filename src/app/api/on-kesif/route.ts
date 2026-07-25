@@ -12,10 +12,12 @@ export async function POST(request: Request) {
   const location = typeof body?.location === "string" ? body.location.trim() : "";
   const area = typeof body?.area === "string" ? body.area.trim() : "";
   const serviceType = typeof body?.serviceType === "string" ? body.serviceType.trim() : "";
-  const budgetRange = typeof body?.budgetRange === "string" ? body.budgetRange.trim() : "";
+  const date = typeof body?.date === "string" ? body.date.trim() : "";
+  const time = typeof body?.time === "string" ? body.time.trim() : "";
+  const meetingType = typeof body?.meetingType === "string" ? body.meetingType.trim() : "";
   const message = typeof body?.message === "string" ? body.message.trim() : "";
 
-  if (!name || !EMAIL_RE.test(email) || !serviceType) {
+  if (!name || !EMAIL_RE.test(email) || !serviceType || !date || !time) {
     return NextResponse.json({ error: "invalid_input" }, { status: 400 });
   }
 
@@ -26,7 +28,9 @@ export async function POST(request: Request) {
     location,
     area,
     serviceType,
-    budgetRange,
+    date,
+    time,
+    meetingType,
     message,
   });
 
