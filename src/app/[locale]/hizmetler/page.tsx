@@ -1,18 +1,12 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
-import { Link, getPathname } from "@/i18n/navigation";
-import { ServiceCard } from "@/components/service-card";
-import { Reveal } from "@/components/reveal";
-import { services as serviceMeta } from "@/data/services";
+import { Link } from "@/i18n/navigation";
+import { PlanMotif } from "@/components/plan-motif";
+import { ServicesShowcase } from "@/components/services-showcase";
+import { MagneticButton } from "@/components/magnetic-button";
 
 type Props = { params: Promise<{ locale: string }> };
-type ServiceItem = {
-  slug: string;
-  title: string;
-  tag: string;
-  cardText: string;
-};
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -30,90 +24,45 @@ export default async function ServicesPage({ params }: Props) {
   const t = await getTranslations("services");
   const tHome = await getTranslations("home");
 
-  const items = t.raw("items") as ServiceItem[];
-  const indexed = items.map((item, i) => ({
-    ...item,
-    index: String(i + 1).padStart(2, "0"),
-    tier: serviceMeta.find((s) => s.slug === item.slug)?.tier ?? "specialty",
-    href: getPathname({
-      locale,
-      href: { pathname: "/hizmetler/[slug]", params: { slug: item.slug } },
-    }),
-  }));
-
-  const primary = indexed.filter((s) => s.tier === "primary");
-  const specialty = indexed.filter((s) => s.tier === "specialty");
-
   return (
     <>
-      <section className="border-b border-hairline bg-canvas">
-        <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-28">
-          <h1 className="font-display-wide max-w-2xl text-4xl text-ink sm:text-5xl">
-            {t("heading")}
-          </h1>
-          <p className="font-body mt-6 max-w-xl text-lg text-mist">
-            {t("intro")}
-          </p>
+      {/* Luxury Dark Header Banner */}
+      <section className="relative overflow-hidden bg-gradient-to-b from-[#4a2c1b] via-[#1a1815] to-ink text-plaster py-28 sm:py-36">
+        <PlanMotif className="absolute inset-0 h-full w-full text-plaster/[0.08]" />
+        <div className="relative mx-auto max-w-6xl px-5 sm:px-8">
+          <div className="flex items-center gap-2 font-mono text-xs tracking-widest text-brass uppercase mb-4">
+            <Link href="/" className="hover:underline">Ana Sayfa</Link>
+            <span>/</span>
+            <span>Hizmetlerimiz</span>
+          </div>
+
+          <div className="border-l-2 border-brass pl-4 sm:pl-6 max-w-3xl">
+            <h1 className="font-display-wide text-4xl sm:text-6xl text-plaster leading-tight">
+              {t("heading")}
+            </h1>
+          </div>
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-5 py-20 sm:px-8">
-        <Reveal>
-          <h2 className="font-mono text-[10px] tracking-[0.2em] text-brass uppercase">
-            {t("primaryHeading")}
-          </h2>
-        </Reveal>
-        <div className="mt-6 grid gap-5 sm:grid-cols-2">
-          {primary.map((service, i) => (
-            <Reveal key={service.slug} delay={i * 90}>
-              <ServiceCard
-                href={service.href}
-                index={service.index}
-                tag={service.tag}
-                title={service.title}
-                body={service.cardText}
-                large
-              />
-            </Reveal>
-          ))}
-        </div>
+      {/* Direct Mosart-Style 4-Column Card Grid without filler text */}
+      <ServicesShowcase heading="Hizmetlerimiz" />
 
-        <Reveal delay={100} className="mt-16">
-          <h2 className="font-mono text-[10px] tracking-[0.2em] text-brass uppercase">
-            {t("specialtyHeading")}
-          </h2>
-        </Reveal>
-        <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {specialty.map((service, i) => (
-            <Reveal key={service.slug} delay={i * 90}>
-              <ServiceCard
-                href={service.href}
-                index={service.index}
-                tag={service.tag}
-                title={service.title}
-                body={service.cardText}
-              />
-            </Reveal>
-          ))}
-        </div>
-      </section>
-
-      <section className="bg-walnut text-plaster">
-        <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8">
-          <Reveal className="max-w-2xl">
-            <h2 className="font-display-wide text-3xl sm:text-4xl">
+      {/* CTA Band */}
+      <section className="mx-auto max-w-6xl px-5 py-16 sm:px-8">
+        <div className="relative overflow-hidden bg-gradient-to-br from-[#45291a] via-[#331d11] to-ink px-8 py-16 text-center text-plaster sm:px-16 border border-brass/30 shadow-2xl">
+          <div className="relative z-10">
+            <h2 className="font-display-wide text-3xl sm:text-4xl text-plaster">
               {t("closingHeading")}
             </h2>
-            <p className="font-body mt-4 text-lg text-plaster/80">
+            <p className="font-body mx-auto mt-4 max-w-xl text-lg text-plaster/85 leading-relaxed">
               {t("closingBody")}
             </p>
-            <Link
-              href="/on-kesif"
-              className="mt-8 inline-block bg-plaster px-6 py-3 text-sm tracking-[0.05em] text-ink uppercase transition-colors hover:bg-ink hover:text-plaster"
-            >
-              {tHome("ctaBandButton")}
-            </Link>
-          </Reveal>
+            <div className="mt-8 flex justify-center">
+              <MagneticButton href="/on-kesif" variant="primary">
+                {tHome("ctaBandButton")}
+              </MagneticButton>
+            </div>
+          </div>
         </div>
       </section>
     </>

@@ -50,7 +50,7 @@ export function ChatWidget() {
   }
 
   return (
-    <div className="fixed right-5 bottom-5 z-50 sm:right-8 sm:bottom-8">
+    <div className="fixed left-5 bottom-5 z-50 sm:left-8 sm:bottom-8">
       {open && (
         <div className="mb-4 flex h-[70vh] max-h-[560px] w-[92vw] max-w-sm flex-col border border-hairline bg-canvas shadow-xl">
           <div className="flex items-center justify-between border-b border-hairline bg-ink px-4 py-3 text-plaster">

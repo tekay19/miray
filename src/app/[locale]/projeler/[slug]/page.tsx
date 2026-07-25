@@ -1,18 +1,17 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
-import { Link } from "@/i18n/navigation";
 import { getProjectMeta, projects } from "@/data/projects";
-import { PlanMotif } from "@/components/plan-motif";
-import { TitleBlock } from "@/components/title-block";
-import { PanoramaViewer } from "@/components/panorama-viewer";
-import { DronePlaceholder } from "@/components/drone-placeholder";
+import { ProjectGalleryHero } from "@/components/project-gallery-hero";
 import { Reveal } from "@/components/reveal";
+import { Link } from "@/i18n/navigation";
 
 type Props = {
   params: Promise<{ locale: string; slug: string }>;
 };
+
 type ProjectItem = {
   slug: string;
   title: string;
@@ -22,6 +21,8 @@ type ProjectItem = {
   category: string;
   summary: string;
   body: string;
+  image?: string;
+  gallery?: string[];
 };
 
 export function generateStaticParams() {
@@ -47,75 +48,73 @@ export default async function ProjectDetailPage({ params }: Props) {
   if (!meta) notFound();
 
   const t = await getTranslations("projects");
-  const items = t.raw("items") as ProjectItem[];
-  const item = items.find((p) => p.slug === slug);
+  const item = (t.raw("items") as ProjectItem[]).find((p) => p.slug === slug);
   if (!item) notFound();
+
+  const imagesList =
+    item.gallery && item.gallery.length > 0
+      ? item.gallery
+      : item.image
+        ? [item.image]
+        : [];
 
   return (
     <>
-      <section className="relative overflow-hidden bg-canvas">
-        <PlanMotif className="absolute inset-0 h-full w-full text-walnut/[0.06]" />
-        <div className="relative mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-28">
-          <Link
-            href="/projeler"
-            className="font-mono text-xs tracking-[0.1em] text-mist uppercase hover:text-walnut"
-          >
-            ← {t("backToProjects")}
-          </Link>
-          <h1 className="font-display-wide mt-6 max-w-2xl text-4xl text-ink sm:text-5xl">
-            {item.title}
-          </h1>
-          <p className="font-body mt-5 max-w-xl text-lg text-mist">
+      <ProjectGalleryHero
+        title={item.title}
+        category={item.category}
+        year={item.year}
+        location={item.location}
+        area={item.area}
+        images={imagesList}
+        backLabel={t("backToProjects")}
+        specLabels={{
+          location: t("specs.location"),
+          year: t("specs.year"),
+          area: t("specs.area"),
+          category: t("specs.category"),
+        }}
+      />
+
+      <section className="mx-auto max-w-6xl px-5 py-16 sm:px-8">
+        <Reveal className="max-w-2xl">
+          <p className="font-body text-lg leading-relaxed text-mist">
             {item.summary}
           </p>
-
-          <TitleBlock
-            className="mt-10"
-            fields={[
-              { label: t("specs.location"), value: item.location },
-              { label: t("specs.year"), value: item.year },
-              { label: t("specs.area"), value: item.area },
-              { label: t("specs.category"), value: item.category },
-            ]}
-          />
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-6xl px-5 py-20 sm:px-8">
-        <Reveal className="max-w-2xl">
-          <p className="font-body text-[0.95rem] leading-relaxed text-mist">
+          <p className="font-body mt-4 text-[0.95rem] leading-relaxed text-ink">
             {item.body}
           </p>
         </Reveal>
 
-        {meta.isSample && (
-          <Reveal
-            delay={80}
-            className="mt-6 max-w-2xl border-l-2 border-brass pl-4 text-sm text-mist italic"
-          >
-            {t("sampleNotice")}
-          </Reveal>
+        {imagesList.length > 1 && (
+          <div className="mt-16 grid gap-4 sm:grid-cols-3">
+            {imagesList.slice(1).map((img, i) => (
+              <Reveal key={img} delay={i * 60}>
+                <div className="relative h-56 overflow-hidden border border-hairline bg-plaster">
+                  <Image
+                    src={img}
+                    alt={`${item.title} — ${i + 2}`}
+                    fill
+                    className="object-cover"
+                    sizes="(max-width: 768px) 100vw, 33vw"
+                  />
+                </div>
+              </Reveal>
+            ))}
+          </div>
         )}
 
-        <div className="mt-16 grid gap-10 lg:grid-cols-2">
-          {meta.has360 && (
-            <Reveal delay={120}>
-              <PanoramaViewer
-                heading={t("panorama.heading")}
-                hint={t("panorama.hint")}
-                note={t("panorama.note")}
-              />
-            </Reveal>
-          )}
-          {meta.hasDrone && (
-            <Reveal delay={180}>
-              <DronePlaceholder
-                heading={t("drone.heading")}
-                note={t("drone.note")}
-              />
-            </Reveal>
-          )}
-        </div>
+        <Reveal delay={100} className="mt-16 bg-walnut px-8 py-14 text-center text-plaster">
+          <h2 className="font-display-wide text-2xl sm:text-3xl">
+            {t("ctaHeading")}
+          </h2>
+          <Link
+            href="/on-kesif"
+            className="mt-6 inline-block bg-plaster px-7 py-3 text-sm tracking-[0.05em] text-ink uppercase transition-colors hover:bg-ink hover:text-plaster"
+          >
+            {t("ctaButton")}
+          </Link>
+        </Reveal>
       </section>
     </>
   );

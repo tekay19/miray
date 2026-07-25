@@ -28,6 +28,10 @@
     "preAssessment": {
       "title": "Ön Keşif Formu | Miray Mimarlık",
       "description": "Projeniz hakkında birkaç detay paylaşın ve size uygun bir tarih seçin, Miray Mimarlık ekibi keşif için sizinle iletişime geçsin."
+    },
+    "blog": {
+      "title": "Mimarlık & İç Mimarlık Blogu | Miray Mimarlık",
+      "description": "Ankara iç mimarlık rehberi, villa tasarımı, anahtar teslim tadilat maliyetleri ve modern mekan fikirleri."
     }
   },
   "nav": {
@@ -36,6 +40,7 @@
     "services": "Hizmetlerimiz",
     "process": "Süreç",
     "projects": "Projeler",
+    "blog": "Blog",
     "contact": "İletişim",
     "cta": "Ön Keşif Talep Et"
   },
@@ -50,7 +55,7 @@
     "plateLocation": "Ankara, Türkiye"
   },
   "home": {
-    "selectedHeading": "Seçilmiş Projeler",
+    "selectedHeading": "Başlıca Projelerimiz",
     "selectedIntro": "Villa tadilatından anahtar teslim uygulamaya, öne çıkan proje sunumlarımız.",
     "archiveBadge": "Proje Arşivi",
     "archiveNote": "Ön İzleme — fotoğraf ve video hazırlanıyor",
@@ -67,11 +72,14 @@
     "galleryCta": "Galeriyi Gör",
     "ctaBandHeading": "Projeniz için ilk adımı atalım.",
     "ctaBandBody": "Ön keşif talebinizi iletin, ekibimiz 1 iş günü içinde sizinle iletişime geçsin.",
-    "ctaBandButton": "Ön Keşif Talep Et"
+    "ctaBandButton": "Ön Keşif Talep Et",
+    "seoEyebrow": "HİZMET ALANLARIMIZ",
+    "seoHeading": "Ankara'da Sunduğumuz Hizmetler",
+    "seoIntro": "Miray Mimarlık olarak Ankara ve çevresinde, konuttan ticari mekâna kadar geniş bir yelpazede mimarlık ve iç mimarlık hizmeti veriyoruz. Yeni bir yapı için mimari projelendirmeden, mevcut bir dairenin iç mimarlık ve mekân tasarımına; bir villanın anahtar teslim inşasından evinizin ya da ofisinizin tadilat ve yenilemesine kadar sürecin her aşamasında aynı ekiple çalışırsınız. Kafe, mağaza ya da ofis projeleri için özel konsept tasarım geliştirir, ticari mekânlarınızı marka kimliğinize uygun şekilde kurgularız. İhtiyaç duyduğunuzda mekâna özel mobilya üretimi, uygulama öncesi karar vermenizi kolaylaştıran 3D görselleştirme ve proje sunumu, ya da yalnızca teknik ve estetik bir ikinci göz için mimari danışmanlık hizmeti de sunuyoruz. Ankara'nın hangi bölgesinde olursa olsun, projenizin kapsamına en uygun hizmeti sizinle birlikte netleştiriyoruz."
   },
   "services": {
     "heading": "Hizmetlerimiz",
-    "intro": "Mimari projelendirmeden anahtar teslim uygulamaya, iç mimarlıktan proje sunumuna kadar dokuz hizmet alanında Ankara ve çevresinde uçtan uca destek veriyoruz.",
+    "intro": "",
     "primaryHeading": "Ana Hizmetler",
     "specialtyHeading": "Uzmanlık Hizmetleri",
     "scopeHeading": "Kapsam",
@@ -85,7 +93,7 @@
         "slug": "mimari-projelendirme",
         "title": "Mimari Projelendirme",
         "tag": "Mimari",
-        "cardText": "Yapının çevresi, kullanıcı ihtiyaçları ve teknik gereklilikleri doğrultusunda özgün ve uygulanabilir mimari projeler geliştiriyoruz.",
+        "cardText": "Ankara'da yeni bir yapı ya da mevcut bir binaya ek için; arazinin, çevrenin, kullanıcı ihtiyaçlarının ve teknik gerekliliklerin birlikte değerlendirildiği özgün ve uygulanabilir mimari projeler geliştiriyoruz. Ruhsat sürecinden uygulama detaylarına kadar her aşamada yanınızdayız.",
         "audience": "Yeni bir yapı ya da ek/tadilat için mimari proje ve resmi süreç desteğine ihtiyaç duyan yapı sahipleri için.",
         "scope": [
           "İhtiyaç programının hazırlanması",
@@ -103,7 +111,7 @@
         "slug": "ic-mimarlik",
         "title": "İç Mimarlık ve Mekân Tasarımı",
         "tag": "İç Mimarlık",
-        "cardText": "Mekânları yalnızca görsel olarak değil, kullanım alışkanlıkları ve günlük yaşam ihtiyaçlarıyla birlikte ele alıyoruz.",
+        "cardText": "Konut ya da ticari bir mekânın iç düzenini, yalnızca görsel olarak değil, günlük kullanım alışkanlıkları ve gerçek yaşam ihtiyaçlarıyla birlikte ele alıyoruz. Ankara'da mekân planlamadan aydınlatma ve malzeme seçimine kadar iç mimarlık sürecinin tamamını yürütüyoruz.",
         "audience": "Konut ya da ticari bir mekânın iç düzenini yeniden kurgulamak isteyenler için.",
         "scope": [
           "Mekân planlama",
@@ -121,7 +129,7 @@
         "slug": "anahtar-teslim",
         "title": "Anahtar Teslim Uygulama",
         "tag": "Anahtar Teslim",
-        "cardText": "Tasarımdan uygulamaya kadar bütün süreci tek sorumluluk altında yönetiyor, kullanıma hazır mekânlar teslim ediyoruz.",
+        "cardText": "Tasarımdan uygulamaya kadar bütün süreci tek sorumluluk altında yönetiyor, Ankara ve çevresinde kullanıma hazır mekânlar teslim ediyoruz. Villa, konut ya da ticari yapınızda ayrı ayrı ekiplerle uğraşmak yerine tek bir muhatapla ilerlersiniz.",
         "audience": "Birden fazla ekiple ayrı ayrı uğraşmak istemeyen, tek muhatapla ilerlemek isteyenler için.",
         "scope": [
           "Ön keşif",
@@ -139,7 +147,7 @@
         "slug": "tadilat-yenileme",
         "title": "Tadilat ve Yenileme",
         "tag": "Tadilat",
-        "cardText": "Mevcut mekânın korunması gereken özelliklerini belirliyor, kullanım ve teknik ihtiyaçlara göre yeniden düzenliyoruz.",
+        "cardText": "Mevcut evinizin, ofisinizin ya da ticari mekânınızın korunması gereken özelliklerini belirliyor, kullanım ve teknik ihtiyaçlara göre yeniden düzenliyoruz. Ankara'da mutfak ve banyo yenilemesinden tam kapsamlı tadilata kadar geniş bir yelpazede çalışıyoruz.",
         "audience": "Mevcut konut, ofis ya da ticari mekânını yenilemek isteyenler için.",
         "scope": [
           "Mevcut durum analizi",
@@ -157,7 +165,7 @@
         "slug": "konsept-tasarim",
         "title": "Konsept Tasarım",
         "tag": "Konsept",
-        "cardText": "Projenin tasarım dilini; kullanıcı, işlev, malzeme ve mekânsal atmosfer üzerinden bütüncül şekilde oluşturuyoruz.",
+        "cardText": "Projenin tasarım dilini; kullanıcı, işlev, malzeme ve mekânsal atmosfer üzerinden bütüncül şekilde oluşturuyoruz. Özellikle Ankara'daki kafe, restoran, mağaza ve ofis projelerinde kimliği güçlü bir konsept, markanın mekânla kurduğu ilişkiyi baştan doğru kurar.",
         "audience": "Kafe, restoran, mağaza ya da ofis gibi kimliği güçlü bir mekân kurgulamak isteyen projeler için.",
         "scope": [
           "Tasarım hikayesi",
@@ -175,7 +183,7 @@
         "slug": "ticari-mekan",
         "title": "Ticari Mekân Tasarımı",
         "tag": "Ticari Mekân",
-        "cardText": "Marka kimliği, kullanıcı deneyimi ve işletme ihtiyaçlarını bir araya getirerek işlevsel ticari mekânlar tasarlıyoruz.",
+        "cardText": "Marka kimliği, kullanıcı deneyimi ve işletme ihtiyaçlarını bir araya getirerek Ankara'da işlevsel ticari mekânlar tasarlıyoruz. Ofis, mağaza, kafe, showroom ve otel projelerinde tasarımdan uygulamaya kadar sürecin tamamını üstleniyoruz.",
         "audience": "Marka deneyimini mekâna taşımak isteyen işletmeler için.",
         "scope": [
           "Ofis",
@@ -193,7 +201,7 @@
         "slug": "ozel-mobilya",
         "title": "Mobilya ve Özel Üretim",
         "tag": "Özel Üretim",
-        "cardText": "Mekâna, ölçülere ve kullanım biçimine özel sabit ve hareketli mobilyalar tasarlıyor; üretim ve montaj süreçlerini takip ediyoruz.",
+        "cardText": "Mekâna, ölçülere ve kullanım biçimine özel sabit ve hareketli mobilyalar tasarlıyor; üretim ve montaj süreçlerini baştan sona takip ediyoruz. Standart mobilyanın karşılamadığı ihtiyaçlarda Ankara içinde ölçüye özel çözümler sunuyoruz.",
         "audience": "Standart mobilyanın karşılamadığı, ölçüye özel çözüm arayan projeler için.",
         "scope": [
           "Mutfak mobilyaları",
@@ -211,7 +219,7 @@
         "slug": "3d-gorsellestirme",
         "title": "3D Görselleştirme ve Proje Sunumu",
         "tag": "Proje Sunumu",
-        "cardText": "Tasarım kararlarını uygulama öncesinde anlaşılır hâle getiren 3D, 360° ve dijital proje sunumları hazırlıyoruz.",
+        "cardText": "Tasarım kararlarını uygulama öncesinde anlaşılır hâle getiren fotogerçekçi 3D render, 360° mekân ön izlemesi ve dijital proje sunumları hazırlıyoruz. Ankara'daki projelerinizde son hâlini görmeden karar vermek zorunda kalmazsınız.",
         "audience": "Uygulama öncesi tasarımı netlikle görmek ve karar sürecini hızlandırmak isteyen müşteriler için.",
         "scope": [
           "Fotogerçekçi iç mekân renderları",
@@ -229,7 +237,7 @@
         "slug": "danismanlik",
         "title": "Mimari Danışmanlık ve Proje Yönetimi",
         "tag": "Danışmanlık",
-        "cardText": "Tasarım ve uygulama sürecindeki kritik kararlarda teknik ve estetik değerlendirme desteği sağlıyoruz.",
+        "cardText": "Tasarım ve uygulama sürecindeki kritik kararlarda teknik ve estetik değerlendirme desteği sağlıyoruz. Kendi ekibinizle ilerlerken Ankara'da ikinci bir uzman görüşe, malzeme seçiminde ya da şantiye kontrolünde desteğe ihtiyaç duyduğunuzda yanınızdayız.",
         "audience": "Kendi ekibiyle ilerleyen ama teknik ve estetik konuda ikinci bir göz isteyen müşteriler için.",
         "scope": [
           "Proje veya plan değerlendirmesi",
@@ -267,25 +275,25 @@
   },
   "process": {
     "heading": "Sürecimiz",
-    "intro": "Ön keşiften anahtar teslimine kadar dört net aşama. Her aşamada ne olacağını, ne kadar süreceğini baştan biliyorsunuz.",
+    "intro": "Ankara'da yürüttüğümüz her proje aynı dört aşamadan geçer: ön keşif, tasarım ve teklif, uygulama, teslim. Bu netlik sayesinde projenizin hangi aşamada olduğunu, sırada ne olduğunu ve ne zaman biteceğini baştan biliyorsunuz.",
     "steps": [
       {
-        "index": "Rev. 01",
+        "index": "01",
         "title": "Ön Keşif",
         "body": "Projenizde yerinde keşif yapıyor; ihtiyaç, bütçe ve zaman çizelgenizi birlikte netleştiriyoruz."
       },
       {
-        "index": "Rev. 02",
+        "index": "02",
         "title": "Tasarım & Teklif",
         "body": "Konsept tasarımı, malzeme paletini ve uygulama planını hazırlıyor; kapsam ve maliyeti net kalemler halinde sunuyoruz."
       },
       {
-        "index": "Rev. 03",
+        "index": "03",
         "title": "Uygulama",
         "body": "Şantiye yönetimini üstleniyor, imalat takibini yapıyor ve süreç boyunca düzenli olarak raporluyoruz."
       },
       {
-        "index": "Rev. 04",
+        "index": "04",
         "title": "Teslim",
         "body": "Son kontrolleri tamamlıyor, projenizi eksiksiz ve kullanıma hazır şekilde teslim ediyoruz."
       }
@@ -293,17 +301,17 @@
   },
   "about": {
     "heading": "Hakkımızda",
-    "intro": "Miray Mimarlık, Ankara merkezli bir iç mimarlık ve mimarlık ofisidir.",
+    "intro": "Miray Mimarlık, Ankara merkezli bir mimarlık ve iç mimarlık ofisidir. Konuttan villaya, ofisten ticari mekâna kadar her ölçekteki projede tasarımdan uygulamaya kadar süreci tek ekiple yürütüyor; Ankara ve çevresinde yaşayan müşterilerimize hem Türkçe hem İngilizce hizmet veriyoruz.",
     "philosophyHeading": "Yaklaşımımız",
-    "philosophyBody": "Sade ve malzemeye sadık bir tasarım dili benimsiyoruz: doğal ahşap, taş ve mat metal yüzeyler; gereksiz detaydan arındırılmış mekanlar. Her proje, mekanı kullanacak kişilerin gerçek ihtiyaçlarından yola çıkar.",
+    "philosophyBody": "Sade ve malzemeye sadık bir tasarım dili benimsiyoruz: doğal ahşap, taş ve mat metal yüzeyler; gereksiz detaydan arındırılmış mekânlar. Her proje, mekânı kullanacak kişilerin gerçek ihtiyaçlarından ve arazinin, ışığın, yapının kendi karakterinden yola çıkar; Ankara'nın iklimi ve yerel yapı kültürü de bu kararların doğal bir parçasıdır.",
     "structureHeading": "Tek Ekip, Tek Sorumluluk",
-    "structureBody": "Tasarım ve uygulamayı aynı ekip yürütür. Mimar, uygulama ekibi ve proje yöneticisi arasında koordinasyon derdi yaşamazsınız; tek muhatapla, baştan sona aynı ekiple ilerlersiniz.",
+    "structureBody": "Tasarım ve uygulamayı aynı ekip yürütür. Mimar, uygulama ekibi ve proje yöneticisi arasında koordinasyon derdi yaşamazsınız; ön keşiften anahtar teslimine kadar tek muhatapla, baştan sona aynı ekiple ilerlersiniz.",
     "languageHeading": "Türkçe ve İngilizce Hizmet",
-    "languageBody": "Ankara'da yaşayan yerli ve yabancı müşterilerimiz için sürecin tamamını hem Türkçe hem İngilizce yürütüyoruz."
+    "languageBody": "Ankara'da yaşayan yerli ve yabancı müşterilerimiz için ön keşiften teslimine kadar sürecin tamamını hem Türkçe hem İngilizce yürütüyoruz; yurt dışında yaşayıp Ankara'da villa ya da ofis projesi geliştiren müşterilerimizle de rahatlıkla çalışıyoruz."
   },
   "contact": {
     "heading": "İletişim",
-    "intro": "Tadilat, anahtar teslim proje ya da iç mimarlık danışmanlığı için bize ulaşın; ön keşif talebinizi aşağıdaki formdan iletebilirsiniz.",
+    "intro": "Ankara'da villa tadilatı, anahtar teslim bir proje ya da iç mimarlık danışmanlığı için bize ulaşın. Ön keşif talebinizi aşağıdaki formdan iletebilir, dilerseniz doğrudan arayarak ya da yazarak da sürece başlayabilirsiniz.",
     "detailsHeading": "İletişim Bilgileri",
     "phoneLabel": "Telefon",
     "emailLabel": "E-posta",
@@ -324,11 +332,12 @@
   },
   "projects": {
     "heading": "Projelerimiz",
-    "intro": "Tadilattan anahtar teslim uygulamaya kadar proje sunumlarımız.",
-    "sampleNotice": "Bu sayfadaki proje bir örnek şablondur — gerçek proje görselleri ve bilgileri yakında yerini alacak.",
+    "intro": "Ankara'da tamamladığımız ve devam eden tadilat, anahtar teslim ve iç mimarlık projelerinden seçtiğimiz sunumlar. Her proje, mekânın gerçek ihtiyaçlarına göre şekillenen ayrı bir çözüm sürecidir.",
     "viewProject": "Projeyi İncele",
     "backToProjects": "Tüm Projeler",
     "gallerySectionHeading": "Proje Galerisi",
+    "ctaHeading": "Benzer bir proje için görüşelim.",
+    "ctaButton": "Ön Keşif Talep Et",
     "specs": {
       "location": "Konum",
       "year": "Yıl",
@@ -346,14 +355,202 @@
     },
     "items": [
       {
-        "slug": "ornek-proje",
-        "title": "Örnek Proje",
+        "slug": "atso-renovasyon",
+        "title": "ATSO Ofis Renovasyonu",
         "location": "Ankara",
         "year": "2026",
-        "area": "320 m²",
+        "area": "450 m²",
+        "category": "Ticari & Ofis",
+        "image": "/images/projects/atso-renovasyon/atso-01.jpeg",
+        "gallery": [
+          "/images/projects/atso-renovasyon/atso-01.jpeg",
+          "/images/projects/atso-renovasyon/atso-02.jpeg",
+          "/images/projects/atso-renovasyon/atso-03.jpeg",
+          "/images/projects/atso-renovasyon/atso-04.jpeg",
+          "/images/projects/atso-renovasyon/atso-05.jpeg",
+          "/images/projects/atso-renovasyon/atso-06.jpeg",
+          "/images/projects/atso-renovasyon/atso-07.jpeg",
+          "/images/projects/atso-renovasyon/atso-08.jpeg",
+          "/images/projects/atso-renovasyon/atso-09.jpeg",
+          "/images/projects/atso-renovasyon/atso-10.jpeg",
+          "/images/projects/atso-renovasyon/atso-11.jpeg",
+          "/images/projects/atso-renovasyon/atso-12.jpeg",
+          "/images/projects/atso-renovasyon/atso-13.jpeg",
+          "/images/projects/atso-renovasyon/atso-14.jpeg",
+          "/images/projects/atso-renovasyon/atso-15.jpeg",
+          "/images/projects/atso-renovasyon/atso-16.jpeg",
+          "/images/projects/atso-renovasyon/atso-17.jpeg",
+          "/images/projects/atso-renovasyon/atso-18.jpeg",
+          "/images/projects/atso-renovasyon/atso-19.jpeg"
+        ],
+        "summary": "ATSO Genel Merkez Yönetim Katı & Operasyonel Ofis Alanları Renovasyonu.",
+        "body": "Ankara ATSO yönetim katı ve çalışma alanları; ahşap kaplamalar, cam bölme sistemleri ve entegre aydınlatma detaylarıyla yenilendi."
+      },
+      {
+        "slug": "oktay-kunt-ofis",
+        "title": "Oktay Kunt Ofis Tasarımı",
+        "location": "Ankara / Çankaya",
+        "year": "2026",
+        "area": "280 m²",
+        "category": "Ticari & Ofis",
+        "image": "/images/projects/oktay-kunt-ofis/oktay-kunt-01.jpeg",
+        "gallery": [
+          "/images/projects/oktay-kunt-ofis/oktay-kunt-01.jpeg",
+          "/images/projects/oktay-kunt-ofis/oktay-kunt-02.jpeg",
+          "/images/projects/oktay-kunt-ofis/oktay-kunt-03.jpeg",
+          "/images/projects/oktay-kunt-ofis/oktay-kunt-04.jpeg",
+          "/images/projects/oktay-kunt-ofis/oktay-kunt-05.jpeg",
+          "/images/projects/oktay-kunt-ofis/oktay-kunt-06.jpeg",
+          "/images/projects/oktay-kunt-ofis/oktay-kunt-07.jpeg",
+          "/images/projects/oktay-kunt-ofis/oktay-kunt-08.jpeg",
+          "/images/projects/oktay-kunt-ofis/oktay-kunt-09.jpeg"
+        ],
+        "summary": "Özel Yönetim & Danışmanlık Ofisi İç Mimarlık Projesi.",
+        "body": "Modern çizgilere sahip özel imalat mobilyalar, akustik duvar panelleri ve sıcak aydınlatma armatürleri ile tasarlanan yönetim ofisi."
+      },
+      {
+        "slug": "ornek-daire-1plus1",
+        "title": "1+1 Örnek Daire İç Mimarlık",
+        "location": "Ankara",
+        "year": "2026",
+        "area": "65 m²",
         "category": "İç Mimarlık",
-        "summary": "Galeri ve proje detay sayfasının son sunumunu göstermek için hazırlanmış bir örnek şablon.",
-        "body": "Gerçek projelerimiz tamamlandıkça bu sayfa; proje fotoğrafları, malzeme detayları, 360° iç mekan turu ve drone görüntüleriyle güncellenecek. Şu an gördüğünüz düzen, sunumun son halini temsil eder."
+        "image": "/images/projects/ornek-daire-1plus1/daire-01.jpeg",
+        "gallery": [
+          "/images/projects/ornek-daire-1plus1/daire-01.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-02.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-03.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-04.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-05.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-06.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-07.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-08.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-09.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-10.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-11.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-12.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-13.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-14.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-15.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-16.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-17.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-18.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-19.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-20.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-21.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-22.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-23.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-24.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-25.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-26.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-27.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-28.jpeg"
+        ],
+        "summary": "Kompakt Alan Fonksiyonel Lüks İç Mekan Tasarımı.",
+        "body": "Özel depolama çözümleri ve ışık kurgusuyla ferah bir yaşam alanı oluşturan 1+1 konut tasarımı."
+      },
+      {
+        "slug": "apartman-giris-tasarimi",
+        "title": "Apartman Giriş & Lobi Yenileme",
+        "location": "Ankara",
+        "year": "2026",
+        "area": "120 m²",
+        "category": "Tadilat",
+        "image": "/images/projects/apartman-giris-tasarimi/apartman-01.jpeg",
+        "gallery": [
+          "/images/projects/apartman-giris-tasarimi/apartman-01.jpeg",
+          "/images/projects/apartman-giris-tasarimi/apartman-02.jpeg",
+          "/images/projects/apartman-giris-tasarimi/apartman-03.jpeg",
+          "/images/projects/apartman-giris-tasarimi/apartman-04.jpeg",
+          "/images/projects/apartman-giris-tasarimi/apartman-05.jpeg",
+          "/images/projects/apartman-giris-tasarimi/apartman-06.jpeg",
+          "/images/projects/apartman-giris-tasarimi/apartman-07.jpeg"
+        ],
+        "summary": "Prestijli Bina Giriş Lobi Tasarımı ve Aydınlatma Yenilemesi.",
+        "body": "Doğal mermer detaylar ve ahşap çıta panellerle yenilenen apartman giriş ve karşılama alanı."
+      },
+      {
+        "slug": "egeay-makina-kis-bahcesi",
+        "title": "Egeay Makina Kış Bahçesi",
+        "location": "Ankara",
+        "year": "2026",
+        "area": "180 m²",
+        "category": "Ticari & Ofis",
+        "image": "/images/projects/egeay-makina-kis-bahcesi/egeay-01.jpeg",
+        "gallery": [
+          "/images/projects/egeay-makina-kis-bahcesi/egeay-01.jpeg",
+          "/images/projects/egeay-makina-kis-bahcesi/egeay-02.jpeg",
+          "/images/projects/egeay-makina-kis-bahcesi/egeay-03.jpeg",
+          "/images/projects/egeay-makina-kis-bahcesi/egeay-04.jpeg",
+          "/images/projects/egeay-makina-kis-bahcesi/egeay-05.jpeg",
+          "/images/projects/egeay-makina-kis-bahcesi/egeay-06.jpeg",
+          "/images/projects/egeay-makina-kis-bahcesi/egeay-07.jpeg"
+        ],
+        "summary": "Kurumsal Kış Bahçesi & Dinlenme Alanı Tasarımı.",
+        "body": "Cam strüktür ve doğal peyzaj ögeleriyle harmanlanmış sosyal etkileşim ve dinlenme mekanı."
+      },
+      {
+        "slug": "japon-pazari-makam-odasi",
+        "title": "Japon Pazarı Makam Odası",
+        "location": "Ankara",
+        "year": "2026",
+        "area": "90 m²",
+        "category": "Ticari & Ofis",
+        "image": "/images/projects/japon-pazari-makam-odasi/japon-01.jpeg",
+        "gallery": [
+          "/images/projects/japon-pazari-makam-odasi/japon-01.jpeg",
+          "/images/projects/japon-pazari-makam-odasi/japon-02.jpeg",
+          "/images/projects/japon-pazari-makam-odasi/japon-03.jpeg",
+          "/images/projects/japon-pazari-makam-odasi/japon-04.jpeg",
+          "/images/projects/japon-pazari-makam-odasi/japon-05.jpeg",
+          "/images/projects/japon-pazari-makam-odasi/japon-06.jpeg",
+          "/images/projects/japon-pazari-makam-odasi/japon-07.jpeg",
+          "/images/projects/japon-pazari-makam-odasi/japon-08.jpeg",
+          "/images/projects/japon-pazari-makam-odasi/japon-09.jpeg"
+        ],
+        "summary": "Yönetici Makam Odası & Toplantı Alanı İç Mimarlık Projesi.",
+        "body": "Özel ahşap işçiliği ve gizli aydınlatma detaylarıyla tasarlanmış prestijli yönetici mekanı."
+      },
+      {
+        "slug": "makam-odasi-tasarimi",
+        "title": "Makam Odası & Yönetici Süiti",
+        "location": "Ankara",
+        "year": "2026",
+        "area": "110 m²",
+        "category": "Ticari & Ofis",
+        "image": "/images/projects/makam-odasi-tasarimi/makam-01.jpeg",
+        "gallery": [
+          "/images/projects/makam-odasi-tasarimi/makam-01.jpeg",
+          "/images/projects/makam-odasi-tasarimi/makam-02.jpeg",
+          "/images/projects/makam-odasi-tasarimi/makam-03.jpeg"
+        ],
+        "summary": "Lüks Yönetici Odası İç Mekan Tasarımı.",
+        "body": "Deri kaplama üniteler ve entegre kitaplık detaylarıyla şekillendirilen lüks makam odası."
+      },
+      {
+        "slug": "soylu-ailesi-villa",
+        "title": "Soylu Ailesi Müstakil Villa Projesi",
+        "location": "Ankara / İncek",
+        "year": "2026",
+        "area": "550 m²",
+        "category": "Villa & Konut",
+        "image": "/images/projects/soylu-ailesi-villa/soylu-01.jpeg",
+        "gallery": [
+          "/images/projects/soylu-ailesi-villa/soylu-01.jpeg",
+          "/images/projects/soylu-ailesi-villa/soylu-02.jpeg",
+          "/images/projects/soylu-ailesi-villa/soylu-03.jpeg",
+          "/images/projects/soylu-ailesi-villa/soylu-04.jpeg",
+          "/images/projects/soylu-ailesi-villa/soylu-05.jpeg",
+          "/images/projects/soylu-ailesi-villa/soylu-06.jpeg",
+          "/images/projects/soylu-ailesi-villa/soylu-07.jpeg",
+          "/images/projects/soylu-ailesi-villa/soylu-08.jpeg",
+          "/images/projects/soylu-ailesi-villa/soylu-09.jpeg",
+          "/images/projects/soylu-ailesi-villa/soylu-10.jpeg",
+          "/images/projects/soylu-ailesi-villa/soylu-11.jpeg",
+          "/images/projects/soylu-ailesi-villa/soylu-12.jpeg"
+        ],
+        "summary": "Müstakil Lüks Villa İç Mimarlık ve Peyzaj Tasarımı.",
+        "body": "Geniş galeri boşlukları, özel şömine kurgusu ve masif malzeme tercihleriyle hayata geçirilen villa projesi."
       }
     ]
   },

@@ -27,7 +27,11 @@
     },
     "preAssessment": {
       "title": "Pre-Assessment Form | Miray Mimarlık",
-      "description": "Share a few details about your project and pick a date, and Miray Mimarlık's team will reach out to confirm your site visit."
+      "description": "Share a few details about your project and select a suitable date, and the Miray Mimarlık team will contact you for a site visit."
+    },
+    "blog": {
+      "title": "Architecture & Interior Design Blog | Miray Mimarlık",
+      "description": "Ankara interior design guide, villa design, turnkey renovation costs and modern space ideas."
     }
   },
   "nav": {
@@ -36,8 +40,9 @@
     "services": "Services",
     "process": "Process",
     "projects": "Projects",
+    "blog": "Blog",
     "contact": "Contact",
-    "cta": "Request a Site Visit"
+    "cta": "Request Pre-Assessment"
   },
   "hero": {
     "eyebrow": "Miray Mimarlık — Ankara",
@@ -50,7 +55,7 @@
     "plateLocation": "Ankara, Türkiye"
   },
   "home": {
-    "selectedHeading": "Selected Projects",
+    "selectedHeading": "Featured Projects",
     "selectedIntro": "Featured presentations, from villa renovation to turnkey construction.",
     "archiveBadge": "Project Archive",
     "archiveNote": "Preview — photography and video in progress",
@@ -67,11 +72,14 @@
     "galleryCta": "View the Gallery",
     "ctaBandHeading": "Let's take the first step for your project.",
     "ctaBandBody": "Send us your request and our team will get back to you within one business day.",
-    "ctaBandButton": "Request a Site Visit"
+    "ctaBandButton": "Request a Site Visit",
+    "seoEyebrow": "OUR SERVICE AREAS",
+    "seoHeading": "Services We Offer in Ankara",
+    "seoIntro": "As Miray Mimarlık, we offer a broad range of architecture and interior architecture services across Ankara and the surrounding region, from homes to commercial spaces. From architectural design for a new building, to interior architecture and spatial design for an existing apartment; from turnkey construction of a villa to the renovation of your home or office, the same team stays with you at every stage. For cafés, retail spaces and offices, we develop a distinct concept design and shape commercial spaces around your brand identity. When you need it, we also offer custom furniture production, 3D visualization and project presentations that make decisions easier before construction, or simply a second technical and aesthetic opinion through architectural consulting. Wherever you are in Ankara, we work out the right service for your project together with you."
   },
   "services": {
     "heading": "Our Services",
-    "intro": "From architectural design to turnkey construction, interior architecture to project presentation — end-to-end support across nine service areas in Ankara and the surrounding region.",
+    "intro": "",
     "primaryHeading": "Core Services",
     "specialtyHeading": "Specialty Services",
     "scopeHeading": "Scope",
@@ -85,7 +93,7 @@
         "slug": "mimari-projelendirme",
         "title": "Architectural Design",
         "tag": "Architecture",
-        "cardText": "We develop original, buildable architectural designs shaped by the site, user needs and technical requirements.",
+        "cardText": "For a new building or an addition to an existing one in Ankara, we develop original, buildable architectural designs shaped by the site, its surroundings, user needs and technical requirements. We stay with you from the permit process through to construction detail.",
         "audience": "For property owners who need architectural design and formal process support for a new building or an extension/renovation.",
         "scope": [
           "Preparing the brief",
@@ -103,7 +111,7 @@
         "slug": "ic-mimarlik",
         "title": "Interior Architecture & Spatial Design",
         "tag": "Interior Architecture",
-        "cardText": "We approach interiors not just visually, but through daily habits and real living needs.",
+        "cardText": "We approach the interior layout of a home or commercial space not just visually, but through real daily habits and living needs. In Ankara, we run the full interior architecture process, from space planning to lighting and material selection.",
         "audience": "For anyone looking to rethink the interior layout of a home or commercial space.",
         "scope": [
           "Space planning",
@@ -121,7 +129,7 @@
         "slug": "anahtar-teslim",
         "title": "Turnkey Construction",
         "tag": "Turnkey",
-        "cardText": "We manage the entire process, from design to construction, under one responsibility, and hand over move-in-ready spaces.",
+        "cardText": "We manage the entire process, from design to construction, under one responsibility, and hand over move-in-ready spaces across Ankara and the surrounding region. Instead of coordinating separate teams for your villa, home or commercial project, you work with one point of contact.",
         "audience": "For clients who don't want to coordinate multiple separate teams and prefer a single point of contact.",
         "scope": [
           "Site visit",
@@ -139,7 +147,7 @@
         "slug": "tadilat-yenileme",
         "title": "Renovation",
         "tag": "Renovation",
-        "cardText": "We identify what's worth preserving in the existing space and rework it around real use and technical needs.",
+        "cardText": "We identify what's worth preserving in your existing home, office or commercial space in Ankara, and rework it around real use and technical needs. We handle everything from a kitchen and bathroom refresh to a full renovation.",
         "audience": "For anyone renovating an existing home, office or commercial space.",
         "scope": [
           "Current-condition assessment",
@@ -157,7 +165,7 @@
         "slug": "konsept-tasarim",
         "title": "Concept Design",
         "tag": "Concept",
-        "cardText": "We build the project's design language as a whole — through user, function, material and spatial atmosphere.",
+        "cardText": "We build a project's design language as a whole, through user, function, material and spatial atmosphere. For cafés, restaurants, retail spaces and offices in Ankara especially, a strong concept sets the right relationship between brand and space from the start.",
         "audience": "For projects that need a strong identity — cafés, restaurants, retail spaces and offices in particular.",
         "scope": [
           "Design narrative",
@@ -175,7 +183,7 @@
         "slug": "ticari-mekan",
         "title": "Commercial Space Design",
         "tag": "Commercial",
-        "cardText": "We bring together brand identity, user experience and business needs to design functional commercial spaces.",
+        "cardText": "We bring together brand identity, user experience and business needs to design functional commercial spaces in Ankara. Across offices, retail stores, cafés, showrooms and hotels, we carry the process from design through construction.",
         "audience": "For businesses looking to carry their brand experience into physical space.",
         "scope": [
           "Offices",
@@ -193,7 +201,7 @@
         "slug": "ozel-mobilya",
         "title": "Custom Furniture & Production",
         "tag": "Custom Production",
-        "cardText": "We design fixed and movable furniture custom-fit to the space, dimensions and way it's used — and follow through on production and installation.",
+        "cardText": "We design fixed and movable furniture custom-fit to the space, dimensions and way it's used, and follow through on production and installation ourselves. Where off-the-shelf furniture doesn't fit, we offer made-to-measure solutions across Ankara.",
         "audience": "For projects where off-the-shelf furniture doesn't fit and a made-to-measure solution is needed.",
         "scope": [
           "Kitchen furniture",
@@ -211,7 +219,7 @@
         "slug": "3d-gorsellestirme",
         "title": "3D Visualization & Project Presentation",
         "tag": "Project Presentation",
-        "cardText": "We prepare 3D, 360° and digital project presentations that make design decisions clear before construction begins.",
+        "cardText": "We prepare photorealistic 3D renders, 360° space previews and digital project presentations that make design decisions clear before construction begins. On your Ankara project, you won't have to decide without seeing the result first.",
         "audience": "For clients who want to see the design clearly before building, and speed up decision-making.",
         "scope": [
           "Photorealistic interior renders",
@@ -229,7 +237,7 @@
         "slug": "danismanlik",
         "title": "Architectural Consulting & Project Management",
         "tag": "Consulting",
-        "cardText": "We provide technical and aesthetic evaluation support for the critical decisions in a design or construction process.",
+        "cardText": "We provide technical and aesthetic evaluation support for the critical decisions in a design or construction process. If you're running your own team in Ankara and want a second expert opinion — on material choice or site inspection — we're available.",
         "audience": "For clients running their own team who want a second technical and aesthetic opinion.",
         "scope": [
           "Project or plan review",
@@ -267,25 +275,25 @@
   },
   "process": {
     "heading": "Our Process",
-    "intro": "Four clear stages from first visit to handover. You know what happens at each stage, and how long it takes, from the start.",
+    "intro": "Every project we run in Ankara goes through the same four stages: site visit, design & proposal, construction, handover. That clarity means you always know where your project stands, what happens next, and when it will be done.",
     "steps": [
       {
-        "index": "Rev. 01",
+        "index": "01",
         "title": "Site Visit",
         "body": "We visit your project in person and align on needs, budget and timeline together."
       },
       {
-        "index": "Rev. 02",
+        "index": "02",
         "title": "Design & Proposal",
         "body": "We prepare the concept design, material palette and construction plan, and present scope and cost as clear line items."
       },
       {
-        "index": "Rev. 03",
+        "index": "03",
         "title": "Construction",
         "body": "We manage the site, track fabrication and installation, and report progress to you on a regular schedule."
       },
       {
-        "index": "Rev. 04",
+        "index": "04",
         "title": "Handover",
         "body": "We complete final checks and hand your project over complete and ready to use, keys in hand."
       }
@@ -293,17 +301,17 @@
   },
   "about": {
     "heading": "About Us",
-    "intro": "Miray Mimarlık is an Ankara-based interior architecture and design studio.",
+    "intro": "Miray Mimarlık is an Ankara-based architecture and interior architecture studio. Across every scale of project — from homes and villas to offices and commercial spaces — the same team carries the work from design through construction, and we serve clients across Ankara and the surrounding region in both Turkish and English.",
     "philosophyHeading": "Our Approach",
-    "philosophyBody": "We work in a quiet, material-honest design language: natural wood, stone and matte metal surfaces, and spaces stripped of unnecessary detail. Every project starts from the real needs of the people who will use the space.",
+    "philosophyBody": "We work in a quiet, material-honest design language: natural wood, stone and matte metal surfaces, and spaces stripped of unnecessary detail. Every project starts from the real needs of the people who will use the space, and from the site's own light, character and structure — Ankara's climate and local building culture are a natural part of those decisions.",
     "structureHeading": "One Team, One Point of Responsibility",
-    "structureBody": "The same team carries a project from design through construction. There's no coordination gap between architect, contractor and project manager — you work with one team, start to finish.",
+    "structureBody": "The same team carries a project from design through construction. There's no coordination gap between architect, contractor and project manager — from the first site visit to handover, you work with one team, start to finish.",
     "languageHeading": "Service in Turkish and English",
-    "languageBody": "For both local and international clients living in Ankara, we run the entire process in both Turkish and English."
+    "languageBody": "For both local and international clients living in Ankara, we run the entire process — from pre-assessment to handover — in both Turkish and English, and we regularly work with clients based abroad who are developing a villa or office project in Ankara."
   },
   "contact": {
     "heading": "Contact",
-    "intro": "Reach out for a renovation, turnkey project, or interior architecture consultation — you can send your site-visit request through the form below.",
+    "intro": "Reach out about a villa renovation, a turnkey project, or interior architecture consulting in Ankara. Send your pre-assessment request through the form below, or start the conversation directly by phone or email.",
     "detailsHeading": "Contact Details",
     "phoneLabel": "Phone",
     "emailLabel": "Email",
@@ -324,11 +332,12 @@
   },
   "projects": {
     "heading": "Our Projects",
-    "intro": "Project presentations, from renovation to turnkey construction.",
-    "sampleNotice": "The project on this page is a sample template — real project photography and details will take its place soon.",
+    "intro": "A selection of the renovation, turnkey and interior architecture projects we've completed and are working on across Ankara. Each project is its own process, shaped around the real needs of the space.",
     "viewProject": "View Project",
     "backToProjects": "All Projects",
     "gallerySectionHeading": "Project Gallery",
+    "ctaHeading": "Let's talk about a similar project.",
+    "ctaButton": "Request a Site Visit",
     "specs": {
       "location": "Location",
       "year": "Year",
@@ -346,14 +355,202 @@
     },
     "items": [
       {
-        "slug": "ornek-proje",
-        "title": "Sample Project",
+        "slug": "atso-renovasyon",
+        "title": "ATSO Ofis Renovasyonu",
         "location": "Ankara",
         "year": "2026",
-        "area": "320 m²",
-        "category": "Interior Architecture",
-        "summary": "A sample template prepared to show the final layout of the gallery and project detail pages.",
-        "body": "As our real projects are completed, this page will be updated with project photography, material details, a 360° interior tour and drone footage. The layout you see now represents the final presentation."
+        "area": "450 m²",
+        "category": "Ticari & Ofis",
+        "image": "/images/projects/atso-renovasyon/atso-01.jpeg",
+        "gallery": [
+          "/images/projects/atso-renovasyon/atso-01.jpeg",
+          "/images/projects/atso-renovasyon/atso-02.jpeg",
+          "/images/projects/atso-renovasyon/atso-03.jpeg",
+          "/images/projects/atso-renovasyon/atso-04.jpeg",
+          "/images/projects/atso-renovasyon/atso-05.jpeg",
+          "/images/projects/atso-renovasyon/atso-06.jpeg",
+          "/images/projects/atso-renovasyon/atso-07.jpeg",
+          "/images/projects/atso-renovasyon/atso-08.jpeg",
+          "/images/projects/atso-renovasyon/atso-09.jpeg",
+          "/images/projects/atso-renovasyon/atso-10.jpeg",
+          "/images/projects/atso-renovasyon/atso-11.jpeg",
+          "/images/projects/atso-renovasyon/atso-12.jpeg",
+          "/images/projects/atso-renovasyon/atso-13.jpeg",
+          "/images/projects/atso-renovasyon/atso-14.jpeg",
+          "/images/projects/atso-renovasyon/atso-15.jpeg",
+          "/images/projects/atso-renovasyon/atso-16.jpeg",
+          "/images/projects/atso-renovasyon/atso-17.jpeg",
+          "/images/projects/atso-renovasyon/atso-18.jpeg",
+          "/images/projects/atso-renovasyon/atso-19.jpeg"
+        ],
+        "summary": "ATSO Ofis Renovasyonu - Architectural & Interior Design Project.",
+        "body": "Interior design and application project for ATSO Ofis Renovasyonu located in Ankara."
+      },
+      {
+        "slug": "oktay-kunt-ofis",
+        "title": "Oktay Kunt Ofis Tasarımı",
+        "location": "Ankara / Çankaya",
+        "year": "2026",
+        "area": "280 m²",
+        "category": "Ticari & Ofis",
+        "image": "/images/projects/oktay-kunt-ofis/oktay-kunt-01.jpeg",
+        "gallery": [
+          "/images/projects/oktay-kunt-ofis/oktay-kunt-01.jpeg",
+          "/images/projects/oktay-kunt-ofis/oktay-kunt-02.jpeg",
+          "/images/projects/oktay-kunt-ofis/oktay-kunt-03.jpeg",
+          "/images/projects/oktay-kunt-ofis/oktay-kunt-04.jpeg",
+          "/images/projects/oktay-kunt-ofis/oktay-kunt-05.jpeg",
+          "/images/projects/oktay-kunt-ofis/oktay-kunt-06.jpeg",
+          "/images/projects/oktay-kunt-ofis/oktay-kunt-07.jpeg",
+          "/images/projects/oktay-kunt-ofis/oktay-kunt-08.jpeg",
+          "/images/projects/oktay-kunt-ofis/oktay-kunt-09.jpeg"
+        ],
+        "summary": "Oktay Kunt Ofis Tasarımı - Architectural & Interior Design Project.",
+        "body": "Interior design and application project for Oktay Kunt Ofis Tasarımı located in Ankara / Çankaya."
+      },
+      {
+        "slug": "ornek-daire-1plus1",
+        "title": "1+1 Örnek Daire İç Mimarlık",
+        "location": "Ankara",
+        "year": "2026",
+        "area": "65 m²",
+        "category": "İç Mimarlık",
+        "image": "/images/projects/ornek-daire-1plus1/daire-01.jpeg",
+        "gallery": [
+          "/images/projects/ornek-daire-1plus1/daire-01.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-02.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-03.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-04.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-05.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-06.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-07.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-08.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-09.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-10.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-11.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-12.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-13.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-14.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-15.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-16.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-17.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-18.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-19.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-20.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-21.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-22.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-23.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-24.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-25.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-26.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-27.jpeg",
+          "/images/projects/ornek-daire-1plus1/daire-28.jpeg"
+        ],
+        "summary": "1+1 Örnek Daire İç Mimarlık - Architectural & Interior Design Project.",
+        "body": "Interior design and application project for 1+1 Örnek Daire İç Mimarlık located in Ankara."
+      },
+      {
+        "slug": "apartman-giris-tasarimi",
+        "title": "Apartman Giriş & Lobi Yenileme",
+        "location": "Ankara",
+        "year": "2026",
+        "area": "120 m²",
+        "category": "Tadilat",
+        "image": "/images/projects/apartman-giris-tasarimi/apartman-01.jpeg",
+        "gallery": [
+          "/images/projects/apartman-giris-tasarimi/apartman-01.jpeg",
+          "/images/projects/apartman-giris-tasarimi/apartman-02.jpeg",
+          "/images/projects/apartman-giris-tasarimi/apartman-03.jpeg",
+          "/images/projects/apartman-giris-tasarimi/apartman-04.jpeg",
+          "/images/projects/apartman-giris-tasarimi/apartman-05.jpeg",
+          "/images/projects/apartman-giris-tasarimi/apartman-06.jpeg",
+          "/images/projects/apartman-giris-tasarimi/apartman-07.jpeg"
+        ],
+        "summary": "Apartman Giriş & Lobi Yenileme - Architectural & Interior Design Project.",
+        "body": "Interior design and application project for Apartman Giriş & Lobi Yenileme located in Ankara."
+      },
+      {
+        "slug": "egeay-makina-kis-bahcesi",
+        "title": "Egeay Makina Kış Bahçesi",
+        "location": "Ankara",
+        "year": "2026",
+        "area": "180 m²",
+        "category": "Ticari & Ofis",
+        "image": "/images/projects/egeay-makina-kis-bahcesi/egeay-01.jpeg",
+        "gallery": [
+          "/images/projects/egeay-makina-kis-bahcesi/egeay-01.jpeg",
+          "/images/projects/egeay-makina-kis-bahcesi/egeay-02.jpeg",
+          "/images/projects/egeay-makina-kis-bahcesi/egeay-03.jpeg",
+          "/images/projects/egeay-makina-kis-bahcesi/egeay-04.jpeg",
+          "/images/projects/egeay-makina-kis-bahcesi/egeay-05.jpeg",
+          "/images/projects/egeay-makina-kis-bahcesi/egeay-06.jpeg",
+          "/images/projects/egeay-makina-kis-bahcesi/egeay-07.jpeg"
+        ],
+        "summary": "Egeay Makina Kış Bahçesi - Architectural & Interior Design Project.",
+        "body": "Interior design and application project for Egeay Makina Kış Bahçesi located in Ankara."
+      },
+      {
+        "slug": "japon-pazari-makam-odasi",
+        "title": "Japon Pazarı Makam Odası",
+        "location": "Ankara",
+        "year": "2026",
+        "area": "90 m²",
+        "category": "Ticari & Ofis",
+        "image": "/images/projects/japon-pazari-makam-odasi/japon-01.jpeg",
+        "gallery": [
+          "/images/projects/japon-pazari-makam-odasi/japon-01.jpeg",
+          "/images/projects/japon-pazari-makam-odasi/japon-02.jpeg",
+          "/images/projects/japon-pazari-makam-odasi/japon-03.jpeg",
+          "/images/projects/japon-pazari-makam-odasi/japon-04.jpeg",
+          "/images/projects/japon-pazari-makam-odasi/japon-05.jpeg",
+          "/images/projects/japon-pazari-makam-odasi/japon-06.jpeg",
+          "/images/projects/japon-pazari-makam-odasi/japon-07.jpeg",
+          "/images/projects/japon-pazari-makam-odasi/japon-08.jpeg",
+          "/images/projects/japon-pazari-makam-odasi/japon-09.jpeg"
+        ],
+        "summary": "Japon Pazarı Makam Odası - Architectural & Interior Design Project.",
+        "body": "Interior design and application project for Japon Pazarı Makam Odası located in Ankara."
+      },
+      {
+        "slug": "makam-odasi-tasarimi",
+        "title": "Makam Odası & Yönetici Süiti",
+        "location": "Ankara",
+        "year": "2026",
+        "area": "110 m²",
+        "category": "Ticari & Ofis",
+        "image": "/images/projects/makam-odasi-tasarimi/makam-01.jpeg",
+        "gallery": [
+          "/images/projects/makam-odasi-tasarimi/makam-01.jpeg",
+          "/images/projects/makam-odasi-tasarimi/makam-02.jpeg",
+          "/images/projects/makam-odasi-tasarimi/makam-03.jpeg"
+        ],
+        "summary": "Makam Odası & Yönetici Süiti - Architectural & Interior Design Project.",
+        "body": "Interior design and application project for Makam Odası & Yönetici Süiti located in Ankara."
+      },
+      {
+        "slug": "soylu-ailesi-villa",
+        "title": "Soylu Ailesi Müstakil Villa Projesi",
+        "location": "Ankara / İncek",
+        "year": "2026",
+        "area": "550 m²",
+        "category": "Villa & Konut",
+        "image": "/images/projects/soylu-ailesi-villa/soylu-01.jpeg",
+        "gallery": [
+          "/images/projects/soylu-ailesi-villa/soylu-01.jpeg",
+          "/images/projects/soylu-ailesi-villa/soylu-02.jpeg",
+          "/images/projects/soylu-ailesi-villa/soylu-03.jpeg",
+          "/images/projects/soylu-ailesi-villa/soylu-04.jpeg",
+          "/images/projects/soylu-ailesi-villa/soylu-05.jpeg",
+          "/images/projects/soylu-ailesi-villa/soylu-06.jpeg",
+          "/images/projects/soylu-ailesi-villa/soylu-07.jpeg",
+          "/images/projects/soylu-ailesi-villa/soylu-08.jpeg",
+          "/images/projects/soylu-ailesi-villa/soylu-09.jpeg",
+          "/images/projects/soylu-ailesi-villa/soylu-10.jpeg",
+          "/images/projects/soylu-ailesi-villa/soylu-11.jpeg",
+          "/images/projects/soylu-ailesi-villa/soylu-12.jpeg"
+        ],
+        "summary": "Soylu Ailesi Müstakil Villa Projesi - Architectural & Interior Design Project.",
+        "body": "Interior design and application project for Soylu Ailesi Müstakil Villa Projesi located in Ankara / İncek."
       }
     ]
   },

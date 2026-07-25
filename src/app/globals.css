@@ -1,14 +1,14 @@
 @import "tailwindcss";
 
 :root {
-  --color-plaster: #ede9e2;
-  --color-canvas: #f7f5f0;
-  --color-ink: #211f1b;
-  --color-walnut: #6b4630;
-  --color-walnut-dark: #4f3324;
-  --color-brass: #ad8b54;
-  --color-mist: #8d877c;
-  --color-hairline: #d9d3c7;
+  --color-plaster: #f4efe9;
+  --color-canvas: #fcfaf7;
+  --color-ink: #1a1918;
+  --color-walnut: #3d2b1f;
+  --color-walnut-dark: #261911;
+  --color-brass: #b89659;
+  --color-mist: #6e6a64;
+  --color-hairline: rgba(0, 0, 0, 0.08);
 }
 
 @theme inline {
@@ -123,3 +123,138 @@ body {
   outline: 2px solid var(--color-walnut);
   outline-offset: 3px;
 }
+
+/* --- Award-Winning Animation Utilities & Keyframes --- */
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%) skewX(-15deg);
+  }
+  100% {
+    transform: translateX(200%) skewX(-15deg);
+  }
+}
+
+.animate-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.animate-shimmer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(237, 233, 226, 0.25) 50%,
+    transparent 100%
+  );
+  animation: shimmer 3s infinite cubic-bezier(0.4, 0, 0.2, 1);
+  pointer-events: none;
+}
+
+@keyframes float-gentle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-float {
+  animation: float-gentle 4s ease-in-out infinite;
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.4;
+  }
+  100% {
+    transform: scale(0.95);
+    opacity: 0.8;
+  }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes scroll-line {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+}
+
+.animate-scroll-line {
+  animation: scroll-line 2s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+/* Glassmorphism & Depth Utilities */
+.glass-panel {
+  background: rgba(247, 245, 240, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(217, 211, 199, 0.6);
+}
+
+.glass-panel-dark {
+  background: rgba(33, 31, 27, 0.85);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(173, 139, 84, 0.25);
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+/* Text & Line Reveal */
+@keyframes text-reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(120%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0%);
+  }
+}
+
+.reveal-text-wrap {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+}
+
+.reveal-text-item {
+  display: inline-block;
+  animation: text-reveal-up 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Architectural Reticle Hover Cursor glow */
+.interactive-hover-target {
+  cursor: pointer;
+}
+

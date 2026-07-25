@@ -12,9 +12,10 @@ const links = [
   { href: "/hizmetler", key: "services" },
   { href: "/projeler", key: "projects" },
   { href: "/surec", key: "process" },
+  { href: "/blog", key: "blog" },
 ] as const;
 
-const SCROLL_THRESHOLD = 400;
+const SCROLL_THRESHOLD = 300;
 
 export function Header() {
   const t = useTranslations("nav");

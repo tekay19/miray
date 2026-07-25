@@ -7,6 +7,9 @@ import { routing } from "@/i18n/routing";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { ChatWidget } from "@/components/chat-widget";
+import { FloatingCta } from "@/components/floating-cta";
+import { CursorFollower } from "@/components/cursor-follower";
+import { ScrollRailIndicator } from "@/components/scroll-rail-indicator";
 import "../globals.css";
 
 const archivo = Archivo({
@@ -66,10 +69,13 @@ export default async function LocaleLayout({ children, params }: Props) {
     >
       <body className="flex min-h-full flex-col bg-plaster text-ink">
         <NextIntlClientProvider messages={messages}>
+          <CursorFollower />
+          <ScrollRailIndicator />
           <Header />
           <main className="flex-1">{children}</main>
           <Footer />
           <ChatWidget />
+          <FloatingCta />
         </NextIntlClientProvider>
       </body>
     </html>

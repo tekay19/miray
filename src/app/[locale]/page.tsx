@@ -1,12 +1,15 @@
 import type { Metadata } from "next";
+import NextLink from "next/link";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link, getPathname } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { Hero } from "@/components/hero";
+import { StatCounterBar } from "@/components/stat-counter-bar";
 import { SelectedProjects } from "@/components/selected-projects";
+import { ServicesShowcase } from "@/components/services-showcase";
 import { ServiceCard } from "@/components/service-card";
-import { PlanMotif } from "@/components/plan-motif";
 import { Reveal } from "@/components/reveal";
+import { MagneticButton } from "@/components/magnetic-button";
 import { services as serviceMeta } from "@/data/services";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -29,7 +32,6 @@ export default async function HomePage({ params }: Props) {
   const tServices = await getTranslations("services");
   const tProcess = await getTranslations("process");
   const tProjects = await getTranslations("projects");
-  const tAbout = await getTranslations("about");
 
   const allServices = tServices.raw("items") as Array<{
     slug: string;
@@ -64,96 +66,81 @@ export default async function HomePage({ params }: Props) {
   return (
     <>
       <Hero />
+      <StatCounterBar />
 
       <SelectedProjects
         locale={locale}
-        featured={projectItems[0]}
+        items={projectItems}
         heading={t("selectedHeading")}
-        intro={t("selectedIntro")}
-        archiveBadge={t("archiveBadge")}
-        archiveNote={t("archiveNote")}
       />
 
-      <section className="border-y border-hairline bg-canvas">
-        <div className="mx-auto grid max-w-6xl gap-10 px-5 py-20 sm:px-8 md:grid-cols-2 md:items-center">
+      {/* SEO Hizmet Alanları Özeti */}
+      <section className="border-y border-hairline bg-canvas py-24">
+        <div className="mx-auto max-w-4xl px-5 sm:px-8">
           <Reveal>
-            <h2 className="font-display-wide text-3xl text-ink sm:text-4xl">
-              {t("approachHeading")}
+            <span className="font-mono text-[10px] tracking-[0.25em] text-brass uppercase">
+              {t("seoEyebrow")}
+            </span>
+            <h2 className="font-display-wide mt-2 text-3xl text-ink sm:text-4xl">
+              {t("seoHeading")}
             </h2>
-            <p className="font-body mt-5 text-lg text-mist italic">
-              {tAbout("philosophyBody")}
+            <p className="font-body mt-5 text-lg leading-relaxed text-mist">
+              {t("seoIntro")}
             </p>
-            <Link
-              href="/hakkimizda"
-              className="mt-6 inline-block border-b border-ink pb-0.5 text-sm text-ink transition-colors hover:border-walnut hover:text-walnut"
-            >
-              {tAbout("heading")} →
-            </Link>
           </Reveal>
-          <Reveal variant="mask" delay={100}>
-            <div className="relative h-64 overflow-hidden border border-hairline bg-plaster sm:h-80">
-              <PlanMotif className="absolute inset-0 h-full w-full text-walnut/[0.08]" />
-            </div>
+
+          <Reveal delay={100} className="mt-8 flex flex-wrap gap-2">
+            {allServices.map((service) => (
+              <NextLink
+                key={service.slug}
+                href={getPathname({
+                  locale,
+                  href: { pathname: "/hizmetler/[slug]", params: { slug: service.slug } },
+                })}
+                className="border border-hairline px-3 py-1.5 text-sm text-ink transition-colors hover:border-walnut hover:text-walnut"
+              >
+                {service.title}
+              </NextLink>
+            ))}
           </Reveal>
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
-        <Reveal className="max-w-2xl">
-          <h2 className="font-display-wide text-3xl text-ink sm:text-4xl">
-            {t("servicesHeading")}
-          </h2>
-          <p className="font-body mt-4 text-lg text-mist">
-            {t("servicesIntro")}
-          </p>
-        </Reveal>
+      <ServicesShowcase heading={t("servicesHeading")} />
 
-        <div className="mt-12 grid gap-5 sm:grid-cols-2">
-          {primaryServices.map((service, i) => (
-            <Reveal key={service.slug} delay={i * 90}>
-              <ServiceCard
-                href={service.href}
-                index={service.index}
-                tag={service.tag}
-                title={service.title}
-                body={service.cardText}
-                large
-              />
-            </Reveal>
-          ))}
-        </div>
-
-        <Reveal delay={280}>
-          <Link
-            href="/hizmetler"
-            className="mt-10 inline-block border-b border-ink pb-0.5 text-sm text-ink transition-colors hover:border-walnut hover:text-walnut"
-          >
-            {t("servicesCta")} →
-          </Link>
-        </Reveal>
-      </section>
-
-      <section className="border-y border-hairline bg-canvas">
-        <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
+      {/* Process Methodology Section */}
+      <section className="border-y border-hairline bg-ink text-plaster py-24">
+        <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <Reveal className="max-w-2xl">
-            <h2 className="font-display-wide text-3xl text-ink sm:text-4xl">
+            <span className="font-mono text-xs tracking-[0.2em] text-brass uppercase font-semibold">
+              MİMARİ METODOLOJİ
+            </span>
+            <h2 className="font-display-wide mt-2 text-3xl text-plaster sm:text-4xl font-light">
               {t("processHeading")}
             </h2>
-            <p className="font-body mt-4 text-lg text-mist">
+            <p className="font-body mt-4 text-lg text-plaster/75 leading-relaxed">
               {t("processIntro")}
             </p>
           </Reveal>
 
-          <div className="mt-10 grid gap-8 sm:grid-cols-4">
+          <div className="relative mt-14 grid gap-8 sm:grid-cols-4">
+            <div className="hidden sm:block absolute top-6 left-0 right-0 h-0.5 bg-gradient-to-r from-brass/60 via-brass/30 to-brass/10 z-0" />
+
             {steps.map((step, i) => (
-              <Reveal key={step.index} delay={i * 70}>
-                <div className="border-t border-hairline pt-4">
-                  <span className="font-mono text-xs text-brass">
-                    {step.index}
-                  </span>
-                  <h3 className="font-display-normal mt-1 text-lg text-ink">
+              <Reveal key={step.index} delay={i * 80} className="relative z-10">
+                <div className="group border-t-2 border-brass/60 pt-5 bg-ink/90 sm:border-t-0">
+                  <div className="flex items-center gap-3">
+                    <span className="flex h-8 w-8 items-center justify-center rounded-full border border-brass bg-brass/10 font-mono text-xs font-bold text-brass transition-all group-hover:bg-brass group-hover:text-ink">
+                      {step.index}
+                    </span>
+                    <span className="hidden sm:inline-block h-2 w-2 rounded-full bg-brass/50 group-hover:scale-150 transition-transform" />
+                  </div>
+                  <h3 className="font-display-normal mt-3 text-xl text-plaster group-hover:text-brass transition-colors">
                     {step.title}
                   </h3>
+                  <p className="font-body mt-2 text-sm leading-relaxed text-plaster/70">
+                    {step.body}
+                  </p>
                 </div>
               </Reveal>
             ))}
@@ -162,51 +149,32 @@ export default async function HomePage({ params }: Props) {
           <Reveal delay={320}>
             <Link
               href="/surec"
-              className="mt-8 inline-block border-b border-ink pb-0.5 text-sm text-ink transition-colors hover:border-walnut hover:text-walnut"
+              className="mt-12 inline-flex items-center gap-2 font-mono text-xs tracking-widest text-brass uppercase border-b border-brass/40 pb-1 transition-all hover:border-brass hover:text-plaster font-medium"
             >
-              {t("processCta")} →
+              <span>Detaylı Proje Yaşam Döngüsü</span>
+              <span>→</span>
             </Link>
           </Reveal>
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
-        <Reveal className="relative overflow-hidden border border-hairline bg-canvas px-8 py-20 text-center sm:px-16">
-          <PlanMotif className="absolute inset-0 h-full w-full text-walnut/[0.05]" />
-          <div className="relative">
-            <span className="font-mono text-[10px] tracking-[0.25em] text-brass uppercase">
-              {t("galleryBadge")}
-            </span>
-            <h2 className="font-display-wide mx-auto mt-5 max-w-2xl text-3xl text-ink sm:text-4xl">
-              {t("galleryHeading")}
+      {/* Final Conversion CTA Band */}
+      <section className="mx-auto max-w-6xl px-5 py-16 sm:px-8">
+        <Reveal className="relative overflow-hidden bg-gradient-to-br from-[#45291a] via-[#331d11] to-ink px-8 py-16 text-center text-plaster sm:px-16 border border-brass/30 shadow-2xl">
+          <div className="relative z-10">
+            <h2 className="font-display-wide text-3xl sm:text-5xl text-plaster font-light">
+              {t("ctaBandHeading")}
             </h2>
-            <p className="font-body mx-auto mt-4 max-w-xl text-lg text-mist">
-              {t("galleryBody")}
+            <p className="font-body mx-auto mt-5 max-w-xl text-lg text-plaster/85 leading-relaxed">
+              {t("ctaBandBody")}
             </p>
-            <Link
-              href="/projeler"
-              className="mt-8 inline-block border border-ink/25 px-6 py-3 text-sm tracking-[0.05em] text-ink uppercase transition-colors hover:border-ink"
-            >
-              {t("galleryCta")}
-            </Link>
-          </div>
-        </Reveal>
-      </section>
 
-      <section className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
-        <Reveal className="bg-walnut px-8 py-14 text-center text-plaster sm:px-16">
-          <h2 className="font-display-wide text-3xl sm:text-4xl">
-            {t("ctaBandHeading")}
-          </h2>
-          <p className="font-body mx-auto mt-4 max-w-xl text-lg text-plaster/80">
-            {t("ctaBandBody")}
-          </p>
-          <Link
-            href="/on-kesif"
-            className="mt-8 inline-block bg-plaster px-7 py-3 text-sm tracking-[0.05em] text-ink uppercase transition-colors hover:bg-ink hover:text-plaster"
-          >
-            {t("ctaBandButton")}
-          </Link>
+            <div className="mt-9 flex justify-center">
+              <MagneticButton href="/on-kesif" variant="primary">
+                {t("ctaBandButton")}
+              </MagneticButton>
+            </div>
+          </div>
         </Reveal>
       </section>
     </>

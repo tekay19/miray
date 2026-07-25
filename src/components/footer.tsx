@@ -9,6 +9,7 @@ const links = [
   { href: "/hizmetler", key: "services" },
   { href: "/projeler", key: "projects" },
   { href: "/surec", key: "process" },
+  { href: "/blog", key: "blog" },
   { href: "/iletisim", key: "contact" },
 ] as const;
 

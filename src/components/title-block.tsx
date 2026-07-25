@@ -16,37 +16,32 @@ export function TitleBlock({
 
   return (
     <div
-      className={`flex flex-col border backdrop-blur-sm sm:flex-row sm:flex-wrap ${
+      className={`relative border backdrop-blur-md font-mono text-xs ${
         isDark
-          ? "border-plaster/25 bg-ink/60"
-          : "border-hairline bg-canvas/90"
+          ? "border-brass/30 bg-ink/80 text-plaster shadow-2xl"
+          : "border-hairline bg-canvas/90 text-ink shadow-md"
       } ${className}`}
     >
-      {fields.map((field, i) => (
-        <div
-          key={field.label}
-          className={`px-4 py-3 sm:px-6 ${
-            i > 0
-              ? isDark
-                ? "border-t border-plaster/25 sm:border-t-0 sm:border-l"
-                : "border-t border-hairline sm:border-t-0 sm:border-l"
-              : ""
-          }`}
-        >
-          <div
-            className={`font-mono text-[10px] tracking-[0.2em] uppercase ${
-              isDark ? "text-plaster/60" : "text-mist"
-            }`}
-          >
-            {field.label}
+      <div className="flex flex-col sm:flex-row sm:flex-wrap divide-y divide-hairline/40 sm:divide-y-0 sm:divide-x divide-hairline">
+        {fields.map((field) => (
+          <div key={field.label} className="px-5 py-3 sm:px-6">
+            <div
+              className={`text-[9px] tracking-[0.25em] uppercase font-medium ${
+                isDark ? "text-brass/80" : "text-mist"
+              }`}
+            >
+              {field.label}
+            </div>
+            <div
+              className={`mt-0.5 font-mono text-xs font-semibold ${
+                isDark ? "text-plaster" : "text-ink"
+              }`}
+            >
+              {field.value}
+            </div>
           </div>
-          <div
-            className={`mt-1 font-mono text-sm ${isDark ? "text-plaster" : "text-ink"}`}
-          >
-            {field.value}
-          </div>
-        </div>
-      ))}
+        ))}
+      </div>
     </div>
   );
 }

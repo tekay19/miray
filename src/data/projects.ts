@@ -1,9 +1,3 @@
-/**
- * Presentation flags per project. Copy (title, summary, body) lives in the
- * messages/*.json "projects.items" array, keyed by the same order/slug.
- * `isSample` marks placeholder content shown before real project photography
- * exists — keep it true until this project is replaced with a real one.
- */
 export type ProjectMeta = {
   slug: string;
   has360: boolean;
@@ -13,10 +7,52 @@ export type ProjectMeta = {
 
 export const projects: ProjectMeta[] = [
   {
-    slug: "ornek-proje",
+    slug: "atso-renovasyon",
+    has360: true,
+    hasDrone: false,
+    isSample: false,
+  },
+  {
+    slug: "oktay-kunt-ofis",
+    has360: true,
+    hasDrone: false,
+    isSample: false,
+  },
+  {
+    slug: "ornek-daire-1plus1",
+    has360: true,
+    hasDrone: false,
+    isSample: false,
+  },
+  {
+    slug: "apartman-giris-tasarimi",
+    has360: true,
+    hasDrone: false,
+    isSample: false,
+  },
+  {
+    slug: "egeay-makina-kis-bahcesi",
+    has360: true,
+    hasDrone: false,
+    isSample: false,
+  },
+  {
+    slug: "japon-pazari-makam-odasi",
+    has360: true,
+    hasDrone: false,
+    isSample: false,
+  },
+  {
+    slug: "makam-odasi-tasarimi",
+    has360: true,
+    hasDrone: false,
+    isSample: false,
+  },
+  {
+    slug: "soylu-ailesi-villa",
     has360: true,
     hasDrone: true,
-    isSample: true,
+    isSample: false,
   },
 ];
 

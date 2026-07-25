@@ -38,6 +38,14 @@ export const routing = defineRouting({
       tr: "/on-kesif",
       en: "/pre-assessment",
     },
+    "/blog": {
+      tr: "/blog",
+      en: "/blog",
+    },
+    "/blog/[slug]": {
+      tr: "/blog/[slug]",
+      en: "/blog/[slug]",
+    },
   },
 });
 
