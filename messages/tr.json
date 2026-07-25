@@ -219,6 +219,18 @@
     "languageHeading": "Dil",
     "rights": "Tüm hakları saklıdır."
   },
+  "assistant": {
+    "toggleOpen": "Asistanla Sohbet Et",
+    "toggleClose": "Kapat",
+    "title": "Miray Mimarlık Asistanı",
+    "greeting": "Merhaba! Projeniz hakkında sorularınızı yanıtlayabilir, size en uygun hizmeti bulmanıza yardımcı olabilirim.",
+    "placeholder": "Mesajınızı yazın…",
+    "send": "Gönder",
+    "thinking": "Yazıyor…",
+    "disclaimer": "Yanıtlar yapay zekâ tarafından üretilir; kesin bilgi için ön keşif talep edin.",
+    "error": "Şu anda yanıt veremiyorum. Lütfen daha sonra tekrar deneyin ya da bizimle doğrudan iletişime geçin.",
+    "unavailable": "Asistan şu anda kullanılamıyor. Lütfen bizimle doğrudan iletişime geçin."
+  },
   "localeSwitcher": {
     "tr": "Türkçe",
     "en": "English"
