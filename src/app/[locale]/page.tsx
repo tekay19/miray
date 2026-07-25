@@ -3,6 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { Hero } from "@/components/hero";
+import { SelectedProjects } from "@/components/selected-projects";
 import { ServiceCard } from "@/components/service-card";
 import { serviceIcons } from "@/components/service-icons";
 import { PlanMotif } from "@/components/plan-motif";
@@ -27,6 +28,8 @@ export default async function HomePage({ params }: Props) {
   const t = await getTranslations("home");
   const tServices = await getTranslations("services");
   const tProcess = await getTranslations("process");
+  const tProjects = await getTranslations("projects");
+  const tAbout = await getTranslations("about");
 
   const services = tServices.raw("items") as Array<{
     title: string;
@@ -38,10 +41,50 @@ export default async function HomePage({ params }: Props) {
     title: string;
     body: string;
   }>;
+  const projectItems = tProjects.raw("items") as Array<{
+    slug: string;
+    title: string;
+    location: string;
+    year: string;
+    category: string;
+  }>;
 
   return (
     <>
       <Hero />
+
+      <SelectedProjects
+        locale={locale}
+        featured={projectItems[0]}
+        heading={t("selectedHeading")}
+        intro={t("selectedIntro")}
+        archiveBadge={t("archiveBadge")}
+        archiveNote={t("archiveNote")}
+      />
+
+      <section className="border-y border-hairline bg-canvas">
+        <div className="mx-auto grid max-w-6xl gap-10 px-5 py-20 sm:px-8 md:grid-cols-2 md:items-center">
+          <Reveal>
+            <h2 className="font-display-wide text-3xl text-ink sm:text-4xl">
+              {t("approachHeading")}
+            </h2>
+            <p className="font-body mt-5 text-lg text-mist italic">
+              {tAbout("philosophyBody")}
+            </p>
+            <Link
+              href="/hakkimizda"
+              className="mt-6 inline-block border-b border-ink pb-0.5 text-sm text-ink transition-colors hover:border-walnut hover:text-walnut"
+            >
+              {tAbout("heading")} →
+            </Link>
+          </Reveal>
+          <Reveal variant="mask" delay={100}>
+            <div className="relative h-64 overflow-hidden border border-hairline bg-plaster sm:h-80">
+              <PlanMotif className="absolute inset-0 h-full w-full text-walnut/[0.08]" />
+            </div>
+          </Reveal>
+        </div>
+      </section>
 
       <section className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
         <Reveal className="max-w-2xl">

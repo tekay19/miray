@@ -63,6 +63,12 @@ body {
   font-stretch: 100%;
 }
 
+.font-display-wide-sm {
+  font-family: var(--font-display), ui-sans-serif, sans-serif;
+  font-stretch: 110%;
+  letter-spacing: -0.005em;
+}
+
 @keyframes hero-in {
   from {
     opacity: 0;
@@ -76,6 +82,36 @@ body {
 
 .animate-hero-in {
   animation: hero-in 0.7s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+@keyframes hero-zoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.06);
+  }
+}
+
+.animate-hero-zoom {
+  animation: hero-zoom 20s ease-out forwards;
+}
+
+@keyframes mask-reveal {
+  from {
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    clip-path: inset(0 0 0% 0);
+  }
+}
+
+.animate-mask-reveal {
+  animation: mask-reveal 1s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+.mask-hidden {
+  clip-path: inset(0 0 100% 0);
 }
 
 ::selection {

@@ -50,6 +50,11 @@
     "plateLocation": "Ankara, Türkiye"
   },
   "home": {
+    "selectedHeading": "Seçilmiş Projeler",
+    "selectedIntro": "Villa tadilatından anahtar teslim uygulamaya, öne çıkan proje sunumlarımız.",
+    "archiveBadge": "Proje Arşivi",
+    "archiveNote": "Ön İzleme — fotoğraf ve video hazırlanıyor",
+    "approachHeading": "Yaklaşımımız",
     "servicesHeading": "Ne Yapıyoruz",
     "servicesIntro": "Üç ana hizmet başlığında, keşiften teslime kadar tek muhatapla ilerleyen bir süreç.",
     "servicesCta": "Tüm Hizmetleri Gör",

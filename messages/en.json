@@ -50,6 +50,11 @@
     "plateLocation": "Ankara, Türkiye"
   },
   "home": {
+    "selectedHeading": "Selected Projects",
+    "selectedIntro": "Featured presentations, from villa renovation to turnkey construction.",
+    "archiveBadge": "Project Archive",
+    "archiveNote": "Preview — photography and video in progress",
+    "approachHeading": "Our Approach",
     "servicesHeading": "What We Do",
     "servicesIntro": "Three core services, carried from first visit to handover by a single point of contact.",
     "servicesCta": "View All Services",
