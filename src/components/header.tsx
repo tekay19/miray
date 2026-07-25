@@ -45,7 +45,7 @@ export function Header() {
         <div className="hidden items-center gap-5 md:flex">
           <LocaleSwitcher />
           <Link
-            href="/iletisim"
+            href="/on-kesif"
             className="border border-ink px-4 py-2 text-xs tracking-[0.08em] text-ink uppercase transition-colors hover:bg-ink hover:text-plaster"
           >
             {t("cta")}
@@ -85,7 +85,7 @@ export function Header() {
           <div className="mt-4 flex items-center justify-between">
             <LocaleSwitcher />
             <Link
-              href="/iletisim"
+              href="/on-kesif"
               onClick={() => setOpen(false)}
               className="border border-ink px-4 py-2 text-xs tracking-[0.08em] text-ink uppercase"
             >

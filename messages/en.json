@@ -24,6 +24,18 @@
     "projects": {
       "title": "Projects | Miray Mimarlık Villa & Interior Architecture Projects",
       "description": "Presentations, 360° tours and drone footage from Miray Mimarlık's villa renovation and interior architecture projects."
+    },
+    "preAssessment": {
+      "title": "Pre-Assessment Form | Miray Mimarlık",
+      "description": "Share a few details about your villa and get a tailored preliminary assessment from Miray Mimarlık."
+    },
+    "costCalculator": {
+      "title": "Cost Calculator | Miray Mimarlık",
+      "description": "Get an instant estimated cost range for your villa renovation or turnkey project based on area and scope."
+    },
+    "appointment": {
+      "title": "Online Site Visit Appointment | Miray Mimarlık",
+      "description": "Request an on-site or online site-visit appointment for your villa, at a time that works for you."
     }
   },
   "nav": {
@@ -175,9 +187,89 @@
       }
     ]
   },
+  "preAssessment": {
+    "heading": "Pre-Assessment Form",
+    "intro": "Share a few details about your villa and we'll get back to you with a tailored preliminary assessment.",
+    "form": {
+      "name": "Full Name",
+      "email": "Email",
+      "phone": "Phone",
+      "location": "Villa Location",
+      "locationPlaceholder": "E.g. Çankaya, Ankara",
+      "area": "Approximate Area (m²)",
+      "serviceType": "Service You're Interested In",
+      "serviceTypePlaceholder": "Select",
+      "serviceOptions": {
+        "renovation": "Villa Renovation",
+        "turnkey": "Turnkey Villa Project",
+        "consulting": "Interior Architecture Consulting"
+      },
+      "budgetRange": "Budget Range (optional)",
+      "budgetOptions": {
+        "unspecified": "Prefer not to say",
+        "b1": "500,000 – 1,000,000 TRY",
+        "b2": "1,000,000 – 2,500,000 TRY",
+        "b3": "Over 2,500,000 TRY"
+      },
+      "message": "Anything else about your project",
+      "messagePlaceholder": "E.g. We're considering a kitchen and living room renovation, roughly a 3-month timeline.",
+      "submit": "Send Pre-Assessment Request",
+      "submitting": "Sending…",
+      "success": "Your request has been received. Our team will reach out shortly.",
+      "error": "Something went wrong — please try again, or call us directly."
+    },
+    "appointmentCta": "Would you rather book an online site-visit appointment?",
+    "appointmentLink": "Book an Appointment"
+  },
+  "costCalculator": {
+    "heading": "Cost Calculator",
+    "intro": "Get a rough idea based on your villa's size and scope.",
+    "areaLabel": "Approximate Area (m²)",
+    "scopeLabel": "Scope of Work",
+    "scopeOptions": {
+      "wetAreas": "Kitchen & Bathrooms",
+      "livingAreas": "Living & Bedrooms",
+      "fullVilla": "Entire Villa"
+    },
+    "tierLabel": "Tier",
+    "tierOptions": {
+      "mid": "Mid Tier",
+      "high": "Premium Tier",
+      "luxury": "Luxury"
+    },
+    "resultLabel": "Estimated Cost Range",
+    "disclaimer": "These figures are rough estimates meant to give a general idea; actual cost depends on material choices, the building's current condition and project scope. Request a pre-assessment for a firm, binding quote.",
+    "ctaButton": "Request a Pre-Assessment",
+    "linkLabel": "Open the Calculator"
+  },
+  "appointment": {
+    "heading": "Online Site Visit Appointment",
+    "intro": "Choose a date and time that works for your villa — either an on-site visit or an online meeting.",
+    "form": {
+      "name": "Full Name",
+      "email": "Email",
+      "phone": "Phone",
+      "date": "Date",
+      "time": "Time",
+      "timePlaceholder": "Select",
+      "meetingType": "Meeting Type",
+      "meetingOptions": {
+        "onsite": "On-Site Visit",
+        "online": "Online Meeting"
+      },
+      "note": "Note (optional)",
+      "notePlaceholder": "Anything you'd like to add?",
+      "submit": "Send Appointment Request",
+      "submitting": "Sending…",
+      "success": "Your appointment request has been received. Our team will reach out to confirm.",
+      "error": "Something went wrong — please try again, or call us directly."
+    },
+    "confirmationNote": "Your appointment is confirmed once our team approves the request."
+  },
   "footer": {
     "tagline": "From drawing to key, one team, in Ankara.",
     "navHeading": "Pages",
+    "toolsHeading": "Tools",
     "contactHeading": "Contact",
     "languageHeading": "Language",
     "rights": "All rights reserved."

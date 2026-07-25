@@ -24,6 +24,18 @@
     "projects": {
       "title": "Projelerimiz | Miray Mimarlık Villa & İç Mimarlık Projeleri",
       "description": "Miray Mimarlık'ın villa tadilat ve iç mimarlık projelerinden sunumlar, 360° turlar ve drone görüntüleri."
+    },
+    "preAssessment": {
+      "title": "Ön Keşif Formu | Miray Mimarlık",
+      "description": "Villanız hakkında birkaç detay paylaşın, Miray Mimarlık size özel bir ön değerlendirmeyle dönüş yapsın."
+    },
+    "costCalculator": {
+      "title": "Yaklaşık Maliyet Hesaplayıcı | Miray Mimarlık",
+      "description": "Villa tadilat ve anahtar teslim projeleriniz için alan ve kapsama göre yaklaşık maliyet aralığını hemen görün."
+    },
+    "appointment": {
+      "title": "Online Keşif Randevusu | Miray Mimarlık",
+      "description": "Villanız için uygun tarih ve saatte yerinde ya da online keşif randevusu talep edin."
     }
   },
   "nav": {
@@ -175,9 +187,89 @@
       }
     ]
   },
+  "preAssessment": {
+    "heading": "Ön Keşif Formu",
+    "intro": "Villanız hakkında birkaç detay paylaşın, size özel bir ön değerlendirmeyle dönüş yapalım.",
+    "form": {
+      "name": "Ad Soyad",
+      "email": "E-posta",
+      "phone": "Telefon",
+      "location": "Villa Konumu",
+      "locationPlaceholder": "Örn. Çankaya, Ankara",
+      "area": "Yaklaşık Alan (m²)",
+      "serviceType": "İlgilendiğiniz Hizmet",
+      "serviceTypePlaceholder": "Seçiniz",
+      "serviceOptions": {
+        "renovation": "Villa Tadilat & Yenileme",
+        "turnkey": "Anahtar Teslim Villa Projesi",
+        "consulting": "İç Mimarlık Danışmanlığı"
+      },
+      "budgetRange": "Bütçe Aralığı (opsiyonel)",
+      "budgetOptions": {
+        "unspecified": "Belirtmek istemiyorum",
+        "b1": "500.000 – 1.000.000 TL",
+        "b2": "1.000.000 – 2.500.000 TL",
+        "b3": "2.500.000 TL üzeri"
+      },
+      "message": "Projeniz hakkında ek bilgi",
+      "messagePlaceholder": "Örn. Mutfak ve salon yenilemesi düşünüyoruz, yaklaşık zaman çizelgesi 3 ay.",
+      "submit": "Ön Keşif Talebini Gönder",
+      "submitting": "Gönderiliyor…",
+      "success": "Talebiniz alındı. Ekibimiz en kısa sürede sizinle iletişime geçecek.",
+      "error": "Bir sorun oluştu, lütfen tekrar deneyin ya da bizi doğrudan arayın."
+    },
+    "appointmentCta": "Bunun yerine online keşif randevusu almak ister misiniz?",
+    "appointmentLink": "Randevu Al"
+  },
+  "costCalculator": {
+    "heading": "Yaklaşık Maliyet Hesaplayıcı",
+    "intro": "Villanızın büyüklüğüne ve kapsamına göre kabaca bir fikir edinin.",
+    "areaLabel": "Yaklaşık Alan (m²)",
+    "scopeLabel": "Çalışma Kapsamı",
+    "scopeOptions": {
+      "wetAreas": "Mutfak & Banyo",
+      "livingAreas": "Salon & Yatak Odaları",
+      "fullVilla": "Tüm Villa Baştan Sona"
+    },
+    "tierLabel": "Segment",
+    "tierOptions": {
+      "mid": "Orta Segment",
+      "high": "Üst Segment",
+      "luxury": "Lüks"
+    },
+    "resultLabel": "Yaklaşık Maliyet Aralığı",
+    "disclaimer": "Bu tutarlar yalnızca fikir vermek amacıyla hesaplanmış kaba tahminlerdir; malzeme seçimi, yapının mevcut durumu ve proje kapsamına göre değişir. Kesin ve bağlayıcı teklif için ön keşif talep edin.",
+    "ctaButton": "Ön Keşif Talep Et",
+    "linkLabel": "Hesaplayıcıyı Aç"
+  },
+  "appointment": {
+    "heading": "Online Keşif Randevusu",
+    "intro": "Villanız için uygun bir tarih ve saat seçin; ister yerinde keşif ister online görüşme talep edin.",
+    "form": {
+      "name": "Ad Soyad",
+      "email": "E-posta",
+      "phone": "Telefon",
+      "date": "Tarih",
+      "time": "Saat",
+      "timePlaceholder": "Seçiniz",
+      "meetingType": "Görüşme Şekli",
+      "meetingOptions": {
+        "onsite": "Yerinde Keşif",
+        "online": "Online Görüşme"
+      },
+      "note": "Not (opsiyonel)",
+      "notePlaceholder": "Eklemek istediğiniz bir detay var mı?",
+      "submit": "Randevu Talebini Gönder",
+      "submitting": "Gönderiliyor…",
+      "success": "Randevu talebiniz alındı. Ekibimiz onay için sizinle iletişime geçecek.",
+      "error": "Bir sorun oluştu, lütfen tekrar deneyin ya da bizi doğrudan arayın."
+    },
+    "confirmationNote": "Randevu talebiniz, ekibimiz tarafından onaylandıktan sonra kesinleşir."
+  },
   "footer": {
     "tagline": "Ankara'da çizimden anahtara, tek ekip.",
     "navHeading": "Sayfalar",
+    "toolsHeading": "Araçlar",
     "contactHeading": "İletişim",
     "languageHeading": "Dil",
     "rights": "Tüm hakları saklıdır."

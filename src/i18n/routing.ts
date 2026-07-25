@@ -30,6 +30,18 @@ export const routing = defineRouting({
       tr: "/projeler/[slug]",
       en: "/projects/[slug]",
     },
+    "/on-kesif": {
+      tr: "/on-kesif",
+      en: "/pre-assessment",
+    },
+    "/maliyet-hesaplama": {
+      tr: "/maliyet-hesaplama",
+      en: "/cost-calculator",
+    },
+    "/randevu": {
+      tr: "/randevu",
+      en: "/appointment",
+    },
   },
 });
 

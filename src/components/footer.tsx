@@ -12,15 +12,22 @@ const links = [
   { href: "/iletisim", key: "contact" },
 ] as const;
 
+const tools = [
+  { href: "/on-kesif", key: "preAssessment" },
+  { href: "/maliyet-hesaplama", key: "costCalculator" },
+  { href: "/randevu", key: "appointment" },
+] as const;
+
 export function Footer() {
   const t = useTranslations("footer");
   const tNav = useTranslations("nav");
+  const tTools = useTranslations();
   const year = new Date().getFullYear();
 
   return (
     <footer className="border-t border-hairline bg-canvas">
       <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8">
-        <div className="grid gap-10 sm:grid-cols-3">
+        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div>
             <Logo />
             <p className="font-body mt-4 max-w-xs text-sm text-mist italic">
@@ -40,6 +47,23 @@ export function Footer() {
                   className="text-sm text-ink transition-colors hover:text-walnut"
                 >
                   {tNav(link.key)}
+                </Link>
+              ))}
+            </nav>
+          </div>
+
+          <div>
+            <div className="font-mono text-[10px] tracking-[0.2em] text-mist uppercase">
+              {t("toolsHeading")}
+            </div>
+            <nav className="mt-3 flex flex-col gap-2">
+              {tools.map((tool) => (
+                <Link
+                  key={tool.key}
+                  href={tool.href}
+                  className="text-sm text-ink transition-colors hover:text-walnut"
+                >
+                  {tTools(`${tool.key}.heading`)}
                 </Link>
               ))}
             </nav>

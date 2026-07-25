@@ -134,7 +134,7 @@ export default async function HomePage({ params }: Props) {
             {t("ctaBandBody")}
           </p>
           <Link
-            href="/iletisim"
+            href="/on-kesif"
             className="mt-8 inline-block bg-plaster px-7 py-3 text-sm tracking-[0.05em] text-ink uppercase transition-colors hover:bg-ink hover:text-plaster"
           >
             {t("ctaBandButton")}

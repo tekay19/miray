@@ -22,6 +22,7 @@ export default async function ProcessPage({ params }: Props) {
   setRequestLocale(locale);
   const t = await getTranslations("process");
   const tHome = await getTranslations("home");
+  const tPreAssessment = await getTranslations("preAssessment");
 
   const steps = t.raw("steps") as Array<{
     index: string;
@@ -49,12 +50,21 @@ export default async function ProcessPage({ params }: Props) {
           </Reveal>
         ))}
 
-        <Reveal delay={steps.length * 80 + 40}>
+        <Reveal
+          delay={steps.length * 80 + 40}
+          className="mt-12 flex flex-wrap gap-4"
+        >
           <Link
-            href="/iletisim"
-            className="mt-12 inline-block bg-walnut px-7 py-3 text-sm tracking-[0.05em] text-plaster uppercase transition-colors hover:bg-ink"
+            href="/on-kesif"
+            className="inline-block bg-walnut px-7 py-3 text-sm tracking-[0.05em] text-plaster uppercase transition-colors hover:bg-ink"
           >
             {tHome("ctaBandButton")}
+          </Link>
+          <Link
+            href="/randevu"
+            className="inline-block border border-ink/25 px-7 py-3 text-sm tracking-[0.05em] text-ink uppercase transition-colors hover:border-ink"
+          >
+            {tPreAssessment("appointmentLink")}
           </Link>
         </Reveal>
       </section>

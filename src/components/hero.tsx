@@ -27,7 +27,7 @@ export function Hero() {
 
           <div className="mt-9 flex flex-wrap items-center gap-4">
             <Link
-              href="/iletisim"
+              href="/on-kesif"
               className="bg-walnut px-6 py-3 text-sm tracking-[0.05em] text-plaster uppercase transition-colors hover:bg-ink"
             >
               {t("ctaPrimary")}
