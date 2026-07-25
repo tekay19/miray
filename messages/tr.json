@@ -10,8 +10,8 @@
       "description": "Miray Mimarlık'ın çalışma felsefesi: malzemeye sadık, sade ve uçtan uca yönetilen mimarlık ve iç mekan tasarımı."
     },
     "services": {
-      "title": "Hizmetlerimiz | Tadilat, Anahtar Teslim Proje, İç Mimarlık Danışmanlığı",
-      "description": "Konut ve villa tadilatından anahtar teslim projelere, iç mimarlık danışmanlığına kadar Ankara ve çevresinde uçtan uca hizmet."
+      "title": "Hizmetlerimiz | Mimari Projelendirme, İç Mimarlık, Anahtar Teslim ve Daha Fazlası",
+      "description": "Mimari projelendirmeden anahtar teslim uygulamaya, iç mimarlıktan proje sunumuna kadar dokuz hizmet alanında Ankara ve çevresinde uçtan uca destek."
     },
     "process": {
       "title": "Sürecimiz | Ön Keşiften Teslime",
@@ -55,8 +55,8 @@
     "archiveBadge": "Proje Arşivi",
     "archiveNote": "Ön İzleme — fotoğraf ve video hazırlanıyor",
     "approachHeading": "Yaklaşımımız",
-    "servicesHeading": "Ne Yapıyoruz",
-    "servicesIntro": "Üç ana hizmet başlığında, keşiften teslime kadar tek muhatapla ilerleyen bir süreç.",
+    "servicesHeading": "Öne Çıkan Hizmetlerimiz",
+    "servicesIntro": "Dört ana hizmet başlığında, keşiften teslime kadar tek muhatapla ilerleyen bir süreç.",
     "servicesCta": "Tüm Hizmetleri Gör",
     "processHeading": "Nasıl Çalışıyoruz",
     "processIntro": "Dört aşamalı, net bir süreç. Her adımın kapsamını ve süresini baştan biliyorsunuz.",
@@ -71,26 +71,199 @@
   },
   "services": {
     "heading": "Hizmetlerimiz",
-    "intro": "Ankara ve çevresinde konuttan villaya, ofisten ticari mekana kadar her türlü mimarlık ve iç mimarlık projesinde uçtan uca hizmet veriyoruz.",
+    "intro": "Mimari projelendirmeden anahtar teslim uygulamaya, iç mimarlıktan proje sunumuna kadar dokuz hizmet alanında Ankara ve çevresinde uçtan uca destek veriyoruz.",
+    "primaryHeading": "Ana Hizmetler",
+    "specialtyHeading": "Uzmanlık Hizmetleri",
+    "scopeHeading": "Kapsam",
+    "audienceHeading": "Kimler İçin Uygun",
+    "detailCta": "Detayları İncele",
+    "backToServices": "Tüm Hizmetler",
+    "closingHeading": "Hangi hizmetin projenize uygun olduğundan emin değil misiniz?",
+    "closingBody": "Ön keşif talebinizi iletin; projenize en uygun hizmeti birlikte netleştirelim.",
     "items": [
       {
-        "title": "Tadilat & Yenileme",
-        "body": "Mevcut yapınızın mekân kurgusunu, malzeme paletini ve teknik altyapısını yeniden ele alıyoruz. Yapısal değişiklikten iç mekan yenilemesine kadar tek proje ekibiyle ilerliyoruz.",
-        "tag": "Tadilat"
+        "slug": "mimari-projelendirme",
+        "title": "Mimari Projelendirme",
+        "tag": "Mimari",
+        "cardText": "Yapının çevresi, kullanıcı ihtiyaçları ve teknik gereklilikleri doğrultusunda özgün ve uygulanabilir mimari projeler geliştiriyoruz.",
+        "audience": "Yeni bir yapı ya da ek/tadilat için mimari proje ve resmi süreç desteğine ihtiyaç duyan yapı sahipleri için.",
+        "scope": [
+          "İhtiyaç programının hazırlanması",
+          "Arazi ve mevcut yapı analizi",
+          "Vaziyet ve yerleşim kararları",
+          "Avan proje",
+          "Kesit ve görünüşler",
+          "Uygulama çizimleri",
+          "Detay çözümleri",
+          "Disiplinler arası proje koordinasyonu"
+        ],
+        "deliverables": "Ruhsata esas proje çizimleri, kesit-görünüşler, uygulama detayları ve teknik rapor."
       },
       {
-        "title": "Anahtar Teslim Projeler",
-        "body": "Arsa ya da kaba inşaat aşamasından anahtar teslimine kadar mimari tasarım, uygulama projesi ve şantiye yönetimini tek elden yürütüyoruz.",
-        "tag": "Anahtar Teslim"
+        "slug": "ic-mimarlik",
+        "title": "İç Mimarlık ve Mekân Tasarımı",
+        "tag": "İç Mimarlık",
+        "cardText": "Mekânları yalnızca görsel olarak değil, kullanım alışkanlıkları ve günlük yaşam ihtiyaçlarıyla birlikte ele alıyoruz.",
+        "audience": "Konut ya da ticari bir mekânın iç düzenini yeniden kurgulamak isteyenler için.",
+        "scope": [
+          "Mekân planlama",
+          "Mobilya yerleşimi",
+          "Malzeme ve renk paleti",
+          "Aydınlatma tasarımı",
+          "Mutfak ve banyo tasarımı",
+          "Sabit mobilya çözümleri",
+          "Uygulama detayları",
+          "Dekorasyon danışmanlığı"
+        ],
+        "deliverables": "Uygulama çizimleri, malzeme ve mobilya listesi, 3D görselleştirmeler."
       },
       {
-        "title": "İç Mimarlık Danışmanlığı",
-        "body": "Tek oturumluk konsept danışmanlığından, malzeme ve mobilya seçimine kadar uzanan, ihtiyacınıza göre ölçeklenen danışmanlık hizmeti.",
-        "tag": "Danışmanlık"
+        "slug": "anahtar-teslim",
+        "title": "Anahtar Teslim Uygulama",
+        "tag": "Anahtar Teslim",
+        "cardText": "Tasarımdan uygulamaya kadar bütün süreci tek sorumluluk altında yönetiyor, kullanıma hazır mekânlar teslim ediyoruz.",
+        "audience": "Birden fazla ekiple ayrı ayrı uğraşmak istemeyen, tek muhatapla ilerlemek isteyenler için.",
+        "scope": [
+          "Ön keşif",
+          "Tasarım ve projelendirme",
+          "Teklif ve iş programı",
+          "Malzeme tedariki",
+          "Usta ve ekip koordinasyonu",
+          "Şantiye yönetimi",
+          "Kalite kontrol",
+          "Temizlik ve kullanıma hazır teslim"
+        ],
+        "deliverables": "Kullanıma hazır, eksiksiz teslim edilmiş bir mekân ve uygulama garantisi."
+      },
+      {
+        "slug": "tadilat-yenileme",
+        "title": "Tadilat ve Yenileme",
+        "tag": "Tadilat",
+        "cardText": "Mevcut mekânın korunması gereken özelliklerini belirliyor, kullanım ve teknik ihtiyaçlara göre yeniden düzenliyoruz.",
+        "audience": "Mevcut konut, ofis ya da ticari mekânını yenilemek isteyenler için.",
+        "scope": [
+          "Mevcut durum analizi",
+          "Plan ve fonksiyon revizyonu",
+          "Elektrik ve tesisat düzenlemeleri",
+          "Zemin, duvar ve tavan uygulamaları",
+          "Mutfak ve banyo yenileme",
+          "Mobilya üretimi",
+          "Cephe veya giriş yenileme",
+          "Uygulama yönetimi"
+        ],
+        "deliverables": "Yenilenmiş, teknik altyapısı güncellenmiş ve kullanıma hazır bir mekân."
+      },
+      {
+        "slug": "konsept-tasarim",
+        "title": "Konsept Tasarım",
+        "tag": "Konsept",
+        "cardText": "Projenin tasarım dilini; kullanıcı, işlev, malzeme ve mekânsal atmosfer üzerinden bütüncül şekilde oluşturuyoruz.",
+        "audience": "Kafe, restoran, mağaza ya da ofis gibi kimliği güçlü bir mekân kurgulamak isteyen projeler için.",
+        "scope": [
+          "Tasarım hikayesi",
+          "Moodboard",
+          "Renk ve malzeme dili",
+          "Mekânsal atmosfer",
+          "Mobilya ve aydınlatma yaklaşımı",
+          "Cephe konsepti",
+          "Marka ve mekân ilişkisi",
+          "Konsept sunum dosyası"
+        ],
+        "deliverables": "Tasarım konsept dosyası, moodboard, malzeme ve renk paleti sunumu."
+      },
+      {
+        "slug": "ticari-mekan",
+        "title": "Ticari Mekân Tasarımı",
+        "tag": "Ticari Mekân",
+        "cardText": "Marka kimliği, kullanıcı deneyimi ve işletme ihtiyaçlarını bir araya getirerek işlevsel ticari mekânlar tasarlıyoruz.",
+        "audience": "Marka deneyimini mekâna taşımak isteyen işletmeler için.",
+        "scope": [
+          "Ofis",
+          "Mağaza",
+          "Kafe ve restoran",
+          "Showroom",
+          "Otel ve konaklama alanları",
+          "Kurumsal iç mekânlar",
+          "Müşteri deneyimi kurgusu",
+          "Uygulama yönetimi"
+        ],
+        "deliverables": "Marka kimliğine uygun, uygulamaya hazır mekân tasarımı ve çizimleri."
+      },
+      {
+        "slug": "ozel-mobilya",
+        "title": "Mobilya ve Özel Üretim",
+        "tag": "Özel Üretim",
+        "cardText": "Mekâna, ölçülere ve kullanım biçimine özel sabit ve hareketli mobilyalar tasarlıyor; üretim ve montaj süreçlerini takip ediyoruz.",
+        "audience": "Standart mobilyanın karşılamadığı, ölçüye özel çözüm arayan projeler için.",
+        "scope": [
+          "Mutfak mobilyaları",
+          "Giyinme odaları",
+          "TV ve depolama üniteleri",
+          "Banyo mobilyaları",
+          "Ofis mobilyaları",
+          "Resepsiyon ve bankolar",
+          "Özel masa ve oturma elemanları",
+          "Üretim ve montaj takibi"
+        ],
+        "deliverables": "Ölçüye özel üretilmiş, montajı tamamlanmış mobilya ve sabit donatılar."
+      },
+      {
+        "slug": "3d-gorsellestirme",
+        "title": "3D Görselleştirme ve Proje Sunumu",
+        "tag": "Proje Sunumu",
+        "cardText": "Tasarım kararlarını uygulama öncesinde anlaşılır hâle getiren 3D, 360° ve dijital proje sunumları hazırlıyoruz.",
+        "audience": "Uygulama öncesi tasarımı netlikle görmek ve karar sürecini hızlandırmak isteyen müşteriler için.",
+        "scope": [
+          "Fotogerçekçi iç mekân renderları",
+          "Dış cephe görselleştirmeleri",
+          "360° mekân ön izlemesi",
+          "Sanal tur",
+          "Öncesi ve sonrası karşılaştırmaları",
+          "Drone görüntüleri",
+          "Dijital proje paftası",
+          "Sunum dosyası hazırlığı"
+        ],
+        "deliverables": "Fotogerçekçi render, 360° tur dosyası ve sunuma hazır proje paftası."
+      },
+      {
+        "slug": "danismanlik",
+        "title": "Mimari Danışmanlık ve Proje Yönetimi",
+        "tag": "Danışmanlık",
+        "cardText": "Tasarım ve uygulama sürecindeki kritik kararlarda teknik ve estetik değerlendirme desteği sağlıyoruz.",
+        "audience": "Kendi ekibiyle ilerleyen ama teknik ve estetik konuda ikinci bir göz isteyen müşteriler için.",
+        "scope": [
+          "Proje veya plan değerlendirmesi",
+          "Gayrimenkul satın alma öncesi mekân analizi",
+          "Malzeme seçimi desteği",
+          "Uygulama ekibi değerlendirmesi",
+          "Teklif karşılaştırması",
+          "Şantiye kontrolü",
+          "Uygulama revizyonları",
+          "Online ya da yerinde danışmanlık"
+        ],
+        "deliverables": "Yazılı değerlendirme raporu ve somut öneriler."
       }
     ],
-    "closingHeading": "Nasıl İlerliyoruz",
-    "closingBody": "Her proje ön keşifle başlar, detaylı teklif ve tasarımla devam eder, düzenli raporlamayla uygulanır ve tek seferde, eksiksiz teslim edilir. Sürecin tamamını aşağıda inceleyebilirsiniz."
+    "processHeading": "Çalışma Süreci",
+    "deliverablesHeading": "Teslim Edilenler",
+    "relatedHeading": "İlgili Projeler",
+    "relatedBody": "Bu hizmet kapsamındaki proje sunumlarımız hazırlanıyor.",
+    "relatedCta": "Proje Galerisini Gör",
+    "faqHeading": "Sık Sorulan Sorular",
+    "faq": [
+      {
+        "q": "Bu hizmeti almak için ön keşif şart mı?",
+        "a": "Evet. Kapsam, süre ve uygulama detayları yerinde ya da online bir ön keşif sonrası netleşir."
+      },
+      {
+        "q": "Hizmetler ayrı ayrı mı alınıyor, yoksa birlikte mi?",
+        "a": "Projenize göre değişir; tek bir hizmet için de, birden fazla hizmeti bir arada yürütmek için de çalışabiliriz."
+      },
+      {
+        "q": "Süreç ne kadar sürer?",
+        "a": "Süre, projenin kapsamına ve büyüklüğüne göre değişir; net bir zaman çizelgesi ön keşif sonrası paylaşılır."
+      }
+    ]
   },
   "process": {
     "heading": "Sürecimiz",

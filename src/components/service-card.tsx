@@ -1,26 +1,44 @@
-import type { ComponentType } from "react";
+import Link from "next/link";
 
 export function ServiceCard({
+  href,
+  index,
   tag,
   title,
   body,
-  icon: Icon,
+  large = false,
 }: {
+  href: string;
+  index: string;
   tag: string;
   title: string;
   body: string;
-  icon: ComponentType<{ className?: string }>;
+  large?: boolean;
 }) {
   return (
-    <div className="group border border-hairline bg-canvas p-7 transition-colors hover:border-walnut">
-      <Icon className="h-8 w-8 text-walnut" />
-      <span className="mt-5 block font-mono text-[10px] tracking-[0.2em] text-brass uppercase">
+    <Link
+      href={href}
+      className={`group block border border-hairline bg-canvas transition-colors hover:border-walnut ${
+        large ? "p-8" : "p-6"
+      }`}
+    >
+      <span className="font-mono text-xs text-brass">{index}</span>
+      <span className="mt-3 block font-mono text-[10px] tracking-[0.2em] text-mist uppercase">
         {tag}
       </span>
-      <h3 className="font-display-normal mt-3 text-xl text-ink">{title}</h3>
+      <h3
+        className={`font-display-normal mt-3 text-ink ${large ? "text-2xl" : "text-lg"}`}
+      >
+        {title}
+      </h3>
       <p className="font-body mt-3 text-[0.95rem] leading-relaxed text-mist">
         {body}
       </p>
-    </div>
+      <span className="mt-4 inline-flex items-center gap-1 text-sm text-ink transition-colors group-hover:text-walnut">
+        <span className="inline-block transition-transform group-hover:translate-x-1.5">
+          →
+        </span>
+      </span>
+    </Link>
   );
 }

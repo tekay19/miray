@@ -14,6 +14,10 @@ export const routing = defineRouting({
       tr: "/hizmetler",
       en: "/services",
     },
+    "/hizmetler/[slug]": {
+      tr: "/hizmetler/[slug]",
+      en: "/services/[slug]",
+    },
     "/surec": {
       tr: "/surec",
       en: "/process",

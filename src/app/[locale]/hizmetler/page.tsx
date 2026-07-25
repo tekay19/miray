@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
-import { Link } from "@/i18n/navigation";
+import { Link, getPathname } from "@/i18n/navigation";
 import { ServiceCard } from "@/components/service-card";
-import { serviceIcons } from "@/components/service-icons";
 import { Reveal } from "@/components/reveal";
+import { services as serviceMeta } from "@/data/services";
 
 type Props = { params: Promise<{ locale: string }> };
+type ServiceItem = {
+  slug: string;
+  title: string;
+  tag: string;
+  cardText: string;
+};
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -24,11 +30,19 @@ export default async function ServicesPage({ params }: Props) {
   const t = await getTranslations("services");
   const tHome = await getTranslations("home");
 
-  const services = t.raw("items") as Array<{
-    title: string;
-    body: string;
-    tag: string;
-  }>;
+  const items = t.raw("items") as ServiceItem[];
+  const indexed = items.map((item, i) => ({
+    ...item,
+    index: String(i + 1).padStart(2, "0"),
+    tier: serviceMeta.find((s) => s.slug === item.slug)?.tier ?? "specialty",
+    href: getPathname({
+      locale,
+      href: { pathname: "/hizmetler/[slug]", params: { slug: item.slug } },
+    }),
+  }));
+
+  const primary = indexed.filter((s) => s.tier === "primary");
+  const specialty = indexed.filter((s) => s.tier === "specialty");
 
   return (
     <>
@@ -44,10 +58,41 @@ export default async function ServicesPage({ params }: Props) {
       </section>
 
       <section className="mx-auto max-w-6xl px-5 py-20 sm:px-8">
-        <div className="grid gap-5 sm:grid-cols-3">
-          {services.map((service, i) => (
-            <Reveal key={service.title} delay={i * 90}>
-              <ServiceCard {...service} icon={serviceIcons[i]} />
+        <Reveal>
+          <h2 className="font-mono text-[10px] tracking-[0.2em] text-brass uppercase">
+            {t("primaryHeading")}
+          </h2>
+        </Reveal>
+        <div className="mt-6 grid gap-5 sm:grid-cols-2">
+          {primary.map((service, i) => (
+            <Reveal key={service.slug} delay={i * 90}>
+              <ServiceCard
+                href={service.href}
+                index={service.index}
+                tag={service.tag}
+                title={service.title}
+                body={service.cardText}
+                large
+              />
+            </Reveal>
+          ))}
+        </div>
+
+        <Reveal delay={100} className="mt-16">
+          <h2 className="font-mono text-[10px] tracking-[0.2em] text-brass uppercase">
+            {t("specialtyHeading")}
+          </h2>
+        </Reveal>
+        <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {specialty.map((service, i) => (
+            <Reveal key={service.slug} delay={i * 90}>
+              <ServiceCard
+                href={service.href}
+                index={service.index}
+                tag={service.tag}
+                title={service.title}
+                body={service.cardText}
+              />
             </Reveal>
           ))}
         </div>
@@ -63,10 +108,10 @@ export default async function ServicesPage({ params }: Props) {
               {t("closingBody")}
             </p>
             <Link
-              href="/surec"
+              href="/on-kesif"
               className="mt-8 inline-block bg-plaster px-6 py-3 text-sm tracking-[0.05em] text-ink uppercase transition-colors hover:bg-ink hover:text-plaster"
             >
-              {tHome("processCta")}
+              {tHome("ctaBandButton")}
             </Link>
           </Reveal>
         </div>

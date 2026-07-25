@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Link } from "@/i18n/navigation";
+import { Link, getPathname } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { Hero } from "@/components/hero";
 import { SelectedProjects } from "@/components/selected-projects";
 import { ServiceCard } from "@/components/service-card";
-import { serviceIcons } from "@/components/service-icons";
 import { PlanMotif } from "@/components/plan-motif";
 import { Reveal } from "@/components/reveal";
+import { services as serviceMeta } from "@/data/services";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -31,11 +31,23 @@ export default async function HomePage({ params }: Props) {
   const tProjects = await getTranslations("projects");
   const tAbout = await getTranslations("about");
 
-  const services = tServices.raw("items") as Array<{
+  const allServices = tServices.raw("items") as Array<{
+    slug: string;
     title: string;
-    body: string;
     tag: string;
+    cardText: string;
   }>;
+  const primaryServices = allServices
+    .map((service, i) => ({
+      ...service,
+      index: String(i + 1).padStart(2, "0"),
+      tier: serviceMeta.find((s) => s.slug === service.slug)?.tier,
+      href: getPathname({
+        locale,
+        href: { pathname: "/hizmetler/[slug]", params: { slug: service.slug } },
+      }),
+    }))
+    .filter((s) => s.tier === "primary");
   const steps = tProcess.raw("steps") as Array<{
     index: string;
     title: string;
@@ -96,10 +108,17 @@ export default async function HomePage({ params }: Props) {
           </p>
         </Reveal>
 
-        <div className="mt-12 grid gap-5 sm:grid-cols-3">
-          {services.map((service, i) => (
-            <Reveal key={service.title} delay={i * 90}>
-              <ServiceCard {...service} icon={serviceIcons[i]} />
+        <div className="mt-12 grid gap-5 sm:grid-cols-2">
+          {primaryServices.map((service, i) => (
+            <Reveal key={service.slug} delay={i * 90}>
+              <ServiceCard
+                href={service.href}
+                index={service.index}
+                tag={service.tag}
+                title={service.title}
+                body={service.cardText}
+                large
+              />
             </Reveal>
           ))}
         </div>

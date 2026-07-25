@@ -10,8 +10,8 @@
       "description": "Miray Mimarlık's approach: a quiet, material-honest design language, delivered by one team from concept to completion."
     },
     "services": {
-      "title": "Services | Renovation, Turnkey Projects, Interior Consulting",
-      "description": "Renovation, turnkey construction and interior architecture consulting, from homes and villas to offices and commercial spaces — end-to-end service across Ankara and the surrounding region."
+      "title": "Services | Architectural Design, Interior Architecture, Turnkey Construction & More",
+      "description": "From architectural design to turnkey construction, interior architecture to project presentation — end-to-end support across nine service areas in Ankara and the surrounding region."
     },
     "process": {
       "title": "Our Process | From First Visit to Handover",
@@ -55,8 +55,8 @@
     "archiveBadge": "Project Archive",
     "archiveNote": "Preview — photography and video in progress",
     "approachHeading": "Our Approach",
-    "servicesHeading": "What We Do",
-    "servicesIntro": "Three core services, carried from first visit to handover by a single point of contact.",
+    "servicesHeading": "Our Core Services",
+    "servicesIntro": "Four core services, carried from first visit to handover by a single point of contact.",
     "servicesCta": "View All Services",
     "processHeading": "How We Work",
     "processIntro": "A clear, four-stage process. You know the scope and timeline of every step from day one.",
@@ -71,26 +71,199 @@
   },
   "services": {
     "heading": "Our Services",
-    "intro": "Across Ankara and the surrounding region, we handle everything from renovation to turnkey construction, from interior consulting to site management — homes, villas, offices and commercial spaces alike.",
+    "intro": "From architectural design to turnkey construction, interior architecture to project presentation — end-to-end support across nine service areas in Ankara and the surrounding region.",
+    "primaryHeading": "Core Services",
+    "specialtyHeading": "Specialty Services",
+    "scopeHeading": "Scope",
+    "audienceHeading": "Who It's For",
+    "detailCta": "View Details",
+    "backToServices": "All Services",
+    "closingHeading": "Not sure which service fits your project?",
+    "closingBody": "Send us your pre-assessment request and we'll work out the right service for your project together.",
     "items": [
       {
+        "slug": "mimari-projelendirme",
+        "title": "Architectural Design",
+        "tag": "Architecture",
+        "cardText": "We develop original, buildable architectural designs shaped by the site, user needs and technical requirements.",
+        "audience": "For property owners who need architectural design and formal process support for a new building or an extension/renovation.",
+        "scope": [
+          "Preparing the brief",
+          "Site and existing-building analysis",
+          "Site plan and layout decisions",
+          "Preliminary design",
+          "Sections and elevations",
+          "Construction drawings",
+          "Detail resolution",
+          "Cross-discipline project coordination"
+        ],
+        "deliverables": "Permit-ready drawings, sections/elevations, construction details and a technical report."
+      },
+      {
+        "slug": "ic-mimarlik",
+        "title": "Interior Architecture & Spatial Design",
+        "tag": "Interior Architecture",
+        "cardText": "We approach interiors not just visually, but through daily habits and real living needs.",
+        "audience": "For anyone looking to rethink the interior layout of a home or commercial space.",
+        "scope": [
+          "Space planning",
+          "Furniture layout",
+          "Material and colour palette",
+          "Lighting design",
+          "Kitchen and bathroom design",
+          "Built-in furniture solutions",
+          "Construction detailing",
+          "Decoration consulting"
+        ],
+        "deliverables": "Construction drawings, a material and furniture list, and 3D visualizations."
+      },
+      {
+        "slug": "anahtar-teslim",
+        "title": "Turnkey Construction",
+        "tag": "Turnkey",
+        "cardText": "We manage the entire process, from design to construction, under one responsibility, and hand over move-in-ready spaces.",
+        "audience": "For clients who don't want to coordinate multiple separate teams and prefer a single point of contact.",
+        "scope": [
+          "Site visit",
+          "Design and documentation",
+          "Proposal and work schedule",
+          "Material procurement",
+          "Trades and crew coordination",
+          "Site management",
+          "Quality control",
+          "Cleaning and move-in-ready handover"
+        ],
+        "deliverables": "A complete, move-in-ready space, delivered under warranty."
+      },
+      {
+        "slug": "tadilat-yenileme",
         "title": "Renovation",
-        "body": "We rework your space's spatial layout, material palette and technical infrastructure. From structural changes to interior refresh, the same project team stays with you throughout.",
-        "tag": "Renovation"
+        "tag": "Renovation",
+        "cardText": "We identify what's worth preserving in the existing space and rework it around real use and technical needs.",
+        "audience": "For anyone renovating an existing home, office or commercial space.",
+        "scope": [
+          "Current-condition assessment",
+          "Layout and function revision",
+          "Electrical and mechanical updates",
+          "Flooring, wall and ceiling work",
+          "Kitchen and bathroom renovation",
+          "Furniture production",
+          "Façade or entrance refresh",
+          "Construction management"
+        ],
+        "deliverables": "A renovated space with updated technical infrastructure, ready to use."
       },
       {
-        "title": "Turnkey Projects",
-        "body": "From land or shell-and-core stage all the way to handover, we run architectural design, construction documentation and site management under one roof.",
-        "tag": "Turnkey"
+        "slug": "konsept-tasarim",
+        "title": "Concept Design",
+        "tag": "Concept",
+        "cardText": "We build the project's design language as a whole — through user, function, material and spatial atmosphere.",
+        "audience": "For projects that need a strong identity — cafés, restaurants, retail spaces and offices in particular.",
+        "scope": [
+          "Design narrative",
+          "Moodboard",
+          "Colour and material language",
+          "Spatial atmosphere",
+          "Furniture and lighting direction",
+          "Façade concept",
+          "Brand-to-space relationship",
+          "Concept presentation deck"
+        ],
+        "deliverables": "A concept file, moodboard, and material/colour palette presentation."
       },
       {
-        "title": "Interior Architecture Consulting",
-        "body": "A consulting service that scales to your needs — from a single concept session to full material and furniture selection.",
-        "tag": "Consulting"
+        "slug": "ticari-mekan",
+        "title": "Commercial Space Design",
+        "tag": "Commercial",
+        "cardText": "We bring together brand identity, user experience and business needs to design functional commercial spaces.",
+        "audience": "For businesses looking to carry their brand experience into physical space.",
+        "scope": [
+          "Offices",
+          "Retail stores",
+          "Cafés and restaurants",
+          "Showrooms",
+          "Hotels and hospitality spaces",
+          "Corporate interiors",
+          "Customer experience planning",
+          "Construction management"
+        ],
+        "deliverables": "Brand-aligned, construction-ready design drawings."
+      },
+      {
+        "slug": "ozel-mobilya",
+        "title": "Custom Furniture & Production",
+        "tag": "Custom Production",
+        "cardText": "We design fixed and movable furniture custom-fit to the space, dimensions and way it's used — and follow through on production and installation.",
+        "audience": "For projects where off-the-shelf furniture doesn't fit and a made-to-measure solution is needed.",
+        "scope": [
+          "Kitchen furniture",
+          "Walk-in closets",
+          "TV and storage units",
+          "Bathroom furniture",
+          "Office furniture",
+          "Reception desks and counters",
+          "Custom tables and seating",
+          "Production and installation follow-up"
+        ],
+        "deliverables": "Made-to-measure furniture and fixtures, fully installed."
+      },
+      {
+        "slug": "3d-gorsellestirme",
+        "title": "3D Visualization & Project Presentation",
+        "tag": "Project Presentation",
+        "cardText": "We prepare 3D, 360° and digital project presentations that make design decisions clear before construction begins.",
+        "audience": "For clients who want to see the design clearly before building, and speed up decision-making.",
+        "scope": [
+          "Photorealistic interior renders",
+          "Exterior visualizations",
+          "360° space previews",
+          "Virtual tours",
+          "Before/after comparisons",
+          "Drone footage",
+          "Digital project sheets",
+          "Presentation deck preparation"
+        ],
+        "deliverables": "Photorealistic renders, a 360° tour file, and a presentation-ready project sheet."
+      },
+      {
+        "slug": "danismanlik",
+        "title": "Architectural Consulting & Project Management",
+        "tag": "Consulting",
+        "cardText": "We provide technical and aesthetic evaluation support for the critical decisions in a design or construction process.",
+        "audience": "For clients running their own team who want a second technical and aesthetic opinion.",
+        "scope": [
+          "Project or plan review",
+          "Pre-purchase property assessment",
+          "Material selection support",
+          "Contractor/team evaluation",
+          "Proposal comparison",
+          "Site inspection",
+          "Construction revisions",
+          "Online or on-site consulting"
+        ],
+        "deliverables": "A written assessment report with concrete recommendations."
       }
     ],
-    "closingHeading": "How We Move Forward",
-    "closingBody": "Every project starts with a site visit, continues with a detailed proposal and design, is built with regular reporting, and is handed over complete, in a single delivery. See the full process below."
+    "processHeading": "How We Work",
+    "deliverablesHeading": "What You Get",
+    "relatedHeading": "Related Projects",
+    "relatedBody": "Project presentations for this service are being prepared.",
+    "relatedCta": "View the Project Gallery",
+    "faqHeading": "Frequently Asked Questions",
+    "faq": [
+      {
+        "q": "Is a pre-assessment required for this service?",
+        "a": "Yes. Scope, timeline and construction details are only confirmed after an on-site or online pre-assessment."
+      },
+      {
+        "q": "Can I book just one service, or do they need to be combined?",
+        "a": "It depends on your project — we can work on a single service or run several together."
+      },
+      {
+        "q": "How long does it take?",
+        "a": "Timeline depends on the scope and size of the project; a clear schedule is shared after the pre-assessment."
+      }
+    ]
   },
   "process": {
     "heading": "Our Process",
