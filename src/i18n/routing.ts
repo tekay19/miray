@@ -22,6 +22,14 @@ export const routing = defineRouting({
       tr: "/iletisim",
       en: "/contact",
     },
+    "/projeler": {
+      tr: "/projeler",
+      en: "/projects",
+    },
+    "/projeler/[slug]": {
+      tr: "/projeler/[slug]",
+      en: "/projects/[slug]",
+    },
   },
 });
 

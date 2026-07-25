@@ -7,6 +7,7 @@ const links = [
   { href: "/", key: "home" },
   { href: "/hakkimizda", key: "about" },
   { href: "/hizmetler", key: "services" },
+  { href: "/projeler", key: "projects" },
   { href: "/surec", key: "process" },
   { href: "/iletisim", key: "contact" },
 ] as const;

@@ -20,6 +20,10 @@
     "contact": {
       "title": "Contact | Miray Mimarlık, Ankara",
       "description": "Get in touch with Miray Mimarlık about your villa renovation or interior architecture project in Ankara and request a site visit."
+    },
+    "projects": {
+      "title": "Projects | Miray Mimarlık Villa & Interior Architecture Projects",
+      "description": "Presentations, 360° tours and drone footage from Miray Mimarlık's villa renovation and interior architecture projects."
     }
   },
   "nav": {
@@ -27,6 +31,7 @@
     "about": "About",
     "services": "Services",
     "process": "Process",
+    "projects": "Projects",
     "contact": "Contact",
     "cta": "Request a Site Visit"
   },
@@ -48,8 +53,9 @@
     "processIntro": "A clear, four-stage process. You know the scope and timeline of every step from day one.",
     "processCta": "See the Full Process",
     "galleryHeading": "Project Presentations",
-    "galleryBody": "ArchDaily-grade project presentations — gallery, 360° tours and drone footage — are coming soon.",
-    "galleryBadge": "Coming Soon",
+    "galleryBody": "ArchDaily-grade project presentations: gallery, 360° tours and drone footage. Real project photography is coming soon.",
+    "galleryBadge": "Gallery",
+    "galleryCta": "View the Gallery",
     "ctaBandHeading": "Let's take the first step for your villa.",
     "ctaBandBody": "Send us your request and our team will get back to you within one business day.",
     "ctaBandButton": "Request a Site Visit"
@@ -133,6 +139,41 @@
       "success": "Your request has been received. We'll get back to you shortly.",
       "error": "Something went wrong — please try again, or call us directly."
     }
+  },
+  "projects": {
+    "heading": "Our Projects",
+    "intro": "Project presentations, from villa renovation to turnkey construction.",
+    "sampleNotice": "The project on this page is a sample template — real project photography and details will take its place soon.",
+    "viewProject": "View Project",
+    "backToProjects": "All Projects",
+    "gallerySectionHeading": "Project Gallery",
+    "specs": {
+      "location": "Location",
+      "year": "Year",
+      "area": "Area",
+      "category": "Category"
+    },
+    "panorama": {
+      "heading": "360° Preview",
+      "hint": "Drag to look around",
+      "note": "A real 360° interior tour is coming soon."
+    },
+    "drone": {
+      "heading": "Drone Footage",
+      "note": "Drone footage is coming soon."
+    },
+    "items": [
+      {
+        "slug": "ornek-villa-projesi",
+        "title": "Sample Villa Project",
+        "location": "Ankara",
+        "year": "2026",
+        "area": "320 m²",
+        "category": "Villa Renovation",
+        "summary": "A sample template prepared to show the final layout of the gallery and project detail pages.",
+        "body": "As our real projects are completed, this page will be updated with project photography, material details, a 360° interior tour and drone footage. The layout you see now represents the final presentation."
+      }
+    ]
   },
   "footer": {
     "tagline": "From drawing to key, one team, in Ankara.",

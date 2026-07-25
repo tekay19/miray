@@ -115,6 +115,12 @@ export default async function HomePage({ params }: Props) {
             <p className="font-body mx-auto mt-4 max-w-xl text-lg text-mist">
               {t("galleryBody")}
             </p>
+            <Link
+              href="/projeler"
+              className="mt-8 inline-block border border-ink/25 px-6 py-3 text-sm tracking-[0.05em] text-ink uppercase transition-colors hover:border-ink"
+            >
+              {t("galleryCta")}
+            </Link>
           </div>
         </Reveal>
       </section>

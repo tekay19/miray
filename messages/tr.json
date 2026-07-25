@@ -20,6 +20,10 @@
     "contact": {
       "title": "İletişim | Miray Mimarlık, Ankara",
       "description": "Ankara'da villa tadilat ve iç mimarlık projeniz için Miray Mimarlık ile iletişime geçin, ön keşif talebinizi iletin."
+    },
+    "projects": {
+      "title": "Projelerimiz | Miray Mimarlık Villa & İç Mimarlık Projeleri",
+      "description": "Miray Mimarlık'ın villa tadilat ve iç mimarlık projelerinden sunumlar, 360° turlar ve drone görüntüleri."
     }
   },
   "nav": {
@@ -27,6 +31,7 @@
     "about": "Hakkımızda",
     "services": "Hizmetlerimiz",
     "process": "Süreç",
+    "projects": "Projeler",
     "contact": "İletişim",
     "cta": "Ön Keşif Talep Et"
   },
@@ -48,8 +53,9 @@
     "processIntro": "Dört aşamalı, net bir süreç. Her adımın kapsamını ve süresini baştan biliyorsunuz.",
     "processCta": "Sürecin Tamamını Gör",
     "galleryHeading": "Proje Sunumları",
-    "galleryBody": "ArchDaily kalitesinde proje sunumlarımız — galeri, 360° turlar ve drone görüntüleri — yakında burada.",
-    "galleryBadge": "Yakında",
+    "galleryBody": "ArchDaily kalitesinde proje sunumlarımız: galeri, 360° turlar ve drone görüntüleri. Gerçek proje fotoğrafları yakında ekleniyor.",
+    "galleryBadge": "Galeri",
+    "galleryCta": "Galeriyi Gör",
     "ctaBandHeading": "Villanız için ilk adımı atalım.",
     "ctaBandBody": "Ön keşif talebinizi iletin, ekibimiz 1 iş günü içinde sizinle iletişime geçsin.",
     "ctaBandButton": "Ön Keşif Talep Et"
@@ -133,6 +139,41 @@
       "success": "Talebiniz alındı. En kısa sürede size dönüş yapacağız.",
       "error": "Bir sorun oluştu, lütfen tekrar deneyin ya da bizi doğrudan arayın."
     }
+  },
+  "projects": {
+    "heading": "Projelerimiz",
+    "intro": "Villa tadilatından anahtar teslim uygulamaya kadar proje sunumlarımız.",
+    "sampleNotice": "Bu sayfadaki proje bir örnek şablondur — gerçek proje görselleri ve bilgileri yakında yerini alacak.",
+    "viewProject": "Projeyi İncele",
+    "backToProjects": "Tüm Projeler",
+    "gallerySectionHeading": "Proje Galerisi",
+    "specs": {
+      "location": "Konum",
+      "year": "Yıl",
+      "area": "Alan",
+      "category": "Kategori"
+    },
+    "panorama": {
+      "heading": "360° Ön İzleme",
+      "hint": "Sürükleyerek gezinin",
+      "note": "Gerçek 360° iç mekan turu yakında eklenecek."
+    },
+    "drone": {
+      "heading": "Drone Görüntüsü",
+      "note": "Drone çekimi yakında eklenecek."
+    },
+    "items": [
+      {
+        "slug": "ornek-villa-projesi",
+        "title": "Örnek Villa Projesi",
+        "location": "Ankara",
+        "year": "2026",
+        "area": "320 m²",
+        "category": "Villa Tadilat",
+        "summary": "Galeri ve proje detay sayfasının son sunumunu göstermek için hazırlanmış bir örnek şablon.",
+        "body": "Gerçek projelerimiz tamamlandıkça bu sayfa; proje fotoğrafları, malzeme detayları, 360° iç mekan turu ve drone görüntüleriyle güncellenecek. Şu an gördüğünüz düzen, sunumun son halini temsil eder."
+      }
+    ]
   },
   "footer": {
     "tagline": "Ankara'da çizimden anahtara, tek ekip.",
