@@ -46,7 +46,7 @@ export default async function BlogPostPage({ params }: Props) {
   return (
     <>
       {/* Article Header Banner */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-[#4a2c1b] via-[#1a1815] to-ink text-plaster pt-28 pb-16 sm:pt-36 sm:pb-20">
+      <section className="relative overflow-hidden bg-gradient-to-b from-[#3d2416] via-[#1a1815] to-ink text-plaster pt-28 pb-16 sm:pt-36 sm:pb-20">
         <PlanMotif className="absolute inset-0 h-full w-full text-plaster/[0.08]" />
         <div className="relative mx-auto max-w-4xl px-5 sm:px-8">
           <div className="flex items-center gap-2 font-mono text-xs tracking-widest text-brass uppercase mb-4">
@@ -55,7 +55,7 @@ export default async function BlogPostPage({ params }: Props) {
             <span>{localized.category}</span>
           </div>
 
-          <h1 className="font-display-wide text-3xl sm:text-5xl text-plaster leading-tight font-light">
+          <h1 className="font-display-wide text-3xl sm:text-5xl text-plaster leading-tight font-light tracking-tight">
             {localized.title}
           </h1>
 
@@ -93,17 +93,17 @@ export default async function BlogPostPage({ params }: Props) {
       {/* Article Body & Sidebar */}
       <section className="mx-auto max-w-5xl px-5 py-16 sm:px-8">
         <div className="grid gap-12 lg:grid-cols-12">
-
+          
           {/* Main Article Content Column */}
           <div className="lg:col-span-8 space-y-6">
             <div className="prose prose-lg max-w-none text-ink font-body font-light leading-relaxed">
               <div
                 dangerouslySetInnerHTML={{
                   __html: localized.content
-                    .replace(/## (.*)/g, '<h2 class="font-display-normal text-2xl sm:text-3xl text-ink mt-10 mb-4 border-b border-black/10 pb-2">$1</h2>')
-                    .replace(/### (.*)/g, '<h3 class="font-display-normal text-xl text-ink mt-8 mb-3">$1</h3>')
-                    .replace(/\* (.*)/g, '<li class="ml-4 list-disc text-mist mb-1">$1</li>')
-                    .replace(/\n\n/g, '<p class="mb-5 text-mist leading-relaxed"></p>'),
+                    .replace(/## (.*)/g, '<h2 class="font-display-wide text-2xl sm:text-3xl text-ink font-light tracking-tight mt-10 mb-4 border-b border-black/10 pb-2">$1</h2>')
+                    .replace(/### (.*)/g, '<h3 class="font-display-normal text-xl text-ink font-normal mt-8 mb-3">$1</h3>')
+                    .replace(/\* (.*)/g, '<li class="ml-4 list-disc text-mist mb-1.5 font-light">$1</li>')
+                    .replace(/\n\n/g, '<p class="mb-5 text-mist text-base sm:text-lg font-light leading-relaxed"></p>'),
                 }}
               />
             </div>
@@ -128,7 +128,7 @@ export default async function BlogPostPage({ params }: Props) {
               <span className="font-mono text-[10px] tracking-widest text-brass uppercase font-semibold">
                 {labels.ctaEyebrow}
               </span>
-              <h3 className="font-display-wide mt-2 text-2xl text-plaster font-light">
+              <h3 className="font-display-wide mt-2 text-2xl text-plaster font-light tracking-tight">
                 {labels.ctaHeading}
               </h3>
               <p className="font-body mt-3 text-sm text-plaster/85 leading-relaxed font-light">
@@ -152,7 +152,7 @@ export default async function BlogPostPage({ params }: Props) {
               </div>
 
               <div className="space-y-4">
-                <span className="font-mono text-[11px] text-mist uppercase">{labels.more}</span>
+                <span className="font-mono text-[11px] text-mist uppercase font-medium">{labels.more}</span>
                 {related.map((rel) => {
                   const relLocalized = getLocalizedPost(rel, locale);
                   return (
@@ -162,7 +162,7 @@ export default async function BlogPostPage({ params }: Props) {
                       className="group block border-b border-black/5 pb-3 last:border-b-0"
                     >
                       <span className="font-mono text-[10px] text-brass uppercase">{relLocalized.category}</span>
-                      <h5 className="font-display-normal text-sm text-ink group-hover:text-walnut transition-colors leading-snug">
+                      <h5 className="font-display-normal text-sm text-ink group-hover:text-walnut transition-colors leading-snug font-light">
                         {relLocalized.title}
                       </h5>
                     </Link>

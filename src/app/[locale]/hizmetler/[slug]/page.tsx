@@ -18,6 +18,7 @@ type ServiceItem = {
   audience: string;
   scope: string[];
   deliverables: string;
+  longDescription?: string;
 };
 type ProcessStep = { index: string; title: string; body: string };
 type FaqItem = { q: string; a: string };
@@ -100,6 +101,22 @@ export default async function ServiceDetailPage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      {/* Long-form SEO Description */}
+      {item.longDescription && (
+        <section className="mx-auto max-w-4xl px-5 py-20 sm:px-8">
+          <Reveal className="space-y-5">
+            {item.longDescription.split("\n\n").map((paragraph, i) => (
+              <p
+                key={i}
+                className="font-body text-lg leading-relaxed text-mist"
+              >
+                {paragraph}
+              </p>
+            ))}
+          </Reveal>
+        </section>
+      )}
 
       {/* 3D Scope, Audience & Deliverables Grid */}
       <section className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
@@ -229,10 +246,22 @@ export default async function ServiceDetailPage({ params }: Props) {
             <p className="font-body mx-auto mt-4 max-w-xl text-lg text-plaster/85 leading-relaxed">
               Mekanınıza özel mimari konsept ve bütçe planlamasını birlikte yapalım.
             </p>
-            <div className="mt-8 flex justify-center">
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
               <MagneticButton href="/on-kesif" variant="primary">
                 {tHome("ctaBandButton")}
               </MagneticButton>
+              <a
+                href="tel:+905303445282"
+                className="inline-flex items-center gap-2 border border-brass/50 bg-brass/10 px-5 py-3 font-mono text-xs tracking-widest text-brass uppercase backdrop-blur-md transition-all hover:bg-brass hover:text-ink font-semibold"
+              >
+                <span>📞 +90 530 344 52 82</span>
+              </a>
+              <a
+                href="mailto:koyuncumiray@gmail.com"
+                className="inline-flex items-center gap-2 border border-brass/30 bg-black/40 px-5 py-3 font-mono text-xs tracking-widest text-plaster uppercase backdrop-blur-md transition-all hover:bg-brass hover:text-ink font-semibold"
+              >
+                <span>✉️ koyuncumiray@gmail.com</span>
+              </a>
             </div>
           </div>
         </Reveal>

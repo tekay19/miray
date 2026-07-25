@@ -29,21 +29,21 @@ export default async function BlogPage({ params }: Props) {
 
   return (
     <>
-      {/* Editorial Luxury Header Banner */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-[#4a2c1b] via-[#1a1815] to-ink text-plaster py-28 sm:py-36">
+      {/* Luxury Quiet Editorial Header Banner */}
+      <section className="relative overflow-hidden bg-gradient-to-b from-[#3d2416] via-[#1a1815] to-ink text-plaster pt-28 pb-16 sm:pt-36 sm:pb-24">
         <PlanMotif className="absolute inset-0 h-full w-full text-plaster/[0.08]" />
         <div className="relative mx-auto max-w-6xl px-5 sm:px-8">
           <div className="flex items-center gap-2 font-mono text-xs tracking-widest text-brass uppercase mb-4">
-            <Link href="/" className="hover:underline">{locale === "en" ? "Home" : "Ana Sayfa"}</Link>
+            <Link href="/" className="hover:underline">{locale === "en" ? "Ana Sayfa" : "Ana Sayfa"}</Link>
             <span>/</span>
-            <span>{locale === "en" ? "Architecture Guide & Blog" : "Mimari Rehber & Blog"}</span>
+            <span>{locale === "en" ? "Blog & Guides" : "Mimari Rehber & Blog"}</span>
           </div>
 
           <div className="border-l-2 border-brass pl-4 sm:pl-6 max-w-3xl">
-            <h1 className="font-display-wide text-4xl sm:text-6xl text-plaster leading-tight">
+            <h1 className="font-display-wide text-3xl sm:text-5xl lg:text-6xl text-plaster leading-tight font-light tracking-tight">
               {locale === "en" ? "Architecture & Interior Design Guide" : "Mimarlık & İç Mimarlık Rehberi"}
             </h1>
-            <p className="font-body mt-6 text-lg sm:text-xl text-plaster/85 leading-relaxed">
+            <p className="font-body mt-4 text-base sm:text-lg text-plaster/80 leading-relaxed font-light">
               {locale === "en"
                 ? "Ankara interior design trends, villa designs, turnkey renovation budgeting, and timeless space ideas."
                 : "Ankara iç mimarlık trendleri, villa tasarımları, anahtar teslim tadilat bütçelendirmesi ve zamansız mekan önerileri."}
@@ -52,12 +52,12 @@ export default async function BlogPage({ params }: Props) {
         </div>
       </section>
 
-      {/* Featured Article Card */}
-      <section className="mx-auto max-w-6xl px-5 py-12 sm:px-8 -mt-10 relative z-10">
+      {/* Featured Article Showcase */}
+      <section className="mx-auto max-w-6xl px-5 py-12 sm:px-8 -mt-12 relative z-10">
         <Reveal>
           <Link
             href={{ pathname: "/blog/[slug]", params: { slug: featured.slug } }}
-            className="group grid lg:grid-cols-12 overflow-hidden border border-black/10 bg-canvas shadow-2xl hover:border-brass transition-all duration-500"
+            className="group grid lg:grid-cols-12 overflow-hidden border border-black/10 bg-canvas shadow-2xl hover:border-brass/60 transition-all duration-500"
           >
             <div className="lg:col-span-7 relative h-72 sm:h-96 w-full overflow-hidden bg-plaster">
               <Image
@@ -74,26 +74,26 @@ export default async function BlogPage({ params }: Props) {
               </div>
             </div>
 
-            <div className="lg:col-span-5 p-8 sm:p-10 flex flex-col justify-between">
+            <div className="lg:col-span-5 p-8 sm:p-10 flex flex-col justify-between bg-canvas">
               <div>
-                <div className="flex items-center gap-3 font-mono text-xs text-brass uppercase font-medium">
+                <div className="flex items-center gap-3 font-mono text-[11px] text-brass uppercase font-semibold">
                   <span>{featuredLocalized.category}</span>
                   <span>·</span>
                   <span>{featured.readTime[locale === "en" ? "en" : "tr"]} {locale === "en" ? "read" : "okuma"}</span>
                 </div>
 
-                <h2 className="font-display-normal mt-4 text-2xl sm:text-3xl text-ink group-hover:text-walnut transition-colors leading-snug">
+                <h2 className="font-display-normal mt-3 text-2xl sm:text-3xl text-ink font-light group-hover:text-walnut transition-colors leading-snug">
                   {featuredLocalized.title}
                 </h2>
 
-                <p className="font-body mt-4 text-mist text-sm sm:text-base font-light leading-relaxed line-clamp-3">
+                <p className="font-body mt-4 text-mist text-xs sm:text-sm font-light leading-relaxed line-clamp-3">
                   {featuredLocalized.excerpt}
                 </p>
               </div>
 
               <div className="mt-8 flex items-center justify-between border-t border-black/5 pt-4 font-mono text-xs text-ink font-medium">
                 <span>{locale === "en" ? "Author: " : "Yazar: "}{featured.author}</span>
-                <span className="group-hover:translate-x-1.5 transition-transform text-brass text-lg">→</span>
+                <span className="group-hover:translate-x-1.5 transition-transform text-brass text-base">→</span>
               </div>
             </div>
           </Link>
@@ -102,12 +102,12 @@ export default async function BlogPage({ params }: Props) {
 
       {/* Main Articles Grid */}
       <section className="mx-auto max-w-6xl px-5 py-16 sm:px-8">
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12 border-b border-black/10 pb-6">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 border-b border-black/10 pb-4">
           <div>
             <span className="font-mono text-[10px] tracking-[0.25em] text-brass uppercase font-semibold">
               {locale === "en" ? "ALL ARTICLES & GUIDES" : "TÜM YAZILAR VE İÇERİKLER"}
             </span>
-            <h2 className="font-display-wide mt-1 text-3xl sm:text-4xl text-ink font-light">
+            <h2 className="font-display-wide mt-1 text-2xl sm:text-4xl text-ink font-light tracking-tight">
               {locale === "en" ? "Architectural Library" : "Mimari Kütüphane"}
             </h2>
           </div>

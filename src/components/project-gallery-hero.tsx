@@ -41,7 +41,7 @@ export function ProjectGalleryHero({
             ← {backLabel}
           </Link>
 
-          <span className="font-mono text-[10px] tracking-widest text-brass uppercase border border-brass/30 px-3 py-1 bg-brass/10">
+          <span className="font-mono text-[10px] tracking-widest text-brass uppercase border border-brass/30 px-2.5 py-1 bg-brass/10 font-semibold">
             {category}
           </span>
         </div>

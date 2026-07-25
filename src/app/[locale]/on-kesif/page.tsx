@@ -25,9 +25,9 @@ export default async function PreAssessmentPage({ params }: Props) {
       <h1 className="font-display-wide text-4xl text-ink sm:text-5xl">
         {t("heading")}
       </h1>
-      <p className="font-body mt-6 text-lg text-mist">{t("intro")}</p>
+      <p className="font-body mt-4 text-lg text-mist">{t("intro")}</p>
 
-      <div className="mt-12">
+      <div className="mt-10">
         <PreAssessmentForm />
       </div>
     </section>
