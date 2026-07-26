@@ -7,8 +7,6 @@ import { routing } from "@/i18n/routing";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { ChatWidget } from "@/components/chat-widget";
-import { ArchitectContactCard } from "@/components/architect-contact-card";
-import { FloatingCta } from "@/components/floating-cta";
 import { CursorFollower } from "@/components/cursor-follower";
 import { ScrollRailIndicator } from "@/components/scroll-rail-indicator";
 import "../globals.css";
@@ -75,9 +73,7 @@ export default async function LocaleLayout({ children, params }: Props) {
           <Header />
           <main className="flex-1">{children}</main>
           <Footer />
-          <ArchitectContactCard />
           <ChatWidget />
-          <FloatingCta />
         </NextIntlClientProvider>
       </body>
     </html>

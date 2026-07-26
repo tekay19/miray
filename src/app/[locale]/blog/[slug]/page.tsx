@@ -5,7 +5,6 @@ import { routing } from "@/i18n/routing";
 import { Link } from "@/i18n/navigation";
 import Image from "next/image";
 import { BLOG_POSTS, getLocalizedPost } from "@/data/blog";
-import { PlanMotif } from "@/components/plan-motif";
 import { MagneticButton } from "@/components/magnetic-button";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
@@ -45,21 +44,20 @@ export default async function BlogPostPage({ params }: Props) {
 
   return (
     <>
-      {/* Article Header Banner */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-[#3d2416] via-[#1a1815] to-ink text-plaster pt-28 pb-16 sm:pt-36 sm:pb-20">
-        <PlanMotif className="absolute inset-0 h-full w-full text-plaster/[0.08]" />
-        <div className="relative mx-auto max-w-4xl px-5 sm:px-8">
-          <div className="flex items-center gap-2 font-mono text-xs tracking-widest text-brass uppercase mb-4">
-            <Link href="/blog" className="hover:underline">{labels.back}</Link>
+      {/* Direct header — no decorative banner, straight to the content */}
+      <section className="border-b border-hairline bg-canvas pt-24 pb-10 sm:pt-28">
+        <div className="mx-auto max-w-4xl px-5 sm:px-8">
+          <div className="flex items-center gap-2 font-mono text-xs tracking-widest text-mist uppercase">
+            <Link href="/blog" className="hover:text-ink transition-colors">{labels.back}</Link>
             <span>/</span>
             <span>{localized.category}</span>
           </div>
 
-          <h1 className="font-display-wide text-3xl sm:text-5xl text-plaster leading-tight font-light tracking-tight">
+          <h1 className="font-display-wide mt-5 text-3xl sm:text-5xl text-ink leading-tight font-light tracking-tight">
             {localized.title}
           </h1>
 
-          <div className="mt-6 flex flex-wrap items-center gap-6 font-mono text-xs text-plaster/80 border-t border-white/10 pt-4">
+          <div className="mt-6 flex flex-wrap items-center gap-6 font-mono text-xs text-mist border-t border-hairline pt-4">
             <div>
               <span className="text-brass font-medium">{labels.author}</span>
               <span>{post.author}</span>
@@ -77,8 +75,8 @@ export default async function BlogPostPage({ params }: Props) {
       </section>
 
       {/* Main Cover Image */}
-      <div className="mx-auto max-w-5xl px-5 sm:px-8 -mt-8 relative z-10">
-        <div className="relative h-[360px] sm:h-[500px] w-full overflow-hidden border border-black/10 bg-plaster shadow-2xl">
+      <div className="mx-auto max-w-5xl px-5 pt-10 sm:px-8">
+        <div className="relative h-[360px] sm:h-[500px] w-full overflow-hidden border border-black/10 bg-plaster shadow-xl">
           <Image
             src={post.image}
             alt={localized.title}

@@ -16,72 +16,35 @@ const links = [
   { href: "/blog", key: "blog" },
 ] as const;
 
-const featuredServices = [
-  {
-    slug: "mimari-projelendirme",
-    title: "MİMARİ PROJELENDİRME",
-    desc: "Ruhsata esas projeler, kütle tasarımı & çevre düzenleme.",
-    icon: "📐",
-  },
-  {
-    slug: "ic-mimarlik",
-    title: "İÇ MİMARLIK HİZMETLERİ",
-    desc: "Villa, konut ve lüks mekanlara özel iç mimari çözümler.",
-    icon: "🛋️",
-  },
-  {
-    slug: "anahtar-teslim",
-    title: "ANAHTAR TESLİM UYGULAMA",
-    desc: "Şantiye takibi, imalat, ince işçilik ve eksiksiz teslim.",
-    icon: "🔑",
-  },
+const FEATURED_PROJECT_SLUGS = [
+  "soylu-ailesi-villa",
+  "oktay-kunt-ofis",
+  "goviato-kafe",
+  "ornek-daire-1plus1",
 ];
 
-const secondaryServices = [
-  { slug: "mimari-projelendirme", title: "KONSEPT VE ÇEVRE TASARIMI", icon: "🌳" },
-  { slug: "anahtar-teslim", title: "TADİLAT VE YENİLEME", icon: "🔨" },
-  { slug: "anahtar-teslim", title: "PROJE YÖNETİMİ & DANIŞMANLIK", icon: "💼" },
-  { slug: "ic-mimarlik", title: "3D GÖRSELLEŞTİRME & SUNUM", icon: "🖼️" },
-  { slug: "mimari-projelendirme", title: "RESTORASYON VE REVİZYON", icon: "🏛️" },
-];
-
-const featuredProjects = [
-  {
-    slug: "soylu-ailesi-villa",
-    title: "Soylu Ailesi Villa",
-    category: "Villa Mimarisi",
-    image: "/images/projects/soylu-ailesi-villa/soylu-01.jpeg",
-  },
-  {
-    slug: "atso-renovasyon",
-    title: "ATSO Renovasyon",
-    category: "Kurumsal Yenileme",
-    image: "/images/projects/atso-renovasyon/atso-01.jpeg",
-  },
-  {
-    slug: "ornek-daire-1plus1",
-    title: "Örnek Daire 1+1",
-    category: "İç Mimarlık",
-    image: "/images/projects/ornek-daire-1plus1/daire-01.jpeg",
-  },
-  {
-    slug: "oktay-kunt-ofis",
-    title: "Oktay Kunt Ofis",
-    category: "Ofis Tasarımı",
-    image: "/images/projects/oktay-kunt-ofis/oktay-01.jpeg",
-  },
-];
+type ServiceItem = { slug: string; title: string; tag: string; cardText: string };
+type ProjectItem = { slug: string; title: string; category: string; image?: string };
 
 const SCROLL_THRESHOLD = 300;
 
 export function Header() {
   const t = useTranslations("nav");
+  const tServices = useTranslations("services");
+  const tProjects = useTranslations("projects");
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
   const isHome = pathname === "/";
   const overlay = isHome && !scrolled && !open;
+
+  const allServiceItems = tServices.raw("items") as ServiceItem[];
+
+  const allProjectItems = tProjects.raw("items") as ProjectItem[];
+  const featuredProjects = FEATURED_PROJECT_SLUGS.map((slug) =>
+    allProjectItems.find((p) => p.slug === slug),
+  ).filter((p): p is ProjectItem => Boolean(p));
 
   useEffect(() => {
     function onScroll() {
@@ -133,81 +96,24 @@ export function Header() {
                   {/* Invisible Hover Bridge to prevent premature closing */}
                   <div className="absolute top-full left-0 right-0 h-4 bg-transparent" />
 
-                  {/* Mega Dropdown Panel - Hizmetlerimiz */}
-                  <div className="pointer-events-none opacity-0 invisible group-hover:pointer-events-auto group-hover:opacity-100 group-hover:visible transition-all duration-300 ease-out transform translate-y-2 group-hover:translate-y-0 absolute top-full left-1/2 -translate-x-1/2 w-[92vw] max-w-5xl rounded-2xl border border-brass/30 bg-[#121417]/95 p-8 text-plaster shadow-2xl backdrop-blur-2xl z-50">
-                    <div className="flex items-center justify-between border-b border-white/10 pb-4 mb-6">
-                      <div className="flex items-center gap-2">
-                        <span className="font-mono text-[10px] tracking-[0.25em] text-brass uppercase font-semibold">
-                          MİRAY MİMARLIK HİZMET ALANLARI
-                        </span>
-                      </div>
+                  {/* Dropdown Panel - Hizmetlerimiz */}
+                  <div className="pointer-events-none opacity-0 invisible group-hover:pointer-events-auto group-hover:opacity-100 group-hover:visible transition-all duration-200 ease-out transform translate-y-1 group-hover:translate-y-0 absolute top-full left-1/2 -translate-x-1/2 w-[88vw] max-w-md border border-hairline bg-canvas py-3 text-ink shadow-xl z-50">
+                    {allServiceItems.map((s) => (
+                      <Link
+                        key={s.slug}
+                        href={{ pathname: "/hizmetler/[slug]", params: { slug: s.slug } }}
+                        className="block px-6 py-2 text-sm text-ink transition-colors hover:bg-plaster hover:text-walnut"
+                      >
+                        {s.title}
+                      </Link>
+                    ))}
+                    <div className="mt-1 border-t border-hairline px-6 pt-3">
                       <Link
                         href="/hizmetler"
-                        className="font-mono text-xs text-brass hover:underline uppercase font-medium tracking-wider"
+                        className="font-mono text-[11px] text-mist uppercase tracking-widest transition-colors hover:text-walnut"
                       >
-                        Tüm Hizmetleri Gör (8 Alan) →
+                        Tümünü Gör →
                       </Link>
-                    </div>
-
-                    <div className="grid grid-cols-12 gap-8">
-                      {/* Left 3 Primary Services */}
-                      <div className="col-span-7 space-y-4">
-                        <span className="font-mono text-[10px] text-plaster/50 uppercase tracking-widest block mb-2">
-                          ANA HİZMET KAPSAMLARI
-                        </span>
-                        {featuredServices.map((s) => (
-                          <Link
-                            key={s.slug}
-                            href={{ pathname: "/hizmetler/[slug]", params: { slug: s.slug } }}
-                            className="group/item flex items-start gap-4 rounded-xl border border-white/5 bg-white/5 p-4 hover:border-brass/50 hover:bg-white/10 transition-all duration-300"
-                          >
-                            <span className="text-2xl">{s.icon}</span>
-                            <div>
-                              <h4 className="font-display-normal text-base font-semibold text-plaster group-hover/item:text-brass transition-colors">
-                                {s.title}
-                              </h4>
-                              <p className="font-body mt-1 text-xs text-plaster/70 font-light">
-                                {s.desc}
-                              </p>
-                            </div>
-                          </Link>
-                        ))}
-                      </div>
-
-                      {/* Right Specialty Services & Contact Card */}
-                      <div className="col-span-5 flex flex-col justify-between border-l border-white/10 pl-8">
-                        <div>
-                          <span className="font-mono text-[10px] text-plaster/50 uppercase tracking-widest block mb-3">
-                            UZMANLIK VE DANIŞMANLIK
-                          </span>
-                          <div className="space-y-2.5">
-                            {secondaryServices.map((sec, idx) => (
-                              <Link
-                                key={idx}
-                                href={{ pathname: "/hizmetler/[slug]", params: { slug: sec.slug } }}
-                                className="flex items-center gap-2.5 font-mono text-xs text-plaster/85 hover:text-brass transition-colors py-1 border-b border-white/5 last:border-b-0"
-                              >
-                                <span>{sec.icon}</span>
-                                <span>{sec.title}</span>
-                              </Link>
-                            ))}
-                          </div>
-                        </div>
-
-                        {/* Direct Contact Card */}
-                        <div className="mt-6 rounded-xl border border-brass/30 bg-brass/10 p-4 font-mono text-xs">
-                          <div className="text-[10px] text-brass uppercase font-semibold">
-                            DOĞRUDAN DANIŞMA HATTI
-                          </div>
-                          <div className="mt-1 text-plaster font-medium">Mimar: Miray Koyuncu</div>
-                          <a
-                            href="tel:+905303445282"
-                            className="mt-2 inline-flex items-center gap-1.5 text-brass hover:underline font-bold"
-                          >
-                            <span>📞 +90 530 344 52 82</span>
-                          </a>
-                        </div>
-                      </div>
                     </div>
                   </div>
                 </div>
@@ -239,67 +145,31 @@ export function Header() {
                   {/* Invisible Hover Bridge to prevent premature closing */}
                   <div className="absolute top-full left-0 right-0 h-4 bg-transparent" />
 
-                  {/* Mega Dropdown Panel - Projeler */}
-                  <div className="pointer-events-none opacity-0 invisible group-hover:pointer-events-auto group-hover:opacity-100 group-hover:visible transition-all duration-300 ease-out transform translate-y-2 group-hover:translate-y-0 absolute top-full left-1/2 -translate-x-1/2 w-[92vw] max-w-5xl rounded-2xl border border-brass/30 bg-[#121417]/95 p-8 text-plaster shadow-2xl backdrop-blur-2xl z-50">
-                    <div className="flex items-center justify-between border-b border-white/10 pb-4 mb-6">
-                      <div className="flex items-center gap-2">
-                        <span className="font-mono text-[10px] tracking-[0.25em] text-brass uppercase font-semibold">
-                          ÖNE ÇIKAN MİMARİ VE İÇ MİMARLIK PORTFOLYO
+                  {/* Dropdown Panel - Projeler */}
+                  <div className="pointer-events-none opacity-0 invisible group-hover:pointer-events-auto group-hover:opacity-100 group-hover:visible transition-all duration-200 ease-out transform translate-y-1 group-hover:translate-y-0 absolute top-full left-1/2 -translate-x-1/2 w-[88vw] max-w-sm border border-hairline bg-canvas py-3 text-ink shadow-xl z-50">
+                    {featuredProjects.slice(0, 4).map((p) => (
+                      <Link
+                        key={p.slug}
+                        href={{ pathname: "/projeler/[slug]", params: { slug: p.slug } }}
+                        className="flex items-center gap-3 px-6 py-2 transition-colors hover:bg-plaster"
+                      >
+                        <span className="relative h-9 w-12 shrink-0 overflow-hidden border border-hairline bg-plaster">
+                          {p.image && (
+                            <Image src={p.image} alt="" fill className="object-cover" sizes="48px" />
+                          )}
                         </span>
-                      </div>
+                        <span className="text-sm text-ink transition-colors group-hover:text-walnut">
+                          {p.title}
+                        </span>
+                      </Link>
+                    ))}
+                    <div className="mt-1 border-t border-hairline px-6 pt-3">
                       <Link
                         href="/projeler"
-                        className="font-mono text-xs text-brass hover:underline uppercase font-medium tracking-wider"
+                        className="font-mono text-[11px] text-mist uppercase tracking-widest transition-colors hover:text-walnut"
                       >
-                        Tüm Projeleri İncele (8 Proje) →
+                        Tümünü Gör →
                       </Link>
-                    </div>
-
-                    {/* 4 Project Card Columns */}
-                    <div className="grid grid-cols-4 gap-5">
-                      {featuredProjects.map((p) => (
-                        <Link
-                          key={p.slug}
-                          href={{ pathname: "/projeler/[slug]", params: { slug: p.slug } }}
-                          className="group/proj flex flex-col overflow-hidden rounded-xl border border-white/10 bg-white/5 hover:border-brass/50 hover:bg-white/10 transition-all duration-300"
-                        >
-                          <div className="relative h-36 w-full overflow-hidden bg-black/40">
-                            <Image
-                              src={p.image}
-                              alt={p.title}
-                              fill
-                              className="object-cover transition-transform duration-500 group-hover/proj:scale-110"
-                              sizes="200px"
-                            />
-                            <div className="absolute top-2 left-2 rounded bg-black/80 px-2 py-0.5 font-mono text-[9px] text-brass uppercase border border-brass/30">
-                              {p.category}
-                            </div>
-                          </div>
-                          <div className="p-3">
-                            <h4 className="font-display-normal text-sm font-semibold text-plaster group-hover/proj:text-brass transition-colors leading-snug">
-                              {p.title}
-                            </h4>
-                            <span className="font-mono text-[10px] text-plaster/60 mt-1 block">
-                              Detayları Gör →
-                            </span>
-                          </div>
-                        </Link>
-                      ))}
-                    </div>
-
-                    <div className="mt-6 flex items-center justify-between border-t border-white/10 pt-4 font-mono text-xs">
-                      <span className="text-plaster/70">
-                        Ankara Villa, Konut, Ofis ve Restorasyon Uygulamaları
-                      </span>
-                      <div className="flex items-center gap-4">
-                        <a href="tel:+905303445282" className="text-brass hover:underline font-bold">
-                          📞 +90 530 344 52 82
-                        </a>
-                        <span>·</span>
-                        <a href="mailto:koyuncumiray@gmail.com" className="text-plaster hover:underline">
-                          ✉️ koyuncumiray@gmail.com
-                        </a>
-                      </div>
                     </div>
                   </div>
                 </div>

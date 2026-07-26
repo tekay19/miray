@@ -1,5 +1,22 @@
 const GRAPH_API_VERSION = "v21.0";
 
+// Studio's own WhatsApp number — where form submissions get relayed.
+// Override with WHATSAPP_NOTIFY_TO if the recipient number ever changes.
+const NOTIFY_TO = process.env.WHATSAPP_NOTIFY_TO ?? "905303445282";
+
+/**
+ * Best-effort notification to the studio's WhatsApp. Never throws — a failed
+ * notification shouldn't fail the visitor's form submission, since the
+ * submission is already durably stored separately.
+ */
+export async function notifyOwnerOnWhatsApp(text: string) {
+  try {
+    await sendWhatsAppMessage(NOTIFY_TO, text);
+  } catch (error) {
+    console.error("whatsapp owner notification failed", error);
+  }
+}
+
 export async function sendWhatsAppMessage(to: string, text: string) {
   const accessToken = process.env.WHATSAPP_ACCESS_TOKEN;
   const phoneNumberId = process.env.WHATSAPP_PHONE_NUMBER_ID;

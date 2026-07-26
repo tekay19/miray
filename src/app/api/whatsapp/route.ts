@@ -4,6 +4,11 @@ import OpenAI from "openai";
 import { ASSISTANT_INSTRUCTIONS, ASSISTANT_MODEL } from "@/lib/assistant";
 import { getHistory, appendHistory } from "@/lib/whatsapp-history";
 import { sendWhatsAppMessage } from "@/lib/whatsapp-client";
+import { checkRateLimit } from "@/lib/rate-limit";
+
+// Signature-verified, but a compromised/spammy sender could still loop
+// messages — cap OpenAI calls per phone number too.
+const WHATSAPP_HOURLY_LIMIT = { limit: 30, windowMs: 60 * 60_000 };
 
 // Meta calls this once, at setup time, to verify you control the endpoint.
 export async function GET(request: Request) {
@@ -90,6 +95,9 @@ async function processIncoming(payload: unknown) {
 async function handleTextMessage(from: string, text: string) {
   const apiKey = process.env.OPENAI_API_KEY;
   if (!apiKey) return;
+
+  const { allowed } = checkRateLimit(`whatsapp:${from}`, WHATSAPP_HOURLY_LIMIT);
+  if (!allowed) return;
 
   const history = await getHistory(from);
   const client = new OpenAI({ apiKey });

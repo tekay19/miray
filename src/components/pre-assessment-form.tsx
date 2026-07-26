@@ -4,14 +4,7 @@ import type { FormEvent } from "react";
 import { useTranslations } from "next-intl";
 import { useFormSubmit } from "@/hooks/use-form-submit";
 import { fieldClass, FieldLabel, FormStatusMessage } from "@/components/form-fields";
-
-const TIME_SLOTS = ["10:00", "11:00", "13:00", "14:00", "15:00", "16:00"];
-
-function tomorrowIso() {
-  const d = new Date();
-  d.setDate(d.getDate() + 1);
-  return d.toISOString().slice(0, 10);
-}
+import { openWhatsAppWithMessage } from "@/lib/whatsapp-link";
 
 export function PreAssessmentForm() {
   const t = useTranslations("preAssessment.form");
@@ -20,7 +13,25 @@ export function PreAssessmentForm() {
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = e.currentTarget;
-    const data = Object.fromEntries(new FormData(form).entries());
+    const data = Object.fromEntries(new FormData(form).entries()) as Record<string, string>;
+
+    // Open synchronously (before any await) so the browser doesn't treat it
+    // as a blocked popup — the visitor's own WhatsApp sends the message,
+    // no Business API required.
+    openWhatsAppWithMessage(
+      [
+        "Merhaba, web sitesi üzerinden ön keşif talebi oluşturdum.",
+        "",
+        `Ad: ${data.name}`,
+        `E-posta: ${data.email}`,
+        data.phone && `Telefon: ${data.phone}`,
+        data.location && `Konum: ${data.location}`,
+        data.message && `\nNot:\n${data.message}`,
+      ]
+        .filter(Boolean)
+        .join("\n"),
+    );
+
     if (await submit(data)) form.reset();
   }
 
@@ -56,69 +67,12 @@ export function PreAssessmentForm() {
         </label>
       </div>
 
-      <div className="grid gap-5 sm:grid-cols-2">
-        <label className="flex flex-col gap-2">
-          <FieldLabel>{t("area")}</FieldLabel>
-          <input name="area" type="number" min={0} className={fieldClass} disabled={disabled} />
-        </label>
-        <label className="flex flex-col gap-2">
-          <FieldLabel>{t("serviceType")}</FieldLabel>
-          <select name="serviceType" required defaultValue="" className={fieldClass} disabled={disabled}>
-            <option value="" disabled>
-              {t("serviceTypePlaceholder")}
-            </option>
-            <option value={t("serviceOptions.renovation")}>{t("serviceOptions.renovation")}</option>
-            <option value={t("serviceOptions.turnkey")}>{t("serviceOptions.turnkey")}</option>
-            <option value={t("serviceOptions.consulting")}>{t("serviceOptions.consulting")}</option>
-          </select>
-        </label>
-      </div>
-
-      <div className="grid gap-5 sm:grid-cols-2">
-        <label className="flex flex-col gap-2">
-          <FieldLabel>{t("date")}</FieldLabel>
-          <input
-            name="date"
-            type="date"
-            required
-            min={tomorrowIso()}
-            className={fieldClass}
-            disabled={disabled}
-          />
-        </label>
-        <label className="flex flex-col gap-2">
-          <FieldLabel>{t("time")}</FieldLabel>
-          <select name="time" required defaultValue="" className={fieldClass} disabled={disabled}>
-            <option value="" disabled>
-              {t("timePlaceholder")}
-            </option>
-            {TIME_SLOTS.map((slot) => (
-              <option key={slot} value={slot}>
-                {slot}
-              </option>
-            ))}
-          </select>
-        </label>
-      </div>
-
-      <label className="flex flex-col gap-2">
-        <FieldLabel>{t("meetingType")}</FieldLabel>
-        <select
-          name="meetingType"
-          defaultValue={t("meetingOptions.onsite")}
-          className={fieldClass}
-          disabled={disabled}
-        >
-          <option value={t("meetingOptions.onsite")}>{t("meetingOptions.onsite")}</option>
-          <option value={t("meetingOptions.online")}>{t("meetingOptions.online")}</option>
-        </select>
-      </label>
-
       <label className="flex flex-col gap-2">
         <FieldLabel>{t("message")}</FieldLabel>
         <textarea
           name="message"
           rows={4}
+          required
           placeholder={t("messagePlaceholder")}
           className={fieldClass}
           disabled={disabled}

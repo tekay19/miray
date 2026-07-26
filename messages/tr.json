@@ -27,7 +27,7 @@
     },
     "preAssessment": {
       "title": "Ön Keşif Formu | Miray Mimarlık",
-      "description": "Projeniz hakkında birkaç detay paylaşın ve size uygun bir tarih seçin, Miray Mimarlık ekibi keşif için sizinle iletişime geçsin."
+      "description": "Projeniz hakkında birkaç detay paylaşın, Miray Mimarlık ekibi keşif için sizinle iletişime geçsin."
     },
     "blog": {
       "title": "Mimarlık & İç Mimarlık Blogu | Miray Mimarlık",
@@ -42,7 +42,8 @@
     "projects": "Projeler",
     "blog": "Blog",
     "contact": "İletişim",
-    "cta": "Ön Keşif Talep Et"
+    "cta": "Ön Keşif Talep Et",
+    "architectLabel": "Mimar"
   },
   "hero": {
     "eyebrow": "Miray Mimarlık — Ankara",
@@ -86,6 +87,13 @@
     "audienceHeading": "Kimler İçin Uygun",
     "detailCta": "Detayları İncele",
     "backToServices": "Tüm Hizmetler",
+    "audienceQuestion": "Kime Yönelik?",
+    "scopeQuestion": "Hizmet Kapsamı",
+    "deliverablesQuestion": "Teslim Edilecek Çıktılar",
+    "processEyebrow": "Uygulama Adımları",
+    "faqIntro": "Bu hizmetle ilgili merak edilen tüm sorular ve detaylı yanıtları.",
+    "detailCtaHeading": "{title} Hizmeti İçin Ön Keşif Başlatın",
+    "detailCtaBody": "Mekanınıza özel mimari konsept ve bütçe planlamasını birlikte yapalım.",
     "closingHeading": "Hangi hizmetin projenize uygun olduğundan emin değil misiniz?",
     "closingBody": "Ön keşif talebinizi iletin; projenize en uygun hizmeti birlikte netleştirelim.",
     "items": [
@@ -106,7 +114,7 @@
           "Disiplinler arası proje koordinasyonu"
         ],
         "deliverables": "Ruhsata esas proje çizimleri, kesit-görünüşler, uygulama detayları ve teknik rapor.",
-        "longDescription": "Ankara'da yeni bir yapı inşa etmek ya da mevcut bir binaya ek yapmak istediğinizde, sürecin en kritik adımı doğru bir mimari proje hazırlamaktır. Miray Mimarlık olarak, arazinizin topografyasını, güneş açısını, imar durumunu ve çevredeki yapılaşmayı birlikte değerlendirerek; hem estetik açıdan özgün hem de ruhsat sürecinde sorunsuz ilerleyecek projeler hazırlıyoruz.\n\nMimari projelendirme sürecimiz, ihtiyaç programınızın netleştirilmesiyle başlar: kaç oda, hangi kullanım alanları, hangi yaşam tarzına uygun bir kurgu istediğinizi birlikte belirleriz. Ardından avan proje aşamasında kütle, cephe ve iç mekân ilişkisini değerlendirir, onayınızdan sonra uygulama projesine, statik ve tesisat projeleriyle koordineli şekilde geçeriz.\n\nAnkara'nın farklı bölgelerinde — ister Çankaya'da bir konut, ister Gölbaşı'nda bir villa arazisi olsun — imar mevzuatına hakimiyetimiz sayesinde ruhsat sürecini de yakından takip ediyoruz. Amacımız yalnızca güzel bir çizim değil; yapılabilir, bütçesi net ve yaşam biçiminize gerçekten uyan bir mimari proje ortaya çıkarmaktır."
+        "longDescription": "Ankara'da yeni bir yapı inşa etmek ya da mevcut bir binaya ek yapmak istediğinizde, sürecin en kritik adımı doğru bir mimari proje hazırlamaktır. Miray Mimarlık olarak, arazinizin topografyasını, güneş açısını, imar durumunu ve çevredeki yapılaşmayı birlikte değerlendirerek; hem estetik açıdan özgün hem de ruhsat sürecinde sorunsuz ilerleyecek projeler hazırlıyoruz.\n\nMimari projelendirme sürecimiz, ihtiyaç programınızın netleştirilmesiyle başlar: kaç oda, hangi kullanım alanları, hangi yaşam tarzına uygun bir kurgu istediğinizi birlikte belirleriz. Ardından avan proje aşamasında kütle, cephe ve iç mekân ilişkisini değerlendirir, onayınızdan sonra uygulama projesine, statik ve tesisat projeleriyle koordineli şekilde geçeriz.\n\nAnkara'nın farklı bölgelerinde — ister Çankaya'da bir konut, ister Gölbaşı'nda bir villa arazisi olsun — imar mevzuatına hakimiyetimiz sayesinde ruhsat sürecini de yakından takip ediyoruz. Amacımız yalnızca güzel bir çizim değil; yapılabilir, bütçesi net ve yaşam biçiminize gerçekten uyan bir mimari proje ortaya çıkarmaktır.\n\nAnkara iç mimarlık ve mimari projelendirme arayışında olan müşterilerimizin en sık sorduğu sorulardan biri, ruhsat sürecinin ne kadar süreceğidir. Bu süre; parselin imar durumuna, ilçe belediyesinin işlem yoğunluğuna ve projenin kapsamına göre değişir. Süreci hızlandırmanın en etkili yolu, ilk avan proje aşamasında imar mevzuatına tam uyumlu, revizyona kapalı bir tasarım sunmaktır — bu da ancak yerel mevzuata hakim bir ekiple çalışmakla mümkündür.\n\nMimari projelendirme, sadece bir bina kabuğu çizmek değil; yapının içinde yaşayacak insanların günlük rutinini, ihtiyaçlarını ve geleceğe dair planlarını (aile büyümesi, ev ofis ihtiyacı, misafir ağırlama sıklığı gibi) mimari karara dönüştürmektir. Bu nedenle sürecin başında yaptığımız detaylı görüşmeler, projenin en kritik adımıdır.\n\nArsa sahibi olup henüz projelendirme aşamasında olan, mevcut bir yapıya ek yapmak isteyen ya da ruhsat sürecinde danışmanlık arayan Ankara'daki müşterilerimiz için mimari projelendirme hizmetimiz, ön keşiften ruhsat onayına kadar uzanan bütün süreci kapsar."
       },
       {
         "slug": "ic-mimarlik",
@@ -125,7 +133,7 @@
           "Dekorasyon danışmanlığı"
         ],
         "deliverables": "Uygulama çizimleri, malzeme ve mobilya listesi, 3D görselleştirmeler.",
-        "longDescription": "Bir mekânın iç mimarisi, orada yaşayan ya da çalışan insanların günlük alışkanlıklarıyla doğrudan konuşur. Ankara'da yürüttüğümüz iç mimarlık projelerinde önce mekânı değil, o mekânı kullanacak kişileri anlamaya çalışırız: sabah rutini nasıl işliyor, misafir ağırlama sık mı, ev ofis ihtiyacı var mı gibi sorular tasarım kararlarının temelini oluşturur.\n\nMekân planlamasından mobilya yerleşimine, malzeme ve renk paletinden aydınlatma tasarımına kadar her karar bu ihtiyaç analizine dayanır. Mutfak ve banyo gibi teknik yoğunluğu yüksek alanlarda, hem estetik hem de kullanım ömrü açısından doğru malzeme ve armatür seçimini birlikte yaparız.\n\nAnkara'da konut ya da ticari bir mekânın iç düzenini yeniden kurgularken, tasarımı yalnızca bir görselleştirme olarak değil; uygulanabilir bir uygulama projesi olarak teslim ediyoruz. Böylece şantiye aşamasında sürpriz yaşamadan, tasarladığınız mekâna kavuşuyorsunuz."
+        "longDescription": "Bir mekânın iç mimarisi, orada yaşayan ya da çalışan insanların günlük alışkanlıklarıyla doğrudan konuşur. Ankara'da yürüttüğümüz iç mimarlık projelerinde önce mekânı değil, o mekânı kullanacak kişileri anlamaya çalışırız: sabah rutini nasıl işliyor, misafir ağırlama sık mı, ev ofis ihtiyacı var mı gibi sorular tasarım kararlarının temelini oluşturur.\n\nMekân planlamasından mobilya yerleşimine, malzeme ve renk paletinden aydınlatma tasarımına kadar her karar bu ihtiyaç analizine dayanır. Mutfak ve banyo gibi teknik yoğunluğu yüksek alanlarda, hem estetik hem de kullanım ömrü açısından doğru malzeme ve armatür seçimini birlikte yaparız.\n\nAnkara'da konut ya da ticari bir mekânın iç düzenini yeniden kurgularken, tasarımı yalnızca bir görselleştirme olarak değil; uygulanabilir bir uygulama projesi olarak teslim ediyoruz. Böylece şantiye aşamasında sürpriz yaşamadan, tasarladığınız mekâna kavuşuyorsunuz.\n\nİç mimarlık hizmetimiz, Ankara'nın Çayyolu, Bilkent, Ümitköy ve Çankaya gibi bölgelerindeki daire, villa ve müstakil evlerde sıkça talep edilir. Özellikle yeni teslim alınan sıfır daireler, plan üzerinde standart bırakılmış olsa da, doğru iç mimarlık müdahalesiyle kullanıcının yaşam tarzına göre yeniden kurgulanabilir — duvar kaldırma, mekân birleştirme veya depolama alanlarını yeniden konumlandırma gibi kararlar bu aşamada netleşir.\n\nRenk ve malzeme paletini belirlerken, mekânın aldığı doğal ışığı, kullanılacak mobilyaların üslubunu ve evin genel karakterini bir bütün olarak değerlendiririz. Sıcak minimalizm, İskandinav esintili sadelik ya da daha klasik bir dil — hangi yönde ilerlerseniz ilerleyin, tutarlılık her zaman önceliğimizdir.\n\nİç mimarlık projelerimizde teslim ettiğimiz uygulama çizimleri, yalnızca görsel bir referans değil; ustaların ve tedarikçilerin doğrudan kullanabileceği, ölçülü ve detaylı teknik dokümanlardır. Bu da tasarımdan uygulamaya geçişte kayıp yaşanmasını önler."
       },
       {
         "slug": "anahtar-teslim",
@@ -144,7 +152,7 @@
           "Temizlik ve kullanıma hazır teslim"
         ],
         "deliverables": "Kullanıma hazır, eksiksiz teslim edilmiş bir mekân ve uygulama garantisi.",
-        "longDescription": "Bir villa ya da konut projesinde en çok yorulunan nokta genellikle tasarım değil, koordinasyondur: elektrikçi, tesisatçı, mobilyacı ve boyacı arasında mekik dokumak. Anahtar teslim uygulama hizmetimizde bu yükü tamamen üstleniyoruz; siz tek bir ekiple, tek bir sözleşmeyle muhatap oluyorsunuz.\n\nSüreç ön keşifle başlar; ihtiyaç, bütçe ve zaman çizelgeniz netleştikten sonra tasarım ve projelendirme aşamasına geçilir. Teklif ve iş programı onaylandıktan sonra malzeme tedariki, usta ve ekip koordinasyonu, şantiye yönetimi ve kalite kontrol tamamen bizim sorumluluğumuzdadır.\n\nAnkara ve çevresinde yürüttüğümüz anahtar teslim villa ve konut projelerinde, düzenli raporlama ile sürecin her aşamasını şeffaf şekilde paylaşıyoruz. Teslim aşamasında ince temizliği de tamamlayarak, mekânınızı gerçekten kullanıma hazır şekilde size teslim ediyoruz."
+        "longDescription": "Bir villa ya da konut projesinde en çok yorulunan nokta genellikle tasarım değil, koordinasyondur: elektrikçi, tesisatçı, mobilyacı ve boyacı arasında mekik dokumak. Anahtar teslim uygulama hizmetimizde bu yükü tamamen üstleniyoruz; siz tek bir ekiple, tek bir sözleşmeyle muhatap oluyorsunuz.\n\nSüreç ön keşifle başlar; ihtiyaç, bütçe ve zaman çizelgeniz netleştikten sonra tasarım ve projelendirme aşamasına geçilir. Teklif ve iş programı onaylandıktan sonra malzeme tedariki, usta ve ekip koordinasyonu, şantiye yönetimi ve kalite kontrol tamamen bizim sorumluluğumuzdadır.\n\nAnkara ve çevresinde yürüttüğümüz anahtar teslim villa ve konut projelerinde, düzenli raporlama ile sürecin her aşamasını şeffaf şekilde paylaşıyoruz. Teslim aşamasında ince temizliği de tamamlayarak, mekânınızı gerçekten kullanıma hazır şekilde size teslim ediyoruz.\n\nAnahtar teslim modelin en büyük avantajı, sorumluluğun dağılmamasıdır. Klasik bir yenilemede bir uygulama hatası olduğunda, hangi ustanın sorumlu olduğunu belirlemek bile zaman kaybettirebilir; bizim modelimizde tüm süreç tek bir sözleşme ve tek bir proje yöneticisi altında yürüdüğü için sorumluluk her zaman nettir.\n\nAnkara'da anahtar teslim villa inşası ya da daire tadilatı arayan müşterilerimiz için sözleşme aşamasında iş kapsamını, malzeme markalarını ve ödeme planını madde madde netleştiriyoruz. Bu şeffaflık, sürecin sonunda beklenmedik bir fatura ya da anlaşmazlıkla karşılaşmamanızı sağlar.\n\nŞantiye sürecinde düzenli olarak paylaştığımız ilerleme fotoğrafları ve güncellenmiş iş programı sayesinde, mekânınızın nasıl şekillendiğini adım adım takip edebilirsiniz — isterseniz yerinde, isterseniz uzaktan."
       },
       {
         "slug": "tadilat-yenileme",
@@ -163,7 +171,7 @@
           "Uygulama yönetimi"
         ],
         "deliverables": "Yenilenmiş, teknik altyapısı güncellenmiş ve kullanıma hazır bir mekân.",
-        "longDescription": "Mevcut bir evi, ofisi ya da ticari mekânı yenilemek, sıfırdan bir proje kurmaktan farklı bir yaklaşım gerektirir: neyin korunması, neyin yeniden ele alınması gerektiğine doğru karar vermek. Ankara'da yürüttüğümüz tadilat projelerinde önce mevcut durumu detaylı şekilde analiz ediyor, ardından plan ve fonksiyon revizyonuna karar veriyoruz.\n\nElektrik ve tesisat altyapısından zemin, duvar ve tavan uygulamalarına, mutfak ve banyo yenilemesinden mobilya üretimine kadar tadilatın her kalemini tek bir uygulama planı içinde topluyoruz. Cephe ya da giriş yenilemesi gerektiren projelerde, yapının dış görünümünü de bütünsel olarak değerlendiriyoruz.\n\nAnkara'nın iklim koşulları ve yerel yapı stoku göz önüne alındığında, yenileme projelerinde en sık karşılaşılan sorun plansız ilerleyen işçiliktir. Biz, uygulama yönetimini baştan sona üstlenerek, tadilatın öngörülen bütçe ve süre içinde tamamlanmasını sağlıyoruz."
+        "longDescription": "Mevcut bir evi, ofisi ya da ticari mekânı yenilemek, sıfırdan bir proje kurmaktan farklı bir yaklaşım gerektirir: neyin korunması, neyin yeniden ele alınması gerektiğine doğru karar vermek. Ankara'da yürüttüğümüz tadilat projelerinde önce mevcut durumu detaylı şekilde analiz ediyor, ardından plan ve fonksiyon revizyonuna karar veriyoruz.\n\nElektrik ve tesisat altyapısından zemin, duvar ve tavan uygulamalarına, mutfak ve banyo yenilemesinden mobilya üretimine kadar tadilatın her kalemini tek bir uygulama planı içinde topluyoruz. Cephe ya da giriş yenilemesi gerektiren projelerde, yapının dış görünümünü de bütünsel olarak değerlendiriyoruz.\n\nAnkara'nın iklim koşulları ve yerel yapı stoku göz önüne alındığında, yenileme projelerinde en sık karşılaşılan sorun plansız ilerleyen işçiliktir. Biz, uygulama yönetimini baştan sona üstlenerek, tadilatın öngörülen bütçe ve süre içinde tamamlanmasını sağlıyoruz.\n\nÖzellikle Ankara'nın Gaziosmanpaşa, Kavaklıdere ve Çankaya gibi eski yapı stokuna sahip bölgelerinde, tadilat kararları genellikle görünenden çok daha fazlasını kapsar: eskimiş elektrik tesisatının yenilenmesi, su yalıtımının güncellenmesi ya da yapının statik durumunun kontrol edilmesi gibi altyapı müdahaleleri, estetik kararlardan önce netleştirilmesi gereken adımlardır.\n\nKısmi tadilat (yalnızca mutfak-banyo yenileme) ile tam kapsamlı tadilat (evin tamamının yeniden ele alınması) arasındaki karar, bütçenizi ve zaman çizelgenizi doğrudan etkiler. Ön keşif sırasında bu iki senaryoyu da masaya yatırıp, ihtiyacınıza en uygun kapsamı birlikte belirliyoruz.\n\nTadilat sürecinde yaşanan en büyük memnuniyetsizlik kaynaklarından biri, işin uzaması ve gündelik yaşamın kesintiye uğramasıdır. Net bir iş programı, düzenli ilerleme raporlaması ve tek bir sorumlu ekiple çalışmak, bu riski büyük ölçüde azaltır."
       },
       {
         "slug": "konsept-tasarim",
@@ -182,7 +190,7 @@
           "Konsept sunum dosyası"
         ],
         "deliverables": "Tasarım konsept dosyası, moodboard, malzeme ve renk paleti sunumu.",
-        "longDescription": "Bir kafenin, mağazanın ya da ofisin akılda kalması; doğru malzeme kadar, doğru bir tasarım hikâyesiyle de ilgilidir. Konsept tasarım hizmetimizde, projenin kullanıcısı, işlevi, malzeme dili ve mekânsal atmosferini bir araya getirerek markanızın mekânla kurduğu ilişkiyi baştan doğru kuruyoruz.\n\nSüreç bir moodboard ve tasarım hikâyesiyle başlar; renk ve malzeme dilinden mobilya ve aydınlatma yaklaşımına kadar mekânın karakterini tanımlayan kararları birlikte alırız. Ticari mekânlarda cephe konsepti de bu bütüncül yaklaşımın önemli bir parçasıdır.\n\nAnkara'da özellikle kafe, restoran, mağaza ve ofis projelerinde güçlü bir konsept, ziyaretçinin mekâna girdiği ilk saniyede markayı hissetmesini sağlar. Hazırladığımız konsept sunum dosyası, hem sizin onay vermeniz hem de uygulama ekibinin doğru şekilde hayata geçirmesi için net bir yol haritası sunar."
+        "longDescription": "Bir kafenin, mağazanın ya da ofisin akılda kalması; doğru malzeme kadar, doğru bir tasarım hikâyesiyle de ilgilidir. Konsept tasarım hizmetimizde, projenin kullanıcısı, işlevi, malzeme dili ve mekânsal atmosferini bir araya getirerek markanızın mekânla kurduğu ilişkiyi baştan doğru kuruyoruz.\n\nSüreç bir moodboard ve tasarım hikâyesiyle başlar; renk ve malzeme dilinden mobilya ve aydınlatma yaklaşımına kadar mekânın karakterini tanımlayan kararları birlikte alırız. Ticari mekânlarda cephe konsepti de bu bütüncül yaklaşımın önemli bir parçasıdır.\n\nAnkara'da özellikle kafe, restoran, mağaza ve ofis projelerinde güçlü bir konsept, ziyaretçinin mekâna girdiği ilk saniyede markayı hissetmesini sağlar. Hazırladığımız konsept sunum dosyası, hem sizin onay vermeniz hem de uygulama ekibinin doğru şekilde hayata geçirmesi için net bir yol haritası sunar.\n\nKonsept tasarım aşamasında sorduğumuz sorular genellikle işletmenin kendisiyle ilgilidir: Marka kimliğiniz sıcak mı, minimal mi, iddialı mı? Hedef kitleniz kimler ve mekânda ne kadar vakit geçirmelerini istiyorsunuz? Bu sorulara verilen yanıtlar, malzeme ve renk kararlarının temelini oluşturur — jenerik bir 'güzel mekân' değil, o markaya özgü bir mekân tasarlanır.\n\nAnkara'da açılışını planladığınız bir kafe, mağaza ya da ofis için konsept tasarım, genellikle anahtar teslim uygulama hizmetimizle birlikte ilerler: önce mekânın kimliği netleşir, ardından bu kimlik uygulama projesine ve şantiyeye taşınır. Bu bütünsel yaklaşım, tasarım niyetinin uygulama sırasında kaybolmasını engeller."
       },
       {
         "slug": "ticari-mekan",
@@ -201,7 +209,7 @@
           "Uygulama yönetimi"
         ],
         "deliverables": "Marka kimliğine uygun, uygulamaya hazır mekân tasarımı ve çizimleri.",
-        "longDescription": "Ofis, mağaza, kafe ya da otel fark etmeksizin, her ticari mekân aynı zamanda bir müşteri deneyimi kurgusudur. Ankara'da yürüttüğümüz ticari mekân projelerinde, marka kimliğinizi mekâna doğru şekilde taşırken; işletme ihtiyaçlarınızı (personel akışı, depolama, müşteri sirkülasyonu) da göz ardı etmiyoruz.\n\nTasarım aşamasında yalnızca görsel kararlar değil, işletmenizin günlük operasyonunu kolaylaştıracak planlama kararları da alınır: kasa ve resepsiyon konumlandırması, mutfak-servis ilişkisi, bekleme alanlarının kurgusu gibi detaylar bu sürecin parçasıdır.\n\nAnkara ve çevresindeki ticari mekân projelerinde tasarımdan uygulamaya kadar sürecin tamamını üstleniyor, işletmenizin açılışını mümkün olan en kısa sürede, eksiksiz bir mekânla gerçekleştirmenizi sağlıyoruz."
+        "longDescription": "Ofis, mağaza, kafe ya da otel fark etmeksizin, her ticari mekân aynı zamanda bir müşteri deneyimi kurgusudur. Ankara'da yürüttüğümüz ticari mekân projelerinde, marka kimliğinizi mekâna doğru şekilde taşırken; işletme ihtiyaçlarınızı (personel akışı, depolama, müşteri sirkülasyonu) da göz ardı etmiyoruz.\n\nTasarım aşamasında yalnızca görsel kararlar değil, işletmenizin günlük operasyonunu kolaylaştıracak planlama kararları da alınır: kasa ve resepsiyon konumlandırması, mutfak-servis ilişkisi, bekleme alanlarının kurgusu gibi detaylar bu sürecin parçasıdır.\n\nAnkara ve çevresindeki ticari mekân projelerinde tasarımdan uygulamaya kadar sürecin tamamını üstleniyor, işletmenizin açılışını mümkün olan en kısa sürede, eksiksiz bir mekânla gerçekleştirmenizi sağlıyoruz.\n\nTicari mekân tasarımında en kritik kararlardan biri, metrekare verimliliğidir: her metrekare hem müşteri deneyimine hem de işletmenin karlılığına doğrudan katkı sağlamalıdır. Depolama, personel dinlenme alanı ve servis akışı gibi 'görünmeyen' alanların doğru planlanması, mekânın görünen kısmı kadar önemlidir.\n\nAnkara'da showroom, kurumsal ofis ya da otel lobisi gibi daha büyük ölçekli ticari projelerde, malzeme dayanıklılığı da tasarım kararlarını doğrudan etkiler: yüksek yaya trafiğine dayanıklı zemin kaplamaları, kolay temizlenebilir yüzeyler ve uzun ömürlü mobilya seçimi, işletme maliyetlerini uzun vadede azaltır.\n\nHer ticari mekân projesinde, işletmenizin açılış tarihini ve operasyonel kısıtlarınızı (kira başlangıcı, mevcut kiracı çıkışı gibi) dikkate alarak gerçekçi bir iş programı hazırlıyor, projeyi bu takvime göre yönetiyoruz."
       },
       {
         "slug": "ozel-mobilya",
@@ -220,7 +228,7 @@
           "Üretim ve montaj takibi"
         ],
         "deliverables": "Ölçüye özel üretilmiş, montajı tamamlanmış mobilya ve sabit donatılar.",
-        "longDescription": "Standart mobilya çözümleri, her zaman mekânın gerçek ölçülerine ve kullanım biçimine uymaz. Özellikle eğik tavanlı çatı katlarında, dar koridorlarda ya da özel bir kullanım isteyen alanlarda, ölçüye özel üretim tek gerçek çözüm olabilir.\n\nMutfak dolaplarından giyinme odalarına, TV ünitelerinden banyo mobilyalarına, ofis mobilyalarından resepsiyon bankolarına kadar geniş bir yelpazede, mekâna ve ihtiyacınıza özel tasarım ve üretim yapıyoruz. Malzeme seçiminden montaj detaylarına kadar süreci baştan sona takip ediyoruz.\n\nAnkara'da yürüttüğümüz özel mobilya projelerinde, tasarımın estetik bütünlüğü kadar üretim kalitesi ve montaj hassasiyeti de öncelikli konumuz; çünkü özel üretim mobilyanın değeri, uygulamanın kalitesiyle doğru orantılıdır."
+        "longDescription": "Standart mobilya çözümleri, her zaman mekânın gerçek ölçülerine ve kullanım biçimine uymaz. Özellikle eğik tavanlı çatı katlarında, dar koridorlarda ya da özel bir kullanım isteyen alanlarda, ölçüye özel üretim tek gerçek çözüm olabilir.\n\nMutfak dolaplarından giyinme odalarına, TV ünitelerinden banyo mobilyalarına, ofis mobilyalarından resepsiyon bankolarına kadar geniş bir yelpazede, mekâna ve ihtiyacınıza özel tasarım ve üretim yapıyoruz. Malzeme seçiminden montaj detaylarına kadar süreci baştan sona takip ediyoruz.\n\nAnkara'da yürüttüğümüz özel mobilya projelerinde, tasarımın estetik bütünlüğü kadar üretim kalitesi ve montaj hassasiyeti de öncelikli konumuz; çünkü özel üretim mobilyanın değeri, uygulamanın kalitesiyle doğru orantılıdır.\n\nÖzel üretim mobilya sürecimiz, mekânın yerinde ölçülmesiyle başlar — milimetrik hassasiyetle alınan ölçüler, üretim aşamasında yaşanabilecek uyumsuzlukların önüne geçer. Ardından malzeme (masif ahşap, MDF lam, doğal kaplama vb.) ve donanım (menteşe, ray, kulp sistemleri) seçimi yapılır; bu seçimler hem görünümü hem de mobilyanın uzun vadeli kullanım ömrünü belirler.\n\nAnkara'da özellikle çatı katı daireler, dar giriş koridorları ve L şeklindeki oturma alanları gibi standart mobilyanın verimli kullanılamadığı mekânlarda, ölçüye özel çözümler metrekare kullanımını belirgin şekilde iyileştirir. Montaj aşamasında da aynı ekip görev aldığı için, tasarım ile son ürün arasında sapma yaşanmaz."
       },
       {
         "slug": "3d-gorsellestirme",
@@ -239,7 +247,7 @@
           "Sunum dosyası hazırlığı"
         ],
         "deliverables": "Fotogerçekçi render, 360° tur dosyası ve sunuma hazır proje paftası.",
-        "longDescription": "Bir mekânı henüz inşa edilmeden görebilmek, tasarım kararlarını çok daha güvenle almanızı sağlar. Fotogerçekçi 3D render, 360° mekân ön izlemesi ve sanal tur hizmetlerimizle, projenizin son hâlini uygulamaya başlamadan önce net şekilde deneyimliyorsunuz.\n\nBu görselleştirmeler yalnızca sunum amaçlı değil, aynı zamanda uygulama ekibi için de bir referans kaynağıdır; malzeme, aydınlatma ve mobilya yerleşiminin nasıl bir araya geleceği en ince ayrıntısına kadar netleşir. Öncesi ve sonrası karşılaştırmaları, özellikle yenileme projelerinde kararınızı netleştirmenize yardımcı olur.\n\nAnkara'daki projelerinizde, dijital proje paftası ve sunum dosyası hazırlığıyla, hem siz hem de uygulama ekibiniz aynı görsel dili konuşur; bu da şantiye aşamasındaki revizyon ve yanlış anlaşılmaları büyük ölçüde ortadan kaldırır."
+        "longDescription": "Bir mekânı henüz inşa edilmeden görebilmek, tasarım kararlarını çok daha güvenle almanızı sağlar. Fotogerçekçi 3D render, 360° mekân ön izlemesi ve sanal tur hizmetlerimizle, projenizin son hâlini uygulamaya başlamadan önce net şekilde deneyimliyorsunuz.\n\nBu görselleştirmeler yalnızca sunum amaçlı değil, aynı zamanda uygulama ekibi için de bir referans kaynağıdır; malzeme, aydınlatma ve mobilya yerleşiminin nasıl bir araya geleceği en ince ayrıntısına kadar netleşir. Öncesi ve sonrası karşılaştırmaları, özellikle yenileme projelerinde kararınızı netleştirmenize yardımcı olur.\n\nAnkara'daki projelerinizde, dijital proje paftası ve sunum dosyası hazırlığıyla, hem siz hem de uygulama ekibiniz aynı görsel dili konuşur; bu da şantiye aşamasındaki revizyon ve yanlış anlaşılmaları büyük ölçüde ortadan kaldırır.\n\n3D görselleştirme, özellikle uzaktan karar veren müşterilerimiz için büyük kolaylık sağlıyor: yurt dışında yaşayıp Ankara'da villa ya da ofis projesi geliştiren müşterilerimiz, tasarımın her aşamasını dijital ortamda net şekilde takip edebiliyor, saha ziyareti yapmadan da onay sürecini tamamlayabiliyor.\n\nHizmetin kapsamı yalnızca iç mekân renderlarıyla sınırlı değil; dış cephe görselleştirmeleri, drone çekimleriyle desteklenen genel yerleşim görselleri ve kapsamlı projelerde tam sunum dosyası hazırlığı da bu hizmetin bir parçasıdır. Bu sayede projenizin hem iç hem dış mekân kurgusunu bütünsel olarak değerlendirebilirsiniz."
       },
       {
         "slug": "danismanlik",
@@ -258,7 +266,7 @@
           "Online ya da yerinde danışmanlık"
         ],
         "deliverables": "Yazılı değerlendirme raporu ve somut öneriler.",
-        "longDescription": "Her proje profesyonel bir mimari ekiple başlamak zorunda değil; bazen ihtiyaç duyulan şey, mevcut bir sürece ikinci bir uzman gözle bakmaktır. Mimari danışmanlık hizmetimizde, kendi ekibinizle ya da yükleniciyle ilerlediğiniz bir projede teknik ve estetik değerlendirme desteği sağlıyoruz.\n\nBir proje ya da planın değerlendirilmesinden, gayrimenkul satın alma öncesi mekân analizine; malzeme seçimi desteğinden uygulama ekibi değerlendirmesine kadar geniş bir yelpazede danışmanlık veriyoruz. Teklif karşılaştırması ve şantiye kontrolü de bu hizmetin kapsamına girer.\n\nAnkara'da online ya da yerinde gerçekleştirdiğimiz danışmanlık görüşmelerinde amacımız, sizi belirli bir çözüme yönlendirmek değil; doğru kararı kendi başınıza verebilmeniz için gereken teknik netliği sağlamaktır."
+        "longDescription": "Her proje profesyonel bir mimari ekiple başlamak zorunda değil; bazen ihtiyaç duyulan şey, mevcut bir sürece ikinci bir uzman gözle bakmaktır. Mimari danışmanlık hizmetimizde, kendi ekibinizle ya da yükleniciyle ilerlediğiniz bir projede teknik ve estetik değerlendirme desteği sağlıyoruz.\n\nBir proje ya da planın değerlendirilmesinden, gayrimenkul satın alma öncesi mekân analizine; malzeme seçimi desteğinden uygulama ekibi değerlendirmesine kadar geniş bir yelpazede danışmanlık veriyoruz. Teklif karşılaştırması ve şantiye kontrolü de bu hizmetin kapsamına girer.\n\nAnkara'da online ya da yerinde gerçekleştirdiğimiz danışmanlık görüşmelerinde amacımız, sizi belirli bir çözüme yönlendirmek değil; doğru kararı kendi başınıza verebilmeniz için gereken teknik netliği sağlamaktır.\n\nGayrimenkul satın almadan önce mekân analizi hizmetimiz, özellikle Ankara'da yatırım amaçlı ya da oturum amaçlı mülk arayan müşterilerimiz arasında sıkça talep ediliyor: bir dairenin ya da villa arazisinin gizli potansiyel sorunlarını (statik risk, tadilat maliyeti, plan kısıtları) satın alma kararından önce tespit etmek, ileride büyük maliyetlerin önüne geçiyor.\n\nKendi yükleniciniz veya ustanızla ilerlediğiniz bir projede şantiye kontrolü hizmetimiz, imalatın projeye ve kaliteli işçilik standartlarına uygun ilerleyip ilerlemediğini periyodik ziyaretlerle denetler. Bu, özellikle uzaktan yürüttüğünüz projelerde gönül rahatlığı sağlayan bir güvenlik katmanıdır."
       }
     ],
     "processHeading": "Çalışma Süreci",
@@ -480,21 +488,21 @@
         "body": "Doğal mermer detaylar ve ahşap çıta panellerle yenilenen apartman giriş ve karşılama alanı."
       },
       {
-        "slug": "egeay-makina-kis-bahcesi",
-        "title": "Egeay Makina Kış Bahçesi",
+        "slug": "goviato-kafe",
+        "title": "Goviato Kafe",
         "location": "Ankara",
         "year": "2026",
         "area": "180 m²",
         "category": "Ticari & Ofis",
-        "image": "/images/projects/egeay-makina-kis-bahcesi/egeay-01.jpeg",
+        "image": "/images/projects/goviato-kafe/goviato-kafe-01.jpeg",
         "gallery": [
-          "/images/projects/egeay-makina-kis-bahcesi/egeay-01.jpeg",
-          "/images/projects/egeay-makina-kis-bahcesi/egeay-02.jpeg",
-          "/images/projects/egeay-makina-kis-bahcesi/egeay-03.jpeg",
-          "/images/projects/egeay-makina-kis-bahcesi/egeay-04.jpeg",
-          "/images/projects/egeay-makina-kis-bahcesi/egeay-05.jpeg",
-          "/images/projects/egeay-makina-kis-bahcesi/egeay-06.jpeg",
-          "/images/projects/egeay-makina-kis-bahcesi/egeay-07.jpeg"
+          "/images/projects/goviato-kafe/goviato-kafe-01.jpeg",
+          "/images/projects/goviato-kafe/goviato-kafe-02.jpeg",
+          "/images/projects/goviato-kafe/goviato-kafe-03.jpeg",
+          "/images/projects/goviato-kafe/goviato-kafe-04.jpeg",
+          "/images/projects/goviato-kafe/goviato-kafe-05.jpeg",
+          "/images/projects/goviato-kafe/goviato-kafe-06.jpeg",
+          "/images/projects/goviato-kafe/goviato-kafe-07.jpeg"
         ],
         "summary": "Kurumsal Kış Bahçesi & Dinlenme Alanı Tasarımı.",
         "body": "Cam strüktür ve doğal peyzaj ögeleriyle harmanlanmış sosyal etkileşim ve dinlenme mekanı."
@@ -566,7 +574,7 @@
   },
   "preAssessment": {
     "heading": "Ön Keşif Formu",
-    "intro": "Projeniz hakkında birkaç detay paylaşın ve size uygun bir tarih ile saat seçin; ekibimiz keşif için sizinle iletişime geçsin.",
+    "intro": "Projeniz hakkında birkaç detay paylaşın; ekibimiz keşif için sizinle iletişime geçsin.",
     "form": {
       "name": "Ad Soyad",
       "email": "E-posta",
@@ -614,7 +622,8 @@
     "thinking": "Yazıyor…",
     "disclaimer": "Yanıtlar yapay zekâ tarafından üretilir; kesin bilgi için ön keşif talep edin.",
     "error": "Şu anda yanıt veremiyorum. Lütfen daha sonra tekrar deneyin ya da bizimle doğrudan iletişime geçin.",
-    "unavailable": "Asistan şu anda kullanılamıyor. Lütfen bizimle doğrudan iletişime geçin."
+    "unavailable": "Asistan şu anda kullanılamıyor. Lütfen bizimle doğrudan iletişime geçin.",
+    "rateLimited": "Kısa sürede çok fazla mesaj gönderdiniz. Lütfen birkaç dakika sonra tekrar deneyin ya da bizi doğrudan arayın."
   },
   "localeSwitcher": {
     "tr": "Türkçe",

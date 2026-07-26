@@ -4,7 +4,6 @@ import { routing } from "@/i18n/routing";
 import { Link } from "@/i18n/navigation";
 import { ProcessStep } from "@/components/process-step";
 import { Reveal } from "@/components/reveal";
-import { PlanMotif } from "@/components/plan-motif";
 import { MagneticButton } from "@/components/magnetic-button";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -24,6 +23,7 @@ export default async function ProcessPage({ params }: Props) {
   setRequestLocale(locale);
   const t = await getTranslations("process");
   const tHome = await getTranslations("home");
+  const tNav = await getTranslations("nav");
 
   const steps = t.raw("steps") as Array<{
     index: string;
@@ -33,21 +33,20 @@ export default async function ProcessPage({ params }: Props) {
 
   return (
     <>
-      {/* Luxury Dark Header Banner */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-[#4a2c1b] via-[#1a1815] to-ink text-plaster py-28 sm:py-36">
-        <PlanMotif className="absolute inset-0 h-full w-full text-plaster/[0.08]" />
-        <div className="relative mx-auto max-w-6xl px-5 sm:px-8">
-          <div className="flex items-center gap-2 font-mono text-xs tracking-widest text-brass uppercase mb-4">
-            <Link href="/" className="hover:underline">Ana Sayfa</Link>
+      {/* Direct header — no decorative banner, straight to the content */}
+      <section className="border-b border-hairline bg-canvas pt-24 pb-10 sm:pt-28">
+        <div className="mx-auto max-w-6xl px-5 sm:px-8">
+          <div className="flex items-center gap-2 font-mono text-xs tracking-widest text-mist uppercase">
+            <Link href="/" className="hover:text-ink transition-colors">{tNav("home")}</Link>
             <span>/</span>
-            <span>Tasarım ve Uygulama Süreci</span>
+            <span>{tNav("process")}</span>
           </div>
 
-          <div className="border-l-2 border-brass pl-4 sm:pl-6 max-w-3xl">
-            <h1 className="font-display-wide text-4xl sm:text-6xl text-plaster leading-tight">
+          <div className="mt-5 max-w-3xl">
+            <h1 className="font-display-wide text-3xl sm:text-5xl text-ink font-light tracking-tight">
               {t("heading")}
             </h1>
-            <p className="font-body mt-6 text-lg sm:text-xl text-plaster/85 leading-relaxed">
+            <p className="font-body mt-4 text-lg text-mist leading-relaxed">
               {t("intro")}
             </p>
           </div>

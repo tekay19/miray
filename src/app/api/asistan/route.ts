@@ -5,6 +5,12 @@ import {
   ASSISTANT_MODEL,
   sanitizeHistory,
 } from "@/lib/assistant";
+import { checkRateLimit, getClientIp } from "@/lib/rate-limit";
+
+// Public, unauthenticated endpoint — cap both burst and sustained usage per
+// IP so a script can't run up OpenAI spend.
+const BURST_LIMIT = { limit: 6, windowMs: 60_000 };
+const HOURLY_LIMIT = { limit: 30, windowMs: 60 * 60_000 };
 
 export async function POST(request: Request) {
   const apiKey = process.env.OPENAI_API_KEY;
@@ -12,6 +18,20 @@ export async function POST(request: Request) {
     return NextResponse.json(
       { error: "not_configured" },
       { status: 503 },
+    );
+  }
+
+  const ip = getClientIp(request);
+  const burst = checkRateLimit(`asistan:burst:${ip}`, BURST_LIMIT);
+  const hourly = checkRateLimit(`asistan:hourly:${ip}`, HOURLY_LIMIT);
+  if (!burst.allowed || !hourly.allowed) {
+    const retryAfterSeconds = Math.max(
+      burst.retryAfterSeconds,
+      hourly.retryAfterSeconds,
+    );
+    return NextResponse.json(
+      { error: "rate_limited" },
+      { status: 429, headers: { "Retry-After": String(retryAfterSeconds) } },
     );
   }
 

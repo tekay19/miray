@@ -27,7 +27,7 @@
     },
     "preAssessment": {
       "title": "Pre-Assessment Form | Miray Mimarlık",
-      "description": "Share a few details about your project and select a suitable date, and the Miray Mimarlık team will contact you for a site visit."
+      "description": "Share a few details about your project and the Miray Mimarlık team will contact you for a site visit."
     },
     "blog": {
       "title": "Architecture & Interior Design Blog | Miray Mimarlık",
@@ -42,7 +42,8 @@
     "projects": "Projects",
     "blog": "Blog",
     "contact": "Contact",
-    "cta": "Request Pre-Assessment"
+    "cta": "Request Pre-Assessment",
+    "architectLabel": "Architect"
   },
   "hero": {
     "eyebrow": "Miray Mimarlık — Ankara",
@@ -86,6 +87,13 @@
     "audienceHeading": "Who It's For",
     "detailCta": "View Details",
     "backToServices": "All Services",
+    "audienceQuestion": "Who Is It For?",
+    "scopeQuestion": "What's Included",
+    "deliverablesQuestion": "What You'll Receive",
+    "processEyebrow": "Implementation Steps",
+    "faqIntro": "Answers to the questions we hear most about this service.",
+    "detailCtaHeading": "Start a Pre-Assessment for {title}",
+    "detailCtaBody": "Let's plan the right architectural concept and budget for your space together.",
     "closingHeading": "Not sure which service fits your project?",
     "closingBody": "Send us your pre-assessment request and we'll work out the right service for your project together.",
     "items": [
@@ -106,7 +114,7 @@
           "Cross-discipline project coordination"
         ],
         "deliverables": "Permit-ready drawings, sections/elevations, construction details and a technical report.",
-        "longDescription": "When you're building a new home in Ankara or adding to an existing one, the most critical step is getting the architectural design right from the start. At Miray Mimarlık, we look at your site's topography, sun orientation, zoning status and surrounding buildings together, so the result is both architecturally distinctive and able to move through the permit process without friction.\n\nOur architectural design process starts by clarifying your brief: how many rooms, what kind of living spaces, what lifestyle the layout needs to support. From there we work through a preliminary design that resolves massing, façade and interior relationships, and once you approve it, we move into construction drawings coordinated with structural and mechanical engineering.\n\nWhether it's a home in Çankaya or a villa plot in Gölbaşı, our familiarity with Ankara's zoning regulations means we track the permit process closely as well. The goal isn't just an attractive drawing — it's a buildable design with a clear budget that genuinely fits how you live."
+        "longDescription": "When you're building a new home in Ankara or adding to an existing one, the most critical step is getting the architectural design right from the start. At Miray Mimarlık, we look at your site's topography, sun orientation, zoning status and surrounding buildings together, so the result is both architecturally distinctive and able to move through the permit process without friction.\n\nOur architectural design process starts by clarifying your brief: how many rooms, what kind of living spaces, what lifestyle the layout needs to support. From there we work through a preliminary design that resolves massing, façade and interior relationships, and once you approve it, we move into construction drawings coordinated with structural and mechanical engineering.\n\nWhether it's a home in Çankaya or a villa plot in Gölbaşı, our familiarity with Ankara's zoning regulations means we track the permit process closely as well. The goal isn't just an attractive drawing — it's a buildable design with a clear budget that genuinely fits how you live.\n\nOne question we hear often is how long the permit process takes. That depends on the plot's zoning status, how busy the local municipality is, and the project's scope — and the most effective way to speed it up is submitting a preliminary design that's fully compliant with zoning regulations from the first pass, which is only possible working with a team that knows the local rules well.\n\nArchitectural design isn't just drawing a building envelope — it's translating the daily routine, needs and future plans (a growing family, a home office, how often you host guests) of the people who'll live there into architectural decisions. That's why the detailed conversations we have at the start of a project are the most important step in the whole process."
       },
       {
         "slug": "ic-mimarlik",
@@ -125,7 +133,7 @@
           "Decoration consulting"
         ],
         "deliverables": "Construction drawings, a material and furniture list, and 3D visualizations.",
-        "longDescription": "A space's interior architecture speaks directly to the daily habits of the people who live or work there. On every interior project we run in Ankara, we start by understanding the people who'll use the space, not just the space itself — how mornings unfold, how often guests are hosted, whether a home office is needed. Those answers shape every design decision that follows.\n\nFrom space planning and furniture layout to material and colour palette and lighting design, every decision traces back to that needs analysis. In technically demanding areas like kitchens and bathrooms, we choose materials and fixtures that hold up as well aesthetically as they do functionally.\n\nWhen we rework the interior layout of a home or commercial space in Ankara, we don't hand over a visualization — we hand over a buildable construction package. That means no surprises once the site work begins, and the space you designed is the space you get."
+        "longDescription": "A space's interior architecture speaks directly to the daily habits of the people who live or work there. On every interior project we run in Ankara, we start by understanding the people who'll use the space, not just the space itself — how mornings unfold, how often guests are hosted, whether a home office is needed. Those answers shape every design decision that follows.\n\nFrom space planning and furniture layout to material and colour palette and lighting design, every decision traces back to that needs analysis. In technically demanding areas like kitchens and bathrooms, we choose materials and fixtures that hold up as well aesthetically as they do functionally.\n\nWhen we rework the interior layout of a home or commercial space in Ankara, we don't hand over a visualization — we hand over a buildable construction package. That means no surprises once the site work begins, and the space you designed is the space you get.\n\nThis service comes up often for newly delivered apartments across Çayyolu, Bilkent, Ümitköy and Çankaya: even a shell finished to a standard developer plan can be reworked around how you actually want to live — removing a wall, merging two rooms, or repositioning storage are all decisions we settle at this stage.\n\nWhatever direction you lean — warm minimalism, Scandinavian-inflected simplicity, or something more classic — consistency is always our priority when setting the material and colour palette."
       },
       {
         "slug": "anahtar-teslim",
@@ -144,7 +152,7 @@
           "Cleaning and move-in-ready handover"
         ],
         "deliverables": "A complete, move-in-ready space, delivered under warranty.",
-        "longDescription": "On most villa or home projects, the hardest part isn't the design — it's coordination: chasing between the electrician, the plumber, the furniture maker and the painter. With our turnkey construction service, we take on all of that coordination ourselves; you deal with one team, under one contract.\n\nThe process starts with a site visit; once needs, budget and timeline are clear, we move into design and documentation. Once the proposal and work schedule are approved, material procurement, trades coordination, site management and quality control are entirely our responsibility.\n\nAcross the turnkey villa and home projects we run in Ankara and the surrounding region, we share progress transparently through regular reporting. At handover, we complete the final cleaning too, so what we hand you is a space that's genuinely ready to move into."
+        "longDescription": "On most villa or home projects, the hardest part isn't the design — it's coordination: chasing between the electrician, the plumber, the furniture maker and the painter. With our turnkey construction service, we take on all of that coordination ourselves; you deal with one team, under one contract.\n\nThe process starts with a site visit; once needs, budget and timeline are clear, we move into design and documentation. Once the proposal and work schedule are approved, material procurement, trades coordination, site management and quality control are entirely our responsibility.\n\nAcross the turnkey villa and home projects we run in Ankara and the surrounding region, we share progress transparently through regular reporting. At handover, we complete the final cleaning too, so what we hand you is a space that's genuinely ready to move into.\n\nThe biggest advantage of the turnkey model is that responsibility never gets split. In a conventional renovation, tracking down which trade is responsible for a defect can waste real time; here, everything runs under one contract and one project manager, so accountability is always clear.\n\nDuring construction, the progress photos and updated schedule we share regularly let you follow how the space is taking shape, step by step — whether you're checking in on site or from abroad."
       },
       {
         "slug": "tadilat-yenileme",
@@ -163,7 +171,7 @@
           "Construction management"
         ],
         "deliverables": "A renovated space with updated technical infrastructure, ready to use.",
-        "longDescription": "Renovating an existing home, office or commercial space calls for a different approach than building from scratch — deciding what's worth keeping and what needs to be reworked. On every renovation project we run in Ankara, we start with a detailed assessment of the current condition before deciding on layout and function changes.\n\nFrom electrical and plumbing infrastructure to flooring, walls and ceilings, kitchen and bathroom renovation to furniture production, we bring every line item of a renovation into a single construction plan. On projects that call for a façade or entrance refresh, we consider the building's exterior as part of the same holistic picture.\n\nGiven Ankara's climate and the age of much of the local building stock, the most common problem in renovation work is construction that proceeds without a plan. We manage construction from start to finish ourselves, so your renovation lands within the budget and timeline you agreed to."
+        "longDescription": "Renovating an existing home, office or commercial space calls for a different approach than building from scratch — deciding what's worth keeping and what needs to be reworked. On every renovation project we run in Ankara, we start with a detailed assessment of the current condition before deciding on layout and function changes.\n\nFrom electrical and plumbing infrastructure to flooring, walls and ceilings, kitchen and bathroom renovation to furniture production, we bring every line item of a renovation into a single construction plan. On projects that call for a façade or entrance refresh, we consider the building's exterior as part of the same holistic picture.\n\nGiven Ankara's climate and the age of much of the local building stock, the most common problem in renovation work is construction that proceeds without a plan. We manage construction from start to finish ourselves, so your renovation lands within the budget and timeline you agreed to.\n\nIn older building stock around Gaziosmanpaşa, Kavaklıdere and Çankaya especially, renovation decisions usually involve more than what's visible: outdated wiring, updated waterproofing, or a structural check are the kind of infrastructure work that needs resolving before any aesthetic decision is made.\n\nWhether a partial renovation (kitchen and bathroom only) or a full one makes more sense for you directly affects your budget and timeline — we walk through both scenarios at the pre-assessment stage and settle on the scope that actually fits your needs."
       },
       {
         "slug": "konsept-tasarim",
@@ -182,7 +190,7 @@
           "Concept presentation deck"
         ],
         "deliverables": "A concept file, moodboard, and material/colour palette presentation.",
-        "longDescription": "What makes a café, retail space or office memorable has as much to do with the right design story as it does with the right materials. In our concept design service, we bring together a project's users, function, material language and spatial atmosphere so your brand's relationship with the space is set correctly from the very start.\n\nThe process starts with a moodboard and design narrative; from colour and material language to furniture and lighting direction, we work through the decisions that define a space's character together. For commercial spaces, façade concept is an equally important part of that same holistic approach.\n\nIn Ankara especially, a strong concept for a café, restaurant, retail space or office means a visitor feels the brand the moment they walk in. The concept presentation deck we prepare gives you a clear basis to approve the direction, and gives the construction team an equally clear roadmap for building it."
+        "longDescription": "What makes a café, retail space or office memorable has as much to do with the right design story as it does with the right materials. In our concept design service, we bring together a project's users, function, material language and spatial atmosphere so your brand's relationship with the space is set correctly from the very start.\n\nThe process starts with a moodboard and design narrative; from colour and material language to furniture and lighting direction, we work through the decisions that define a space's character together. For commercial spaces, façade concept is an equally important part of that same holistic approach.\n\nIn Ankara especially, a strong concept for a café, restaurant, retail space or office means a visitor feels the brand the moment they walk in. The concept presentation deck we prepare gives you a clear basis to approve the direction, and gives the construction team an equally clear roadmap for building it.\n\nThe questions we ask at the concept stage are usually about the business itself: is your brand warm, minimal, bold? Who's your audience, and how long do you want them to stay? The answers shape every material and colour decision that follows — the goal is a space that's unmistakably yours, not a generic 'nice space.'\n\nFor a café, store or office you're planning to open in Ankara, concept design usually runs alongside our turnkey construction service: the space's identity gets defined first, then carried straight through into construction drawings and onto the site."
       },
       {
         "slug": "ticari-mekan",
@@ -201,7 +209,7 @@
           "Construction management"
         ],
         "deliverables": "Brand-aligned, construction-ready design drawings.",
-        "longDescription": "Whether it's an office, a retail store, a café or a hotel, every commercial space is also a piece of customer-experience design. On the commercial projects we run in Ankara, we carry your brand identity into the space correctly, without losing sight of your operational needs — staff flow, storage, customer circulation.\n\nDesign decisions here aren't just visual; they also shape how the business runs day to day — where the till or reception sits, how the kitchen relates to service, how waiting areas are arranged. All of that is part of the same design process.\n\nOn commercial projects across Ankara and the surrounding region, we carry the process from design through construction ourselves, so your business can open, complete and on schedule, in the shortest realistic timeframe."
+        "longDescription": "Whether it's an office, a retail store, a café or a hotel, every commercial space is also a piece of customer-experience design. On the commercial projects we run in Ankara, we carry your brand identity into the space correctly, without losing sight of your operational needs — staff flow, storage, customer circulation.\n\nDesign decisions here aren't just visual; they also shape how the business runs day to day — where the till or reception sits, how the kitchen relates to service, how waiting areas are arranged. All of that is part of the same design process.\n\nOn commercial projects across Ankara and the surrounding region, we carry the process from design through construction ourselves, so your business can open, complete and on schedule, in the shortest realistic timeframe.\n\nSpace efficiency is one of the most critical decisions in commercial design — every square meter should contribute to both the customer experience and the bottom line. Getting the 'invisible' areas right — storage, staff break space, service flow — matters just as much as what the customer actually sees.\n\nOn larger-scale commercial work — a showroom, corporate office or hotel lobby — material durability drives design decisions directly: flooring that holds up to heavy foot traffic, easy-to-clean surfaces and long-lasting furniture all lower operating costs over time."
       },
       {
         "slug": "ozel-mobilya",
@@ -220,7 +228,7 @@
           "Production and installation follow-up"
         ],
         "deliverables": "Made-to-measure furniture and fixtures, fully installed.",
-        "longDescription": "Off-the-shelf furniture doesn't always suit a space's real dimensions or the way it's actually used. In attic rooms with sloped ceilings, narrow corridors, or spaces with a specific functional need, made-to-measure production is often the only real solution.\n\nFrom kitchen cabinetry to walk-in closets, TV units to bathroom furniture, office furniture to reception desks, we design and produce furniture tailored to the space and your needs across a wide range of categories. We follow the process ourselves, from material selection through to installation detail.\n\nOn the custom furniture projects we run in Ankara, production quality and installation precision matter just as much as the design itself — because the value of made-to-measure furniture is directly tied to how well it's executed."
+        "longDescription": "Off-the-shelf furniture doesn't always suit a space's real dimensions or the way it's actually used. In attic rooms with sloped ceilings, narrow corridors, or spaces with a specific functional need, made-to-measure production is often the only real solution.\n\nFrom kitchen cabinetry to walk-in closets, TV units to bathroom furniture, office furniture to reception desks, we design and produce furniture tailored to the space and your needs across a wide range of categories. We follow the process ourselves, from material selection through to installation detail.\n\nOn the custom furniture projects we run in Ankara, production quality and installation precision matter just as much as the design itself — because the value of made-to-measure furniture is directly tied to how well it's executed.\n\nOur process starts with an on-site measurement — millimeter-precise, so nothing gets lost in translation at the production stage. From there we settle on material (solid wood, laminated MDF, natural veneer) and hardware (hinges, runners, handles), choices that shape both the look and how long the piece will actually last.\n\nIn attic apartments, narrow entry corridors and L-shaped living rooms — spaces where standard furniture rarely works efficiently — made-to-measure solutions make a real, measurable difference in usable space, and having the same team handle installation means nothing drifts between the design and the finished piece."
       },
       {
         "slug": "3d-gorsellestirme",
@@ -239,7 +247,7 @@
           "Presentation deck preparation"
         ],
         "deliverables": "Photorealistic renders, a 360° tour file, and a presentation-ready project sheet.",
-        "longDescription": "Being able to see a space before it's built lets you make design decisions with far more confidence. With photorealistic 3D renders, 360° space previews and virtual tours, you experience your project's final look clearly before construction even begins.\n\nThese visualizations aren't just for presentation — they're a working reference for the construction team too, resolving exactly how material, lighting and furniture placement will come together down to the last detail. Before/after comparisons are especially useful on renovation projects, helping you finalize a decision with confidence.\n\nOn your Ankara project, a digital project sheet and presentation deck mean you and your construction team are speaking the same visual language — which removes most of the revisions and misunderstandings that would otherwise surface mid-construction."
+        "longDescription": "Being able to see a space before it's built lets you make design decisions with far more confidence. With photorealistic 3D renders, 360° space previews and virtual tours, you experience your project's final look clearly before construction even begins.\n\nThese visualizations aren't just for presentation — they're a working reference for the construction team too, resolving exactly how material, lighting and furniture placement will come together down to the last detail. Before/after comparisons are especially useful on renovation projects, helping you finalize a decision with confidence.\n\nOn your Ankara project, a digital project sheet and presentation deck mean you and your construction team are speaking the same visual language — which removes most of the revisions and misunderstandings that would otherwise surface mid-construction.\n\n3D visualization is especially useful for clients deciding remotely: many of our clients living abroad who are developing a villa or office project in Ankara follow every stage of the design digitally and can complete sign-off without a site visit.\n\nThe service isn't limited to interior renders — exterior visualizations, drone-supported site layout imagery, and a full presentation deck on larger projects are all part of the offering, so you can evaluate both the interior and exterior of your project as one coherent whole."
       },
       {
         "slug": "danismanlik",
@@ -258,7 +266,7 @@
           "Online or on-site consulting"
         ],
         "deliverables": "A written assessment report with concrete recommendations.",
-        "longDescription": "Not every project needs to start with a full architecture team — sometimes what's needed is a second expert opinion on a process already underway. Through our architectural consulting service, we provide technical and aesthetic evaluation support for a project you're running with your own team or contractor.\n\nOur consulting covers a broad range: reviewing a project or plan, assessing a property before purchase, supporting material selection, evaluating a contractor's proposal, and comparing quotes. Site inspection during construction falls under this service as well.\n\nWhether the conversation happens on-site or online in Ankara, our goal isn't to steer you toward a specific solution — it's to give you the technical clarity you need to make the right call yourself."
+        "longDescription": "Not every project needs to start with a full architecture team — sometimes what's needed is a second expert opinion on a process already underway. Through our architectural consulting service, we provide technical and aesthetic evaluation support for a project you're running with your own team or contractor.\n\nOur consulting covers a broad range: reviewing a project or plan, assessing a property before purchase, supporting material selection, evaluating a contractor's proposal, and comparing quotes. Site inspection during construction falls under this service as well.\n\nWhether the conversation happens on-site or online in Ankara, our goal isn't to steer you toward a specific solution — it's to give you the technical clarity you need to make the right call yourself.\n\nOur pre-purchase property assessment is especially popular with clients evaluating a home or villa plot in Ankara for investment or to live in: catching hidden issues — structural risk, likely renovation cost, zoning constraints — before you commit to a purchase avoids much bigger costs down the line.\n\nIf you're working with your own contractor or crew, our site inspection service checks periodically that construction is tracking the approved plan and a reasonable quality standard — a useful layer of assurance especially when you're managing the project from a distance."
       }
     ],
     "processHeading": "How We Work",
@@ -480,24 +488,24 @@
         "body": "Interior design and application project for Apartman Giriş & Lobi Yenileme located in Ankara."
       },
       {
-        "slug": "egeay-makina-kis-bahcesi",
-        "title": "Egeay Makina Kış Bahçesi",
+        "slug": "goviato-kafe",
+        "title": "Goviato Kafe",
         "location": "Ankara",
         "year": "2026",
         "area": "180 m²",
         "category": "Ticari & Ofis",
-        "image": "/images/projects/egeay-makina-kis-bahcesi/egeay-01.jpeg",
+        "image": "/images/projects/goviato-kafe/goviato-kafe-01.jpeg",
         "gallery": [
-          "/images/projects/egeay-makina-kis-bahcesi/egeay-01.jpeg",
-          "/images/projects/egeay-makina-kis-bahcesi/egeay-02.jpeg",
-          "/images/projects/egeay-makina-kis-bahcesi/egeay-03.jpeg",
-          "/images/projects/egeay-makina-kis-bahcesi/egeay-04.jpeg",
-          "/images/projects/egeay-makina-kis-bahcesi/egeay-05.jpeg",
-          "/images/projects/egeay-makina-kis-bahcesi/egeay-06.jpeg",
-          "/images/projects/egeay-makina-kis-bahcesi/egeay-07.jpeg"
+          "/images/projects/goviato-kafe/goviato-kafe-01.jpeg",
+          "/images/projects/goviato-kafe/goviato-kafe-02.jpeg",
+          "/images/projects/goviato-kafe/goviato-kafe-03.jpeg",
+          "/images/projects/goviato-kafe/goviato-kafe-04.jpeg",
+          "/images/projects/goviato-kafe/goviato-kafe-05.jpeg",
+          "/images/projects/goviato-kafe/goviato-kafe-06.jpeg",
+          "/images/projects/goviato-kafe/goviato-kafe-07.jpeg"
         ],
-        "summary": "Egeay Makina Kış Bahçesi - Architectural & Interior Design Project.",
-        "body": "Interior design and application project for Egeay Makina Kış Bahçesi located in Ankara."
+        "summary": "Goviato Kafe - Architectural & Interior Design Project.",
+        "body": "Interior design and application project for Goviato Kafe located in Ankara."
       },
       {
         "slug": "japon-pazari-makam-odasi",
@@ -566,7 +574,7 @@
   },
   "preAssessment": {
     "heading": "Pre-Assessment Form",
-    "intro": "Share a few details about your project and pick a date and time that works for you — our team will reach out to confirm your site visit.",
+    "intro": "Share a few details about your project — our team will reach out to confirm your site visit.",
     "form": {
       "name": "Full Name",
       "email": "Email",
@@ -614,7 +622,8 @@
     "thinking": "Typing…",
     "disclaimer": "Replies are generated by AI; request a pre-assessment for firm details.",
     "error": "I can't respond right now. Please try again later, or contact us directly.",
-    "unavailable": "The assistant isn't available right now. Please contact us directly."
+    "unavailable": "The assistant isn't available right now. Please contact us directly.",
+    "rateLimited": "You've sent too many messages in a short time. Please try again in a few minutes, or call us directly."
   },
   "localeSwitcher": {
     "tr": "Türkçe",

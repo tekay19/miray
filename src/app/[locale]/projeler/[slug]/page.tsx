@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { getProjectMeta, projects } from "@/data/projects";
 import { ProjectGalleryHero } from "@/components/project-gallery-hero";
 import { Reveal } from "@/components/reveal";
 import { Link } from "@/i18n/navigation";
+import { ArchitectContactCard } from "@/components/architect-contact-card";
+import { ProjectImageGallery } from "@/components/project-image-gallery";
 
 type Props = {
   params: Promise<{ locale: string; slug: string }>;
@@ -77,32 +78,26 @@ export default async function ProjectDetailPage({ params }: Props) {
       />
 
       <section className="mx-auto max-w-6xl px-5 py-16 sm:px-8">
-        <Reveal className="max-w-2xl">
-          <p className="font-body text-lg leading-relaxed text-mist">
-            {item.summary}
-          </p>
-          <p className="font-body mt-4 text-[0.95rem] leading-relaxed text-ink">
-            {item.body}
-          </p>
-        </Reveal>
+        <div className="grid gap-10 lg:grid-cols-12">
+          <aside className="lg:col-span-4 lg:sticky lg:top-28 h-fit">
+            <ArchitectContactCard />
+          </aside>
 
-        {imagesList.length > 1 && (
-          <div className="mt-16 grid gap-4 sm:grid-cols-3">
-            {imagesList.slice(1).map((img, i) => (
-              <Reveal key={img} delay={i * 60}>
-                <div className="relative h-56 overflow-hidden border border-hairline bg-plaster">
-                  <Image
-                    src={img}
-                    alt={`${item.title} — ${i + 2}`}
-                    fill
-                    className="object-cover"
-                    sizes="(max-width: 768px) 100vw, 33vw"
-                  />
-                </div>
-              </Reveal>
-            ))}
+          <div className="lg:col-span-8">
+            <Reveal>
+              <p className="font-body text-lg leading-relaxed text-mist">
+                {item.summary}
+              </p>
+              <p className="font-body mt-4 text-[0.95rem] leading-relaxed text-ink">
+                {item.body}
+              </p>
+            </Reveal>
+
+            {imagesList.length > 1 && (
+              <ProjectImageGallery images={imagesList.slice(1)} title={item.title} />
+            )}
           </div>
-        )}
+        </div>
 
         <Reveal delay={100} className="mt-16 bg-walnut px-8 py-14 text-center text-plaster">
           <h2 className="font-display-wide text-2xl sm:text-3xl">

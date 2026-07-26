@@ -31,7 +31,7 @@ export const projects: ProjectMeta[] = [
     isSample: false,
   },
   {
-    slug: "egeay-makina-kis-bahcesi",
+    slug: "goviato-kafe",
     has360: true,
     hasDrone: false,
     isSample: false,

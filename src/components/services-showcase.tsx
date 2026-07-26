@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { Link } from "@/i18n/navigation";
-import { Logo } from "@/components/logo";
+import { LogoMark } from "@/components/logo";
 import { PlanMotif } from "@/components/plan-motif";
 
 type ServiceCardData = {
@@ -24,49 +24,49 @@ export function ServicesShowcase({
       slug: "mimari-projelendirme",
       href: "/hizmetler/mimari-projelendirme",
       title: "MİMARİ PROJELENDİRME",
-      image: "/images/projects/soylu-ailesi-villa/1.jpg",
+      image: "/images/projects/soylu-ailesi-villa/soylu-01.jpeg",
     },
     {
       slug: "konsept-cevre-tasarimi",
       href: "/hizmetler/mimari-projelendirme",
       title: "KONSEPT VE ÇEVRE TASARIMI",
-      image: "/images/projects/egeay-makina-kis-bahcesi/1.jpg",
+      image: "/images/projects/goviato-kafe/goviato-kafe-01.jpeg",
     },
     {
       slug: "ic-mimarlik",
       href: "/hizmetler/ic-mimarlik",
       title: "İÇ MİMARLIK HİZMETLERİ",
-      image: "/images/projects/ornek-daire-1plus1/1.JPG",
+      image: "/images/projects/ornek-daire-1plus1/daire-01.jpeg",
     },
     {
       slug: "anahtar-teslim",
       href: "/hizmetler/anahtar-teslim",
       title: "ANAHTAR TESLİM UYGULAMA",
-      image: "/images/projects/atso-renovasyon/1.jpg",
+      image: "/images/projects/atso-renovasyon/atso-01.jpeg",
     },
     {
       slug: "proje-yonetimi",
       href: "/hizmetler/anahtar-teslim",
       title: "PROJE YÖNETİMİ & DANIŞMANLIK",
-      image: "/images/projects/oktay-kunt-ofis/1.jpg",
+      image: "/images/projects/oktay-kunt-ofis/oktay-kunt-01.jpeg",
     },
     {
       slug: "tadilat-yenileme",
       href: "/hizmetler/anahtar-teslim",
       title: "TADİLAT VE YENİLEME",
-      image: "/images/projects/apartman-giris-tasarimi/1.jpg",
+      image: "/images/projects/apartman-giris-tasarimi/apartman-01.jpeg",
     },
     {
       slug: "3d-gorsellestirme",
       href: "/hizmetler/ic-mimarlik",
       title: "3D GÖRSELLEŞTİRME & SUNUM",
-      image: "/images/projects/japon-pazari-makam-odasi/1.jpg",
+      image: "/images/projects/japon-pazari-makam-odasi/japon-01.jpeg",
     },
     {
       slug: "restorasyon-revizyon",
       href: "/hizmetler/mimari-projelendirme",
       title: "RESTORASYON VE REVİZYON",
-      image: "/images/projects/makam-odasi-tasarimi/1.jpg",
+      image: "/images/projects/makam-odasi-tasarimi/makam-01.jpeg",
     },
   ];
 
@@ -107,7 +107,7 @@ export function ServicesShowcase({
 
                 {/* Center Brand Logo / Emblem */}
                 <div className="relative z-10 scale-90 group-hover:scale-100 transition-transform duration-300">
-                  <Logo tone="light" />
+                  <LogoMark tone="light" />
                 </div>
               </div>
 

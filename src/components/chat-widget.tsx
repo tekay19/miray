@@ -4,7 +4,11 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 import { useTranslations } from "next-intl";
 
 type Message = { role: "user" | "assistant"; content: string };
-type Status = "idle" | "sending" | "error" | "unavailable";
+type Status = "idle" | "sending" | "error" | "unavailable" | "rateLimited";
+
+// Client-side backstop so a single tab can't loop-submit past the server
+// limit; the server (src/app/api/asistan/route.ts) is the real cap.
+const MAX_SESSION_MESSAGES = 20;
 
 export function ChatWidget() {
   const t = useTranslations("assistant");
@@ -22,6 +26,10 @@ export function ChatWidget() {
     e.preventDefault();
     const text = input.trim();
     if (!text || status === "sending") return;
+    if (messages.length >= MAX_SESSION_MESSAGES) {
+      setStatus("rateLimited");
+      return;
+    }
 
     const nextMessages: Message[] = [...messages, { role: "user", content: text }];
     setMessages(nextMessages);
@@ -35,6 +43,10 @@ export function ChatWidget() {
         body: JSON.stringify({ messages: nextMessages }),
       });
 
+      if (res.status === 429) {
+        setStatus("rateLimited");
+        return;
+      }
       if (res.status === 503) {
         setStatus("unavailable");
         return;
@@ -99,6 +111,11 @@ export function ChatWidget() {
                 {t("unavailable")}
               </div>
             )}
+            {status === "rateLimited" && (
+              <div className="max-w-[85%] border border-hairline bg-plaster px-3 py-2 text-sm text-red-700">
+                {t("rateLimited")}
+              </div>
+            )}
           </div>
 
           <p className="border-t border-hairline px-4 py-2 text-[11px] text-mist italic">
@@ -114,12 +131,17 @@ export function ChatWidget() {
               value={input}
               onChange={(e) => setInput(e.target.value)}
               placeholder={t("placeholder")}
-              disabled={status === "sending" || status === "unavailable"}
+              disabled={status === "sending" || status === "unavailable" || status === "rateLimited"}
               className="w-full border border-hairline bg-plaster px-3 py-2 text-sm text-ink placeholder:text-mist/70 focus:border-walnut disabled:opacity-60"
             />
             <button
               type="submit"
-              disabled={status === "sending" || status === "unavailable" || !input.trim()}
+              disabled={
+                status === "sending" ||
+                status === "unavailable" ||
+                status === "rateLimited" ||
+                !input.trim()
+              }
               className="shrink-0 bg-walnut px-4 py-2 text-xs tracking-[0.05em] text-plaster uppercase transition-colors hover:bg-ink disabled:opacity-60"
             >
               {t("send")}

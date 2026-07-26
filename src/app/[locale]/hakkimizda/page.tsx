@@ -3,7 +3,6 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { Link } from "@/i18n/navigation";
 import { Reveal } from "@/components/reveal";
-import { PlanMotif } from "@/components/plan-motif";
 import { MagneticButton } from "@/components/magnetic-button";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -23,6 +22,7 @@ export default async function AboutPage({ params }: Props) {
   setRequestLocale(locale);
   const t = await getTranslations("about");
   const tHome = await getTranslations("home");
+  const tNav = await getTranslations("nav");
 
   const blocks = [
     { index: "01", heading: t("philosophyHeading"), body: t("philosophyBody") },
@@ -32,36 +32,22 @@ export default async function AboutPage({ params }: Props) {
 
   return (
     <>
-      {/* Editorial Studio Header */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-[#4a2c1b] via-[#1a1815] to-ink text-plaster py-28 sm:py-36">
-        <PlanMotif className="absolute inset-0 h-full w-full text-plaster/[0.08]" />
-        <div className="relative mx-auto max-w-6xl px-5 sm:px-8">
-          <div className="flex items-center gap-2 font-mono text-xs tracking-widest text-brass uppercase mb-4">
-            <Link href="/" className="hover:underline">Ana Sayfa</Link>
+      {/* Direct header — no decorative banner, straight to the content */}
+      <section className="border-b border-hairline bg-canvas pt-24 pb-10 sm:pt-28">
+        <div className="mx-auto max-w-6xl px-5 sm:px-8">
+          <div className="flex items-center gap-2 font-mono text-xs tracking-widest text-mist uppercase">
+            <Link href="/" className="hover:text-ink transition-colors">{tNav("home")}</Link>
             <span>/</span>
-            <span>Atölye Manifestosu</span>
+            <span>{tNav("about")}</span>
           </div>
 
-          <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
-            <div className="lg:col-span-8 border-l-2 border-brass pl-4 sm:pl-6">
-              <span className="font-mono text-[10px] tracking-[0.25em] text-brass uppercase border border-brass/30 px-3 py-1 bg-brass/10 mb-3 inline-block">
-                ATÖLİYE MİMARİ MANİFESTOSU · MIRAY STUDIO
-              </span>
-              <h1 className="font-display-wide text-4xl sm:text-6xl text-plaster leading-tight font-light">
-                {t("heading")}
-              </h1>
-              <p className="font-body mt-6 text-lg sm:text-xl text-plaster/85 leading-relaxed">
-                Mekanın ışık, malzeme ve strüktürle kurduğu özgün diyaloğu biçimlendiriyoruz. Her detay; işlevsel gereksinimlerin ve estetik kaygıların hassas bir sentezidir.
-              </p>
-            </div>
-
-            {/* Technical Metadata Tag */}
-            <div className="lg:col-span-4 border border-brass/30 bg-ink/80 p-4 backdrop-blur-md font-mono text-xs text-plaster/90 space-y-2">
-              <div className="text-[10px] text-brass tracking-widest uppercase font-semibold">STÜDYO KİMLİĞİ</div>
-              <div>KURULUŞ: <span className="text-brass">MİRAY MİMARLIK</span></div>
-              <div>YAKLAŞIM: <span className="text-brass font-semibold">Zamansız & Bağlamsal</span></div>
-              <div>DİL: <span className="text-brass">Türkçe · English</span></div>
-            </div>
+          <div className="mt-5 max-w-3xl">
+            <h1 className="font-display-wide text-3xl sm:text-5xl text-ink font-light tracking-tight">
+              {t("heading")}
+            </h1>
+            <p className="font-body mt-4 text-lg text-mist leading-relaxed">
+              {t("intro")}
+            </p>
           </div>
         </div>
       </section>

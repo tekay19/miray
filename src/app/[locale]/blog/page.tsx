@@ -4,7 +4,6 @@ import { routing } from "@/i18n/routing";
 import { Link } from "@/i18n/navigation";
 import Image from "next/image";
 import { BLOG_POSTS, getLocalizedPost } from "@/data/blog";
-import { PlanMotif } from "@/components/plan-motif";
 import { Reveal } from "@/components/reveal";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -22,6 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function BlogPage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const tNav = await getTranslations("nav");
 
   const featured = BLOG_POSTS[0];
   const featuredLocalized = getLocalizedPost(featured, locale);
@@ -29,21 +29,20 @@ export default async function BlogPage({ params }: Props) {
 
   return (
     <>
-      {/* Luxury Quiet Editorial Header Banner */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-[#3d2416] via-[#1a1815] to-ink text-plaster pt-28 pb-16 sm:pt-36 sm:pb-24">
-        <PlanMotif className="absolute inset-0 h-full w-full text-plaster/[0.08]" />
-        <div className="relative mx-auto max-w-6xl px-5 sm:px-8">
-          <div className="flex items-center gap-2 font-mono text-xs tracking-widest text-brass uppercase mb-4">
-            <Link href="/" className="hover:underline">{locale === "en" ? "Ana Sayfa" : "Ana Sayfa"}</Link>
+      {/* Direct header — no decorative banner, straight to the content */}
+      <section className="border-b border-hairline bg-canvas pt-24 pb-10 sm:pt-28">
+        <div className="mx-auto max-w-6xl px-5 sm:px-8">
+          <div className="flex items-center gap-2 font-mono text-xs tracking-widest text-mist uppercase">
+            <Link href="/" className="hover:text-ink transition-colors">{tNav("home")}</Link>
             <span>/</span>
-            <span>{locale === "en" ? "Blog & Guides" : "Mimari Rehber & Blog"}</span>
+            <span>{tNav("blog")}</span>
           </div>
 
-          <div className="border-l-2 border-brass pl-4 sm:pl-6 max-w-3xl">
-            <h1 className="font-display-wide text-3xl sm:text-5xl lg:text-6xl text-plaster leading-tight font-light tracking-tight">
+          <div className="mt-5 max-w-3xl">
+            <h1 className="font-display-wide text-3xl sm:text-5xl text-ink font-light tracking-tight">
               {locale === "en" ? "Architecture & Interior Design Guide" : "Mimarlık & İç Mimarlık Rehberi"}
             </h1>
-            <p className="font-body mt-4 text-base sm:text-lg text-plaster/80 leading-relaxed font-light">
+            <p className="font-body mt-4 text-lg text-mist leading-relaxed">
               {locale === "en"
                 ? "Ankara interior design trends, villa designs, turnkey renovation budgeting, and timeless space ideas."
                 : "Ankara iç mimarlık trendleri, villa tasarımları, anahtar teslim tadilat bütçelendirmesi ve zamansız mekan önerileri."}
@@ -53,7 +52,7 @@ export default async function BlogPage({ params }: Props) {
       </section>
 
       {/* Featured Article Showcase */}
-      <section className="mx-auto max-w-6xl px-5 py-12 sm:px-8 -mt-12 relative z-10">
+      <section className="mx-auto max-w-6xl px-5 py-12 sm:px-8">
         <Reveal>
           <Link
             href={{ pathname: "/blog/[slug]", params: { slug: featured.slug } }}

@@ -4,10 +4,10 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { Link } from "@/i18n/navigation";
 import { getServiceMeta, services } from "@/data/services";
-import { PlanMotif } from "@/components/plan-motif";
 import { Reveal } from "@/components/reveal";
 import { FaqAccordion } from "@/components/faq-accordion";
 import { MagneticButton } from "@/components/magnetic-button";
+import { ArchitectContactCard } from "@/components/architect-contact-card";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 type ServiceItem = {
@@ -57,123 +57,109 @@ export default async function ServiceDetailPage({ params }: Props) {
 
   return (
     <>
-      {/* Luxury Dark Header Banner with 3D Blueprint Canvas */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-[#4a2c1b] via-[#1a1815] to-ink text-plaster py-28 sm:py-36">
-        <PlanMotif className="absolute inset-0 h-full w-full text-plaster/[0.08]" />
-        
-        <div className="relative mx-auto max-w-6xl px-5 sm:px-8">
+      {/* Direct header — no decorative banner, straight to the content */}
+      <section className="border-b border-hairline bg-canvas pt-24 pb-10 sm:pt-28">
+        <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <Link
             href="/hizmetler"
-            className="inline-flex items-center gap-2 font-mono text-xs tracking-widest text-brass uppercase hover:text-plaster transition-colors mb-6"
+            className="inline-flex items-center gap-2 font-mono text-xs tracking-widest text-mist uppercase hover:text-ink transition-colors"
           >
             <span>←</span>
             <span>{t("backToServices")}</span>
           </Link>
 
-          <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
-            <div className="lg:col-span-7 border-l-2 border-brass pl-4 sm:pl-6">
-              <span className="inline-block font-mono text-[10px] tracking-[0.25em] text-brass uppercase border border-brass/30 px-3 py-1 bg-brass/10 mb-3">
-                {item.tag}
-              </span>
-              <h1 className="font-display-wide text-4xl sm:text-6xl text-plaster leading-tight">
-                {item.title}
-              </h1>
-              <p className="font-body mt-6 text-lg sm:text-xl text-plaster/85 leading-relaxed max-w-xl">
-                {item.cardText}
-              </p>
-            </div>
-
-            {/* 3D Interactive Blueprint Canvas Card */}
-            <div className="lg:col-span-5 perspective-1000">
-              <div className="relative h-64 sm:h-72 overflow-hidden border border-brass/40 bg-ink/90 p-6 shadow-2xl transition-transform duration-500 hover:scale-105 transform-style-3d group">
-                <PlanMotif className="absolute inset-0 h-full w-full text-brass/[0.15] transition-transform duration-700 group-hover:scale-110" />
-                <div className="relative z-10 flex h-full flex-col justify-between">
-                  <div className="flex justify-between items-center text-[10px] font-mono text-brass tracking-widest uppercase border-b border-brass/20 pb-2">
-                    <span>Mimari Çizim & Pafta</span>
-                    <span>{item.slug}</span>
-                  </div>
-                  <div className="text-xs font-mono text-plaster/90 bg-ink/80 p-3 border border-brass/20 backdrop-blur-md">
-                    Miray Mimarlık · Detaylı Hizmet Kapsamı ve Projelendirme Standartları
-                  </div>
-                </div>
-              </div>
-            </div>
+          <div className="mt-5 max-w-3xl">
+            <span className="font-mono text-[10px] tracking-[0.25em] text-brass uppercase">
+              {item.tag}
+            </span>
+            <h1 className="font-display-wide mt-2 text-3xl sm:text-5xl text-ink font-light tracking-tight">
+              {item.title}
+            </h1>
+            <p className="font-body mt-4 text-lg text-mist leading-relaxed">
+              {item.cardText}
+            </p>
           </div>
         </div>
       </section>
 
-      {/* Long-form SEO Description */}
-      {item.longDescription && (
-        <section className="mx-auto max-w-4xl px-5 py-20 sm:px-8">
-          <Reveal className="space-y-5">
-            {item.longDescription.split("\n\n").map((paragraph, i) => (
-              <p
-                key={i}
-                className="font-body text-lg leading-relaxed text-mist"
-              >
-                {paragraph}
-              </p>
-            ))}
-          </Reveal>
-        </section>
-      )}
+      {/* Long-form Description + Scope, with architect contact sidebar */}
+      <section className="mx-auto max-w-6xl px-5 py-20 sm:px-8">
+        <div className="grid gap-10 lg:grid-cols-12">
+          <aside className="lg:col-span-4 lg:sticky lg:top-28 h-fit">
+            <ArchitectContactCard />
+          </aside>
 
-      {/* 3D Scope, Audience & Deliverables Grid */}
-      <section className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
-        <div className="grid gap-8 md:grid-cols-2">
-          {/* Target Audience Card */}
-          <Reveal>
-            <div className="group h-full border border-hairline bg-canvas p-8 transition-all duration-300 hover:border-brass hover:shadow-xl hover:-translate-y-1">
-              <span className="font-mono text-[10px] tracking-[0.25em] text-brass uppercase font-semibold border border-brass/30 px-3 py-1 bg-brass/5">
-                {t("audienceHeading")}
-              </span>
-              <h3 className="font-display-normal mt-4 text-2xl text-ink group-hover:text-walnut transition-colors">
-                Kime Yönelik?
-              </h3>
-              <p className="font-body mt-4 text-[0.98rem] leading-relaxed text-mist group-hover:text-ink/80 transition-colors">
-                {item.audience}
-              </p>
-            </div>
-          </Reveal>
-
-          {/* Scope Card */}
-          <Reveal delay={100}>
-            <div className="group h-full border border-hairline bg-canvas p-8 transition-all duration-300 hover:border-brass hover:shadow-xl hover:-translate-y-1">
-              <span className="font-mono text-[10px] tracking-[0.25em] text-brass uppercase font-semibold border border-brass/30 px-3 py-1 bg-brass/5">
-                {t("scopeHeading")}
-              </span>
-              <h3 className="font-display-normal mt-4 text-2xl text-ink group-hover:text-walnut transition-colors">
-                Hizmet Kapsamı
-              </h3>
-              <ul className="mt-4 flex flex-col gap-2.5">
-                {item.scope.map((line) => (
-                  <li
-                    key={line}
-                    className="flex items-start gap-2.5 text-[0.95rem] text-ink font-mono border-b border-hairline/60 pb-2 last:border-b-0"
+          <div className="lg:col-span-8">
+            {item.longDescription && (
+              <Reveal className="space-y-5">
+                {item.longDescription.split("\n\n").map((paragraph, i) => (
+                  <p
+                    key={i}
+                    className="font-body text-lg leading-relaxed text-mist"
                   >
-                    <span className="text-brass font-bold">✓</span>
-                    <span>{line}</span>
-                  </li>
+                    {paragraph}
+                  </p>
                 ))}
-              </ul>
-            </div>
-          </Reveal>
-        </div>
+              </Reveal>
+            )}
 
-        {/* Deliverables Card */}
-        <Reveal delay={160} className="mt-8">
-          <div className="group border border-hairline bg-canvas p-8 sm:p-10 transition-all duration-300 hover:border-brass hover:shadow-xl">
-            <span className="font-mono text-[10px] tracking-[0.25em] text-brass uppercase font-semibold border border-brass/30 px-3 py-1 bg-brass/5">
-              {t("deliverablesHeading")}
-            </span>
-            <h3 className="font-display-normal mt-4 text-2xl text-ink group-hover:text-walnut transition-colors">
-              Teslim Edilecek Mimari Çıktılar
-            </h3>
-            <p className="font-body mt-4 text-[0.98rem] leading-relaxed text-ink/90 border-l-2 border-brass pl-4">
-              {item.deliverables}
-            </p>
+            {/* Scope, Audience & Deliverables */}
+            <div className="mt-16 grid gap-8 sm:grid-cols-2">
+              {/* Target Audience Card */}
+              <Reveal>
+                <div className="group h-full border border-hairline bg-canvas p-8 transition-all duration-300 hover:border-brass hover:shadow-xl hover:-translate-y-1">
+                  <span className="font-mono text-[10px] tracking-[0.25em] text-brass uppercase font-semibold border border-brass/30 px-3 py-1 bg-brass/5">
+                    {t("audienceHeading")}
+                  </span>
+                  <h3 className="font-display-normal mt-4 text-2xl text-ink group-hover:text-walnut transition-colors">
+                    {t("audienceQuestion")}
+                  </h3>
+                  <p className="font-body mt-4 text-[0.98rem] leading-relaxed text-mist group-hover:text-ink/80 transition-colors">
+                    {item.audience}
+                  </p>
+                </div>
+              </Reveal>
+
+              {/* Scope Card */}
+              <Reveal delay={100}>
+                <div className="group h-full border border-hairline bg-canvas p-8 transition-all duration-300 hover:border-brass hover:shadow-xl hover:-translate-y-1">
+                  <span className="font-mono text-[10px] tracking-[0.25em] text-brass uppercase font-semibold border border-brass/30 px-3 py-1 bg-brass/5">
+                    {t("scopeHeading")}
+                  </span>
+                  <h3 className="font-display-normal mt-4 text-2xl text-ink group-hover:text-walnut transition-colors">
+                    {t("scopeQuestion")}
+                  </h3>
+                  <ul className="mt-4 flex flex-col gap-2.5">
+                    {item.scope.map((line) => (
+                      <li
+                        key={line}
+                        className="flex items-start gap-2.5 text-[0.95rem] text-ink font-mono border-b border-hairline/60 pb-2 last:border-b-0"
+                      >
+                        <span className="text-brass font-bold">✓</span>
+                        <span>{line}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </Reveal>
+            </div>
+
+            {/* Deliverables Card */}
+            <Reveal delay={160} className="mt-8">
+              <div className="group border border-hairline bg-canvas p-8 sm:p-10 transition-all duration-300 hover:border-brass hover:shadow-xl">
+                <span className="font-mono text-[10px] tracking-[0.25em] text-brass uppercase font-semibold border border-brass/30 px-3 py-1 bg-brass/5">
+                  {t("deliverablesHeading")}
+                </span>
+                <h3 className="font-display-normal mt-4 text-2xl text-ink group-hover:text-walnut transition-colors">
+                  {t("deliverablesQuestion")}
+                </h3>
+                <p className="font-body mt-4 text-[0.98rem] leading-relaxed text-ink/90 border-l-2 border-brass pl-4">
+                  {item.deliverables}
+                </p>
+              </div>
+            </Reveal>
           </div>
-        </Reveal>
+        </div>
       </section>
 
       {/* Connected 3D Process Step Flow */}
@@ -181,7 +167,7 @@ export default async function ServiceDetailPage({ params }: Props) {
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <Reveal>
             <span className="font-mono text-xs tracking-[0.2em] text-brass uppercase font-semibold">
-              Uygulama Adımları
+              {t("processEyebrow")}
             </span>
             <h2 className="font-display-wide mt-2 text-3xl text-plaster sm:text-4xl">
               {t("processHeading")}
@@ -227,7 +213,7 @@ export default async function ServiceDetailPage({ params }: Props) {
             </h2>
           </div>
           <p className="font-body mt-2 text-lg text-mist">
-            Bu hizmetle ilgili merak edilen tüm sorular ve detaylı yanıtları.
+            {t("faqIntro")}
           </p>
         </Reveal>
 
@@ -241,10 +227,10 @@ export default async function ServiceDetailPage({ params }: Props) {
         <Reveal className="relative overflow-hidden bg-gradient-to-br from-[#45291a] via-[#331d11] to-ink px-8 py-16 text-center text-plaster sm:px-16 border border-brass/30 shadow-2xl">
           <div className="relative z-10">
             <h2 className="font-display-wide text-3xl sm:text-5xl text-plaster">
-              {item.title} Hizmeti İçin Ön Keşif Başlatın
+              {t("detailCtaHeading", { title: item.title })}
             </h2>
             <p className="font-body mx-auto mt-4 max-w-xl text-lg text-plaster/85 leading-relaxed">
-              Mekanınıza özel mimari konsept ve bütçe planlamasını birlikte yapalım.
+              {t("detailCtaBody")}
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
               <MagneticButton href="/on-kesif" variant="primary">

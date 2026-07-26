@@ -74,35 +74,60 @@ export default async function HomePage({ params }: Props) {
         heading={t("selectedHeading")}
       />
 
-      {/* SEO Hizmet Alanları Özeti */}
-      <section className="border-y border-hairline bg-canvas py-24">
-        <div className="mx-auto max-w-4xl px-5 sm:px-8">
-          <Reveal>
-            <span className="font-mono text-[10px] tracking-[0.25em] text-brass uppercase">
-              {t("seoEyebrow")}
-            </span>
-            <h2 className="font-display-wide mt-2 text-3xl text-ink sm:text-4xl">
-              {t("seoHeading")}
-            </h2>
-            <p className="font-body mt-5 text-lg leading-relaxed text-mist">
-              {t("seoIntro")}
-            </p>
-          </Reveal>
+      {/* Hizmet Alanlarımız — editorial overview */}
+      <section className="border-y border-hairline bg-canvas py-24 sm:py-32">
+        <div className="mx-auto max-w-6xl px-5 sm:px-8">
+          <div className="grid gap-14 lg:grid-cols-12 lg:gap-10">
+            <div className="lg:col-span-5 lg:sticky lg:top-28 h-fit">
+              <Reveal>
+                <span className="font-mono text-[10px] tracking-[0.3em] text-brass uppercase">
+                  {t("seoEyebrow")}
+                </span>
+                <h2 className="font-display-wide mt-3 text-4xl leading-[1.05] text-ink sm:text-5xl font-light">
+                  {t("seoHeading")}
+                </h2>
+                <p className="font-body mt-6 text-lg leading-relaxed text-mist">
+                  {t("seoIntro")}
+                </p>
+              </Reveal>
+            </div>
 
-          <Reveal delay={100} className="mt-8 flex flex-wrap gap-2">
-            {allServices.map((service) => (
-              <NextLink
-                key={service.slug}
-                href={getPathname({
-                  locale,
-                  href: { pathname: "/hizmetler/[slug]", params: { slug: service.slug } },
-                })}
-                className="border border-hairline px-3 py-1.5 text-sm text-ink transition-colors hover:border-walnut hover:text-walnut"
-              >
-                {service.title}
-              </NextLink>
-            ))}
-          </Reveal>
+            <div className="lg:col-span-7">
+              <ul className="border-t border-hairline">
+                {allServices.map((service, i) => (
+                  <Reveal key={service.slug} delay={i * 40}>
+                    <li>
+                      <NextLink
+                        href={getPathname({
+                          locale,
+                          href: {
+                            pathname: "/hizmetler/[slug]",
+                            params: { slug: service.slug },
+                          },
+                        })}
+                        className="group flex items-baseline justify-between gap-6 border-b border-hairline py-5 transition-colors hover:border-walnut/40"
+                      >
+                        <span className="flex items-baseline gap-5">
+                          <span className="font-mono text-xs text-brass/70 tabular-nums">
+                            {String(i + 1).padStart(2, "0")}
+                          </span>
+                          <span className="font-display-normal text-xl text-ink transition-colors group-hover:text-walnut sm:text-2xl">
+                            {service.title}
+                          </span>
+                        </span>
+                        <span
+                          aria-hidden="true"
+                          className="shrink-0 font-mono text-mist transition-all duration-300 group-hover:translate-x-1 group-hover:text-walnut"
+                        >
+                          →
+                        </span>
+                      </NextLink>
+                    </li>
+                  </Reveal>
+                ))}
+              </ul>
+            </div>
+          </div>
         </div>
       </section>
 
